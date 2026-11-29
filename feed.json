@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-28T04:14:08.593Z",
+ "generated": "2026-11-29T04:16:47.038Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
@@ -602,6 +602,24 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate."
+  },
+  {
+   "id": "pm42701043",
+   "typ": "studie",
+   "status": "Meta-Analyse · Acad Radiol",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "kinder"
+   ],
+   "titel": "Dualer KI-Ansatz für pädiatrische suprakondyläre Frakturen: Multiklassen-Röntgenklassifikation mit erklärbarer KI und diagnostische Meta-Analyse KI-basierter rechnergestützter Ansätze.",
+   "quelle": "Lin et al., Acad Radiol 2026 · PMID 42701043",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42701043/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Dual-Approach AI for Pediatric Supracondylar Fractures: Multiclass Radiograph Classification with Explainable AI and Diagnostic Meta-analysis of AI-Based Computational Approaches."
   },
   {
    "id": "pm42863360",
