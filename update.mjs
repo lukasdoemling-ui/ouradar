@@ -83,7 +83,13 @@ export function parsePubmedXml(xml) {
     const y = tag(pubDate, "Year") || (tag(pubDate, "MedlineDate").match(/\d{4}/) || [""])[0];
     let m = tag(pubDate, "Month"); m = MON[m] || (/^\d+$/.test(m) ? m.padStart(2, "0") : "");
     const ad = (a.match(/<ArticleDate[^>]*>([\s\S]*?)<\/ArticleDate>/) || [, ""])[1];
-    const datum = ad ? `${tag(ad, "Year")}-${tag(ad, "Month").padStart(2, "0")}` : (y ? (m ? `${y}-${m}` : y) : "");
+    // Datum = wann die Studie tatsächlich erschienen ist (online/PubMed), nicht das Datum des Zeitschriftenhefts
+    // (Hefte werden oft vordatiert, z. B. "Jan 2027" schon im November 2026).
+    const pd = (a.match(/<PubMedPubDate PubStatus="(?:pubmed|entrez)">([\s\S]*?)<\/PubMedPubDate>/) || [, ""])[1];
+    const ym = (blk) => blk ? `${tag(blk, "Year")}-${tag(blk, "Month").padStart(2, "0")}` : "";
+    const heute = new Date().toISOString().slice(0, 7);
+    const kand = [ym(ad), ym(pd), y ? (m ? `${y}-${m}` : y) : ""].filter(d => d && d <= heute);
+    const datum = kand[0] || heute;
     const author = (a.match(/<Author[\s>][\s\S]*?<\/Author>/) || [""])[0];
     const first = tag(author, "LastName") || tag(author, "CollectiveName");
     const types = tagsAll(a, "PublicationType").map(t => t.text);
@@ -385,6 +391,9 @@ export async function main() {
   const feed = await readJson(FEED_FILE, { items: [] });
   const blocked = new Set((await readJson(BLOCK_FILE, { ids: [] })).ids || []);
   const items = (feed.items || []).filter(i => !blocked.has(i.id));
+  // Einträge mit Datum in der Zukunft (vordatierte Zeitschriftenhefte) auf den aktuellen Monat setzen
+  const heute = new Date().toISOString().slice(0, 7);
+  for (const i of items) if ((i.datum || "") > heute) i.datum = heute;
   const known = new Set(items.map(i => i.id));
   const added = [];
 
