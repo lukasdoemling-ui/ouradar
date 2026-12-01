@@ -1,15 +1,50 @@
 {
  "version": 1,
- "generated": "2026-11-30T04:35:58.455Z",
+ "generated": "2026-12-01T06:23:31.119Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
   {
+   "id": "pm43112910",
+   "typ": "studie",
+   "status": "RCT · Bone Joint J",
+   "datum": "2026-12",
+   "bereich": [
+    "endo",
+    "knie"
+   ],
+   "titel": "Randomisierte kontrollierte Studie zum Vergleich der mechanischen Achse mit der anatomischen Achsenausrichtung bei der Knie-Totalendoprothetik: eine radiostereometrische Analysestudie.",
+   "quelle": "Turgeon et al., Bone Joint J 2026 · PMID 43112910",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112910/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Randomized controlled trial comparing mechanical axis with anatomical axis alignment in total knee arthroplasty : a radiostereometric analysis study."
+  },
+  {
+   "id": "pm43112893",
+   "typ": "studie",
+   "status": "RCT · Bone Joint J",
+   "datum": "2026-12",
+   "bereich": [
+    "fuss"
+   ],
+   "titel": "Eine zusätzliche Supinationsosteotomie im Rahmen einer Chevron-Osteotomie verbessert die radiologischen Ergebnisse nach Hallux-valgus-Operation nach sechs Monaten Nachbeobachtung: eine randomisierte kontrollierte Studie.",
+   "quelle": "Lalevée et al., Bone Joint J 2026 · PMID 43112893",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112893/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Additional supination osteotomy within chevron osteotomy improves the radiological outcomes after surgery for hallux valgus at six months' follow-up: a randomized controlled trial."
+  },
+  {
    "id": "pm42929478",
    "typ": "studie",
    "status": "RCT · Acta Anaesthesiol Scand",
-   "datum": "2027-01",
+   "datum": "2026-12",
    "bereich": [
     "ws"
    ],
@@ -25,7 +60,7 @@
    "id": "pm42924980",
    "typ": "studie",
    "status": "RCT · Pak J Pharm Sci",
-   "datum": "2027-01",
+   "datum": "2026-12",
    "bereich": [
     "trauma"
    ],
@@ -42,7 +77,7 @@
    "id": "pm42998057",
    "typ": "studie",
    "status": "RCT · Physiother Res Int",
-   "datum": "2027-01",
+   "datum": "2026-12",
    "bereich": [
     "ws",
     "alter",
@@ -92,6 +127,22 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis."
+  },
+  {
+   "id": "pm43112080",
+   "typ": "studie",
+   "status": "Meta-Analyse · Medicine (Baltimore)",
+   "datum": "2026-11",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Comparative efficacy and safety of different strategies for the terrible triad of the elbow.",
+   "quelle": "Zhou et al., Medicine (Baltimore) 2026 · PMID 43112080",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112080/",
+   "ki": false,
+   "quelleTyp": "pubmed"
   },
   {
    "id": "pm43008639",
@@ -392,6 +443,38 @@
    "originaltitel": "Vegetarian and Vegan Diets and the Risk of Hip Fracture in Adults: A Systematic Review and Meta-analysis."
   },
   {
+   "id": "pm42852924",
+   "typ": "studie",
+   "status": "RCT · Foot Ankle Int",
+   "datum": "2026-10",
+   "bereich": [
+    "fuss"
+   ],
+   "titel": "To Walk or Not? A Prospective, Randomised Controlled Trial to Evaluate the Effect of Weightbearing on Patient Outcomes Following First Metatarsophalangeal Joint Fusion.",
+   "quelle": "Purdie et al., Foot Ankle Int 2026 · PMID 42852924",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42852924/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm42833497",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Hosp Infect",
+   "datum": "2026-10",
+   "bereich": [
+    "infekt"
+   ],
+   "titel": "Antibiotic vs saline wound irrigation after appendectomy for prevention of incisional surgical site infection: a systematic review and meta-analysis of randomised controlled trials.",
+   "quelle": "Hajri et al., J Hosp Infect 2026 · PMID 42833497",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42833497/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
    "id": "pm42874227",
    "typ": "studie",
    "status": "Meta-Analyse · Clin Biomech (Bristol)",
@@ -602,6 +685,22 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate."
+  },
+  {
+   "id": "pm42772691",
+   "typ": "studie",
+   "status": "RCT · J Hosp Infect",
+   "datum": "2026-09",
+   "bereich": [
+    "infekt"
+   ],
+   "titel": "Single-dose intranasal 10% povidone-iodine for perioperative nasal decolonization of Staphylococcus spp.: a randomized, open-lable, placebo-controlled trial.",
+   "quelle": "Grech et al., J Hosp Infect 2026 · PMID 42772691",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42772691/",
+   "ki": false,
+   "quelleTyp": "pubmed"
   },
   {
    "id": "pm42701043",
@@ -1039,6 +1138,72 @@
    "quelleTyp": "kuratiert"
   },
   {
+   "id": "pm42457076",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Shoulder Elbow Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Bewertung von Spin-Bias in systematischen Übersichtsarbeiten und Meta-Analysen zum Vergleich der Bankart-Reparatur mit Remplissage gegenüber dem Latarjet-Verfahren.",
+   "quelle": "Olaonipekun et al., J Shoulder Elbow Surg 2027 · PMID 42457076",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42457076/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Evaluation of spin bias in systematic reviews and meta-analyses comparing Bankart repair with remplissage versus the Latarjet procedure."
+  },
+  {
+   "id": "pm42532463",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Shoulder Elbow Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Short-term results of structural bone grafting of glenoid defects in reverse total shoulder arthroplasty: a systematic review/meta-analysis of implant design and graft characteristics.",
+   "quelle": "Penvose et al., J Shoulder Elbow Surg 2027 · PMID 42532463",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42532463/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm42457075",
+   "typ": "studie",
+   "status": "RCT · J Shoulder Elbow Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Frühzeitige elektromyographiebasierte Übungen mit geringer Supraspinatusaktivität nach arthroskopischer Rekonstruktion mittelgroßer Rotatorenmanschettenrupturen: eine randomisierte kontrollierte Studie.",
+   "quelle": "Kuş et al., J Shoulder Elbow Surg 2027 · PMID 42457075",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42457075/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Early electromyography-based low supraspinatus activity exercises after arthroscopic repair of medium-sized rotator cuff tears: a randomized controlled trial."
+  },
+  {
+   "id": "pm42390266",
+   "typ": "studie",
+   "status": "Meta-Analyse · Pediatr Emerg Care",
+   "datum": "2026-07",
+   "bereich": [
+    "kinder"
+   ],
+   "titel": "How Accurate Is Point-of-Care Ultrasound for Detecting Pediatric Elbow Fractures Presenting to the Emergency Department?: A Systematic Review and Meta-Analysis.",
+   "quelle": "Girdhar et al., Pediatr Emerg Care 2026 · PMID 42390266",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42390266/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
    "id": "pm42383884",
    "typ": "studie",
    "status": "RCT · Clin Rehabil",
@@ -1241,6 +1406,22 @@
    "link": "https://reachmd.com/news/prp-or-bmac-added-to-acl-reconstruction-shows-no-2-year-benefit/2487786/",
    "ki": true,
    "quelleTyp": "kuratiert"
+  },
+  {
+   "id": "pm42233579",
+   "typ": "studie",
+   "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
+   "datum": "2026-06",
+   "bereich": [
+    "infekt"
+   ],
+   "titel": "Imaging modalities demonstrate moderate and heterogeneous diagnostic accuracy for periprosthetic joint infection: A systematic review and meta-analysis.",
+   "quelle": "Abedi et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 42233579",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42233579/",
+   "ki": false,
+   "quelleTyp": "pubmed"
   },
   {
    "id": "pm42370877",
@@ -2053,6 +2234,74 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "The impact of the COVID-19 pandemic on osteoporotic fractures: a systematic review and meta-analysis."
+  },
+  {
+   "id": "pm41243400",
+   "typ": "studie",
+   "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
+   "datum": "2025-11",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Die ALPS-Klassifikation: Vorhersage eines Transplantatversagens des vorderen Kreuzbands basierend auf der Abweichung vom mittleren posterioren tibialen Slope – Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "quelle": "Murphy et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41243400",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41243400/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The ALPS classification: Predicting ACL graft failure based on deviation from mean posterior tibial slope-A systematic review and meta-analysis."
+  },
+  {
+   "id": "pm41235441",
+   "typ": "studie",
+   "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
+   "datum": "2025-11",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "All-inside-Rekonstruktion des vorderen Kreuzbandes zeigte mittel- bis langfristig überlegene funktionelle Ergebnisse, aber eine erhöhte Knielaxität im Vergleich zur traditionellen Technik: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "quelle": "Zhu et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41235441",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41235441/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "All-inside anterior cruciate ligament reconstruction exhibited superior functional outcomes but increased knee laxity to the traditional technique in mid-to-long term: A systematic review and meta-analysis."
+  },
+  {
+   "id": "pm41190954",
+   "typ": "studie",
+   "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
+   "datum": "2025-11",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Klinische Effekte verschiedener Rest-erhaltender gegenüber standardmäßigen nicht-erhaltenden Techniken bei der Rekonstruktion des vorderen Kreuzbandes: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "quelle": "Liu et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41190954",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41190954/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinical effects of different remnant-preserving versus standard nonpreserving techniques in anterior cruciate ligament reconstruction: A systematic review and meta-analysis."
+  },
+  {
+   "id": "pm41186016",
+   "typ": "studie",
+   "status": "RCT · Knee Surg Sports Traumatol Arthrosc",
+   "datum": "2025-11",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Prähabilitation verbessert die funktionelle und strukturelle Erholung nach Rekonstruktion des vorderen Kreuzbandes: Eine randomisierte kontrollierte Studie.",
+   "quelle": "Fu et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41186016",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41186016/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prehabilitation enhances functional and structural recovery following anterior cruciate ligament reconstruction: A randomized controlled trial."
   },
   {
    "id": "gon-s3",
