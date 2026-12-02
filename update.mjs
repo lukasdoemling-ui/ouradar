@@ -135,6 +135,8 @@ async function claude(body, tries = 3) {
     if (r.ok) return await r.json();
     const t = await r.text();
     log("Claude-API", r.status, t.slice(0, 200));
+    // Falls das Modell "thinking: disabled" nicht kennt: ohne diesen Parameter erneut versuchen
+    if (r.status === 400 && body.thinking && /thinking/i.test(t)) { delete body.thinking; body.max_tokens = Math.max(body.max_tokens, 6000); i--; continue; }
     if (r.status === 400 || r.status === 401 || r.status === 403) throw new Error("Claude-API " + r.status);
     await sleep(5000 * (i + 1));
   }
@@ -244,8 +246,10 @@ async function llm(prompt, { search = false, open = "{" } = {}) {
   }
   const res = await claude(search
     ? { model: MODEL_SEARCH, max_tokens: 4000, messages: [{ role: "user", content: prompt }], tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 8 }] }
-    : { model: MODEL_SUMMARY, max_tokens: 900, messages: [{ role: "user", content: prompt }] });
-  return extractJson(textOf(res), open);
+    : { model: MODEL_SUMMARY, max_tokens: 3000, thinking: { type: "disabled" }, messages: [{ role: "user", content: prompt }] });
+  const txt = textOf(res);
+  if (!txt.trim()) throw new Error(`Keine Textantwort (stop_reason=${res.stop_reason}, Blöcke=${(res.content || []).map(b => b.type).join("+") || "keine"})`);
+  return extractJson(txt, open);
 }
 
 const textOf = res => (res.content || []).filter(b => b.type === "text").map(b => b.text).join("\n");
