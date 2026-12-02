@@ -289,7 +289,7 @@ Antworte nur mit JSON:
 }
 
 async function summarizeStudy(a) {
-  if (!API_KEY) return summarizeStudyStrict(a); // freie Modelle: nur striktes, quellentreues Format
+  return summarizeStudyStrict(a); // immer striktes, quellentreues Format (nur Abstract, Fazit der Autoren)
   const prompt = `${SUMMARY_RULES}
 
 Publikation:
@@ -398,6 +398,27 @@ async function awmfRegister(feed, known, blocked) {
   return { added, awmfStand: next };
 }
 
+// ---------- Gegenprüfung: steht jeder Satz wirklich so im Abstract? ----------
+export async function verifySentences(saetze, a) {
+  if (!saetze.length) return [];
+  const liste = saetze.map((t, i) => `${i + 1}. ${t}`).join("\n");
+  const prompt = `Du bist ein strenger Faktenprüfer. Prüfe jeden nummerierten deutschen Satz gegen das englische Abstract.
+Ein Satz ist nur dann "belegt", wenn JEDE Aussage darin (Zahlen, Richtung eines Effekts, Signifikanz, Studiendesign, Patientengruppe, Schlussfolgerung) eindeutig im Abstract steht. Sinngemäße Übersetzung ist erlaubt. Alles, was ergänzt, verallgemeinert, verstärkt, abgeschwächt oder selbst gefolgert ist, ist NICHT belegt. Im Zweifel: nicht belegt.
+
+Abstract:
+Titel: ${a.title}
+${a.abstract}
+
+Sätze:
+${liste}
+
+Antworte nur mit JSON: {"belegt": [true oder false für jeden Satz, in derselben Reihenfolge]}`;
+  const r = await llm(prompt);
+  const b = Array.isArray(r.belegt) ? r.belegt : [];
+  if (b.length !== saetze.length) throw new Error("Gegenprüfung: falsche Anzahl");
+  return b.map(x => x === true);
+}
+
 // ---------- Zusammenfassung anwenden (mit satzweiser Prüfung) ----------
 async function applySummary(a, base, diag) {
   diag.versucht++;
@@ -409,12 +430,24 @@ async function applySummary(a, base, diag) {
     if (pTitel) { log("Titel verworfen", a.pmid, pTitel); diag.gruende["Titel: " + pTitel.split(":")[0]] = (diag.gruende["Titel: " + pTitel.split(":")[0]] || 0) + 1; }
     // Kurzfassung: worum + ergebnis getrennt prüfen, nur belegte Sätze behalten
     const teile = (s.teile || [s.kurz]).map(t => filterSentences(t, src, 450));
-    const kurz = teile.map(t => t.text).filter(Boolean).join(" ");
     const fazit = filterSentences(s.praxis, src, 350);
     const alleGruende = [...teile.flatMap(t => t.dropped), ...fazit.dropped];
+    // Gegenprüfung durch die KI: nicht belegte Sätze entfernen
+    const gruppen = [...teile.map(t => splitSaetze(t.text)), splitSaetze(fazit.text)];
+    const flach = gruppen.flat();
+    let ok = flach.map(() => true);
+    try { ok = await verifySentences(flach, a); }
+    catch (e) { log("Gegenprüfung fehlgeschlagen", a.pmid, e.message); ok = flach.map(() => false); alleGruende.push("Gegenprüfung nicht möglich"); }
+    let k = 0;
+    const geprueft = gruppen.map(g => g.filter(() => { const v = ok[k++]; if (!v) alleGruende.push("Gegenprüfung: nicht belegt"); return v; }).join(" "));
+    const fazitText = geprueft.pop();
+    let kurz = geprueft.filter(Boolean).join(" ");
+    let notloesung = false;
+    if (kurz.length < 60 && fazitText) { kurz = fazitText; notloesung = true; }   // Notlösung: nur das Fazit der Autoren
     for (const g of alleGruende) { const k = g.split(":")[0]; diag.gruende[k] = (diag.gruende[k] || 0) + 1; }
     if (alleGruende.length) log("Sätze entfernt", a.pmid, alleGruende.join(" | "));
-    const kurzOk = kurz.length >= 60;
+    const kurzOk = kurz.length >= 40;
+    if (notloesung && kurzOk) { diag.nurFazit = (diag.nurFazit || 0) + 1; base.kurzTyp = "fazit"; } else delete base.kurzTyp;
     if (!kurzOk) {
       const k = (s.kurz || "").trim() ? "Kurzfassung nach Prüfung zu kurz" : "Modell lieferte keine Kurzfassung";
       diag.gruende[k] = (diag.gruende[k] || 0) + 1;
@@ -423,11 +456,11 @@ async function applySummary(a, base, diag) {
     Object.assign(base, {
       titel: (!pTitel && s.titel) ? s.titel : a.title, originaltitel: a.title,
       kurz: kurzOk ? kurz : "",
-      praxis: kurzOk ? fazit.text : "",
+      praxis: (kurzOk && !notloesung) ? fazitText : "",
       bereich: cleanBereich(s.bereich).length ? cleanBereich(s.bereich) : (base.bereich || a.bereich),
       ki: !!(kurzOk || (!pTitel && s.titel))
     });
-    if (s.praxisLabel && base.praxis) base.praxisLabel = s.praxisLabel; else delete base.praxisLabel;
+    if (notloesung && kurzOk) { base.kurz = "Fazit der Autoren: " + base.kurz; delete base.praxisLabel; } else if (s.praxisLabel && base.praxis) base.praxisLabel = s.praxisLabel; else delete base.praxisLabel;
     return kurzOk ? "ok" : "nurTitel";
   } catch (e) {
     log("Zusammenfassung fehlgeschlagen", a.pmid, e.message);
@@ -500,7 +533,7 @@ export async function main() {
 
   // 2a) Nachholen: ältere Einträge, die bisher nur einen Titel haben, erneut zusammenfassen
   const offen = items.filter(i => i.quelleTyp === "pubmed" && !i.kurz && /^pm\d+$/.test(i.id) && SUMMARY_TYPES.test((i.status || "").split(" · ")[0]) && (i.nachholVersuche || 0) < 2);
-  const frei = (!API_KEY && LOCAL_OK) ? Math.max(0, MAX_AI_LOCAL - aiCount) : (API_KEY ? 20 : 0);
+  const frei = (!API_KEY && LOCAL_OK) ? Math.max(0, MAX_AI_LOCAL - aiCount) : (API_KEY ? 150 : 0);
   if (HAS_AI() && frei > 0 && offen.length && minutes() < BUDGET_MIN) {
     const batch = offen.slice(0, frei);
     log(`Nachholen: ${batch.length} von ${offen.length} Einträgen ohne Kurzfassung`);
@@ -523,7 +556,7 @@ export async function main() {
   // 2b) AWMF per KI-Websuche (wöchentlich, nur mit Claude-Schlüssel)
   const lastAwmf = feed.lastAwmfCheck ? Date.parse(feed.lastAwmfCheck) : 0;
   let lastAwmfCheck = feed.lastAwmfCheck || null;
-  if (API_KEY && Date.now() - lastAwmf > (AWMF_EVERY_DAYS - 0.5) * 864e5) {
+  if (API_KEY && process.env.OURADAR_AWMF_SUCHE === "an" && Date.now() - lastAwmf > (AWMF_EVERY_DAYS - 0.5) * 864e5) {
     log("AWMF-Suche …");
     try {
       const knownLL = new Set(items.filter(i => i.quelleTyp === "awmf").map(i => i.id.replace(/^awmf-/, "")));
