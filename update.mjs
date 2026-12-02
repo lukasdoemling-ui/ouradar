@@ -268,11 +268,12 @@ Regeln:
 - Eigene Worte, keine wörtlichen Sätze aus der Quelle übernehmen.
 - Deutsch, prägnant.`;
 
-async function summarizeStudyStrict(a) {
+async function summarizeStudyStrict(a, feedback = []) {
+  const hinweis = feedback.length ? `\n\nWICHTIG – Bei einem ersten Versuch waren diese Sätze NICHT durch das Abstract belegt. Solche Aussagen dürfen NICHT vorkommen:\n${feedback.map(f => "- " + f).join("\n")}\nFormuliere nur, was eindeutig im Abstract steht. Lieber weniger und kürzer.` : "";
   const prompt = `Aufgabe: Gib die folgende englische Publikation auf Deutsch wieder. REGELN:
 1. Verwende NUR Informationen aus Titel und Abstract unten. Kein Hintergrundwissen, keine eigenen Schlussfolgerungen.
 2. Zahlen exakt wie im Abstract übernehmen (nur Dezimalpunkt durch Komma ersetzen). NICHT runden, NICHT umrechnen, NICHT selbst ausrechnen (z. B. keine Gruppengrößen, die nicht dastehen).
-3. Keine eigenen Empfehlungen. "fazit" = nur die Schlussfolgerung der Autoren aus dem Abstract, sinngemäß übersetzt.
+3. Keine eigenen Empfehlungen. "fazit" ist besonders wichtig: die Schlussfolgerung der Autoren aus dem Abstract (CONCLUSION/INTERPRETATION), sinngemäß und vollständig übersetzt – inklusive Einschränkungen, die die Autoren selbst nennen. Nichts verstärken, nichts abschwächen.
 4. Kurze, einfache Sätze. "worum" höchstens 2 Sätze, "ergebnis" höchstens 3 Sätze. Lieber weniger Zahlen als falsche.
 5. Fülle "worum" und "ergebnis" immer aus, sofern das Abstract dazu etwas sagt. Nur wenn es wirklich nichts hergibt: "".
 
@@ -287,13 +288,13 @@ Antworte nur mit JSON:
  "ergebnis": "Hauptergebnisse laut Abstract",
  "fazit": "Schlussfolgerung der Autoren laut Abstract",
  "relevant": true oder false (false nur, wenn das Thema nichts mit Orthopädie/Unfallchirurgie zu tun hat),
- "bereich": Liste aus "trauma","alter","endo","fuss","knie","schulter","ws","kinder","infekt"}`;
+ "bereich": Liste aus "trauma","alter","endo","fuss","knie","schulter","ws","kinder","infekt"}${hinweis}`;
   const s = await llm(prompt);
-  return { titel: s.titel, kurz: [s.worum, s.ergebnis].filter(Boolean).join(" "), teile: [s.worum, s.ergebnis], praxis: s.fazit || "", relevant: s.relevant, bereich: s.bereich, praxisLabel: "Fazit der Autoren (laut Abstract)" };
+  return { titel: s.titel, worum: s.worum || "", ergebnis: s.ergebnis || "", fazit: s.fazit || "", kurz: [s.worum, s.ergebnis].filter(Boolean).join(" "), teile: [s.worum, s.ergebnis], praxis: s.fazit || "", relevant: s.relevant, bereich: s.bereich, praxisLabel: "Fazit der Autoren (laut Abstract)" };
 }
 
-async function summarizeStudy(a) {
-  return summarizeStudyStrict(a); // immer striktes, quellentreues Format (nur Abstract, Fazit der Autoren)
+async function summarizeStudy(a, feedback = []) {
+  return summarizeStudyStrict(a, feedback); // immer striktes, quellentreues Format (nur Abstract, Fazit der Autoren)
   const prompt = `${SUMMARY_RULES}
 
 Publikation:
@@ -424,52 +425,68 @@ Antworte nur mit JSON: {"belegt": [true oder false für jeden Satz, in derselben
 }
 
 // ---------- Zusammenfassung anwenden (mit satzweiser Prüfung) ----------
+// Prüft einen Entwurf vollständig. Ein Abschnitt gilt nur, wenn JEDER Satz belegt ist – sonst fliegt der ganze Abschnitt.
+async function pruefeEntwurf(s, a, diag) {
+  const src = a.title + "\n" + a.abstract;
+  const kurzSaetze = [s.worum, s.ergebnis].flatMap(t => splitSaetze(t || ""));
+  const fazitSaetze = splitSaetze(s.fazit || s.praxis || "");
+  const schlecht = [];
+  const regel = t => { const g = checkAgainstSource(t, src); if (g) { schlecht.push(`${t} (${g})`); zaehle(diag, g.split(":")[0]); } return !g; };
+  let kurzOk = kurzSaetze.length > 0 && kurzSaetze.map(regel).every(Boolean);
+  let fazitOk = fazitSaetze.length > 0 && fazitSaetze.map(regel).every(Boolean);
+  const kurz = kurzSaetze.join(" "), fazit = fazitSaetze.join(" ");
+  if (kurz.length > 900) { kurzOk = false; zaehle(diag, "zu lang"); }
+  const alle = [...kurzSaetze, ...fazitSaetze];
+  if (alle.length && (kurzOk || fazitOk)) {
+    let ok;
+    try { ok = await verifySentences(alle, a); }
+    catch (e) { log("Gegenprüfung fehlgeschlagen", a.pmid, e.message); zaehle(diag, "Gegenprüfung nicht möglich"); return { kurz, fazit, kurzOk: false, fazitOk: false, schlecht, fehler: true }; }
+    alle.forEach((t, i) => { if (!ok[i]) { schlecht.push(t); zaehle(diag, "Gegenprüfung: nicht belegt"); } });
+    if (kurzSaetze.some((t, i) => !ok[i])) kurzOk = false;
+    if (fazitSaetze.some((t, i) => !ok[kurzSaetze.length + i])) fazitOk = false;
+  }
+  return { kurz, fazit, kurzOk, fazitOk, schlecht };
+}
+const zaehle = (diag, k) => { diag.gruende[k] = (diag.gruende[k] || 0) + 1; };
+
+// ---------- Zusammenfassung anwenden (Goldene Regel: nichts dazuerfinden) ----------
 async function applySummary(a, base, diag) {
   diag.versucht++;
   try {
-    const s = await summarizeStudy(a);
-    if (s.relevant === false) { log("nicht relevant:", a.pmid); diag.irrelevant++; return "irrelevant"; }
+    const s1 = await summarizeStudy(a);
+    if (s1.relevant === false) { log("nicht relevant:", a.pmid); diag.irrelevant++; return "irrelevant"; }
+    let s = s1, r = await pruefeEntwurf(s1, a, diag);
+    if (!(r.kurzOk && r.fazitOk) && !r.fehler) {
+      // zweiter Versuch mit Rückmeldung, welche Sätze nicht belegt waren
+      diag.zweiterVersuch = (diag.zweiterVersuch || 0) + 1;
+      const s2 = await summarizeStudy(a, r.schlecht.slice(0, 8));
+      const r2 = await pruefeEntwurf(s2, a, diag);
+      if (r2.kurzOk || (!r.kurzOk && r2.fazitOk)) { s = s2; r = r2; }
+    }
+    if (r.fehler) return "fehler";   // Prüfung nicht möglich: nichts ändern, nächster Lauf versucht es erneut
     const src = a.title + "\n" + a.abstract;
     const pTitel = checkAgainstSource(s.titel, src);
-    if (pTitel) { log("Titel verworfen", a.pmid, pTitel); diag.gruende["Titel: " + pTitel.split(":")[0]] = (diag.gruende["Titel: " + pTitel.split(":")[0]] || 0) + 1; }
-    // Kurzfassung: worum + ergebnis getrennt prüfen, nur belegte Sätze behalten
-    const teile = (s.teile || [s.kurz]).map(t => filterSentences(t, src, 450));
-    const fazit = filterSentences(s.praxis, src, 350);
-    const alleGruende = [...teile.flatMap(t => t.dropped), ...fazit.dropped];
-    // Gegenprüfung durch die KI: nicht belegte Sätze entfernen
-    const gruppen = [...teile.map(t => splitSaetze(t.text)), splitSaetze(fazit.text)];
-    const flach = gruppen.flat();
-    let ok = flach.map(() => true);
-    try { ok = await verifySentences(flach, a); }
-    catch (e) { log("Gegenprüfung fehlgeschlagen", a.pmid, e.message); ok = flach.map(() => false); alleGruende.push("Gegenprüfung nicht möglich"); }
-    let k = 0;
-    const geprueft = gruppen.map(g => g.filter(() => { const v = ok[k++]; if (!v) alleGruende.push("Gegenprüfung: nicht belegt"); return v; }).join(" "));
-    const fazitText = geprueft.pop();
-    let kurz = geprueft.filter(Boolean).join(" ");
-    let notloesung = false;
-    if (kurz.length < 60 && fazitText) { kurz = fazitText; notloesung = true; }   // Notlösung: nur das Fazit der Autoren
-    for (const g of alleGruende) { const k = g.split(":")[0]; diag.gruende[k] = (diag.gruende[k] || 0) + 1; }
-    if (alleGruende.length) log("Sätze entfernt", a.pmid, alleGruende.join(" | "));
-    const kurzOk = kurz.length >= 40;
-    if (notloesung && kurzOk) { diag.nurFazit = (diag.nurFazit || 0) + 1; base.kurzTyp = "fazit"; } else delete base.kurzTyp;
-    if (!kurzOk) {
-      const k = (s.kurz || "").trim() ? "Kurzfassung nach Prüfung zu kurz" : "Modell lieferte keine Kurzfassung";
-      diag.gruende[k] = (diag.gruende[k] || 0) + 1;
-      if (diag.beispiele.length < 8) diag.beispiele.push({ pmid: a.pmid, grund: k, entfernt: alleGruende.slice(0, 4), modell: String(s.kurz || "").slice(0, 300) });
-    } else diag.kurzOk++;
+    let kurz = "", praxis = "", typ = "";
+    if (r.kurzOk) { kurz = r.kurz; praxis = r.fazitOk ? r.fazit : ""; typ = "voll"; }
+    else if (r.fazitOk) { kurz = "Fazit der Autoren: " + r.fazit; typ = "fazit"; diag.nurFazit = (diag.nurFazit || 0) + 1; }
+    if (kurz) diag.kurzOk++;
+    else {
+      zaehle(diag, "nichts eindeutig belegt – nur Titel");
+      if (diag.beispiele.length < 8) diag.beispiele.push({ pmid: a.pmid, nichtBelegt: r.schlecht.slice(0, 3) });
+    }
     Object.assign(base, {
       titel: (!pTitel && s.titel) ? s.titel : a.title, originaltitel: a.title,
-      kurz: kurzOk ? kurz : "",
-      praxis: (kurzOk && !notloesung) ? fazitText : "",
+      kurz, praxis,
       bereich: cleanBereich(s.bereich).length ? cleanBereich(s.bereich) : (base.bereich || a.bereich),
-      ki: !!(kurzOk || (!pTitel && s.titel))
+      ki: !!(kurz || (!pTitel && s.titel)),
+      pruefung: 2
     });
-    if (notloesung && kurzOk) { base.kurz = "Fazit der Autoren: " + base.kurz; delete base.praxisLabel; } else if (s.praxisLabel && base.praxis) base.praxisLabel = s.praxisLabel; else delete base.praxisLabel;
-    return kurzOk ? "ok" : "nurTitel";
+    if (praxis) base.praxisLabel = "Fazit der Autoren (laut Abstract)"; else delete base.praxisLabel;
+    if (typ === "fazit") base.kurzTyp = "fazit"; else delete base.kurzTyp;
+    return kurz ? "ok" : "nurTitel";
   } catch (e) {
     log("Zusammenfassung fehlgeschlagen", a.pmid, e.message);
-    const k = "Fehler: " + String(e.message).slice(0, 60);
-    diag.gruende[k] = (diag.gruende[k] || 0) + 1;
+    zaehle(diag, "Fehler: " + String(e.message).slice(0, 60));
     return "fehler";
   }
 }
@@ -486,7 +503,21 @@ const cleanBereich = b => (Array.isArray(b) ? b : []).filter(k => BEREICH_KEYS.i
 export async function main() {
   const feed = await readJson(FEED_FILE, { items: [] });
   const blocked = new Set((await readJson(BLOCK_FILE, { ids: [] })).ids || []);
-  const items = (feed.items || []).filter(i => !blocked.has(i.id));
+  let items = (feed.items || []).filter(i => !blocked.has(i.id));
+  // Goldene Regel: Hand-Einträge ohne Abstract-Grundlage verlieren ihre Texte; Studien werden über PubMed neu zusammengefasst
+  const KURATIERT_PMID = { epcat3: "42437501", duality: "42392114", "prp-acl": "42319381", "phf-reha": "41407030", metahip: "41989305", tobra: "41984450", crafft: "41965242", superfin: "41534905", allinside: "40762570" };
+  const vorhandene = new Set(items.map(i => i.id));
+  items = items.flatMap(i => {
+    if (i.quelleTyp !== "kuratiert") return [i];
+    const pm = KURATIERT_PMID[i.id];
+    if (pm) {
+      if (vorhandene.has("pm" + pm)) return [];
+      return [{ id: "pm" + pm, typ: "studie", status: "Studie", datum: i.datum, bereich: i.bereich, titel: i.titel, quelle: i.quelle,
+                kurz: "", praxis: "", link: `https://pubmed.ncbi.nlm.nih.gov/${pm}/`, ki: false, quelleTyp: "pubmed", pruefung: 0 }];
+    }
+    const { praxisLabel, ...rest } = i;
+    return [{ ...rest, kurz: "", praxis: "", ki: false }];   // Leitlinien: nur Titel, Quelle und Link
+  });
   // Einträge mit Datum in der Zukunft (vordatierte Zeitschriftenhefte) auf den aktuellen Monat setzen
   const heute = new Date().toISOString().slice(0, 7);
   for (const i of items) if ((i.datum || "") > heute) i.datum = heute;
@@ -536,7 +567,8 @@ export async function main() {
   }
 
   // 2a) Nachholen: ältere Einträge, die bisher nur einen Titel haben, erneut zusammenfassen
-  const offen = items.filter(i => i.quelleTyp === "pubmed" && !i.kurz && /^pm\d+$/.test(i.id) && SUMMARY_TYPES.test((i.status || "").split(" · ")[0]) && (i.nachholVersuche || 0) < 2);
+  // alle PubMed-Einträge, die noch nicht nach den strengen Regeln (Version 2) geprüft wurden – auch solche mit alter Kurzfassung
+  const offen = items.filter(i => i.quelleTyp === "pubmed" && /^pm\d+$/.test(i.id) && (i.pruefung || 0) < 2 && (i.nachholVersuche || 0) < 3);
   const frei = (!API_KEY && LOCAL_OK) ? Math.max(0, MAX_AI_LOCAL - aiCount) : (API_KEY ? 150 : 0);
   if (HAS_AI() && frei > 0 && offen.length && minutes() < BUDGET_MIN) {
     const batch = offen.slice(0, frei);
@@ -551,7 +583,7 @@ export async function main() {
       aiCount++;
       const r = await applySummary(a, it, diag);
       if (r === "irrelevant") { blocked.add(it.id); continue; }
-      if (r === "ok") { diag.nachgeholt++; delete it.nachholVersuche; }
+      if (r === "ok" || r === "nurTitel") { if (r === "ok") diag.nachgeholt++; delete it.nachholVersuche; }
       log(`Nachholen ${aiCount} fertig nach ${minutes().toFixed(1)} min`);
     }
   }
