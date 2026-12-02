@@ -1,16 +1,18 @@
 {
  "version": 1,
- "generated": "2026-12-02T08:37:19.692Z",
+ "generated": "2026-12-02T09:06:36.003Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "diagnose": {
-  "lauf": "2026-12-02T08:37:19.686Z",
-  "ki": "Gemini",
-  "versucht": 0,
+  "lauf": "2026-12-02T09:00:21.260Z",
+  "ki": "Claude",
+  "versucht": 93,
   "kurzOk": 0,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {},
+  "gruende": {
+   "Fehler: Kein JSON in Antwort": 93
+  },
   "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
@@ -48,7 +50,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43114953/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Movement Pattern Biofeedback Training Improves Short- and Long-term Limb Loading Mechanics During Step Descent After Total Knee Arthroplasty: Secondary Analysis of a Randomized Controlled Trial."
+   "originaltitel": "Movement Pattern Biofeedback Training Improves Short- and Long-term Limb Loading Mechanics During Step Descent After Total Knee Arthroplasty: Secondary Analysis of a Randomized Controlled Trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43113908",
@@ -65,7 +68,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43113908/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Radiographic migration analysis of cementless stems using EBRA versus RSA in total hip arthroplasty: a systematic review and meta-analysis."
+   "originaltitel": "Radiographic migration analysis of cementless stems using EBRA versus RSA in total hip arthroplasty: a systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43112910",
@@ -83,7 +87,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112910/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Randomized controlled trial comparing mechanical axis with anatomical axis alignment in total knee arthroplasty : a radiostereometric analysis study."
+   "originaltitel": "Randomized controlled trial comparing mechanical axis with anatomical axis alignment in total knee arthroplasty : a radiostereometric analysis study.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43112893",
@@ -100,7 +105,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112893/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Additional supination osteotomy within chevron osteotomy improves the radiological outcomes after surgery for hallux valgus at six months' follow-up: a randomized controlled trial."
+   "originaltitel": "Additional supination osteotomy within chevron osteotomy improves the radiological outcomes after surgery for hallux valgus at six months' follow-up: a randomized controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42929478",
@@ -116,7 +122,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42929478/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42924980",
@@ -133,7 +140,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42924980/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Efficacy and safety study of diclofenac epolamine topical patch in accelerating rehabilitation of moderate hamstring strain: A randomized controlled trial."
+   "originaltitel": "Efficacy and safety study of diclofenac epolamine topical patch in accelerating rehabilitation of moderate hamstring strain: A randomized controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42998057",
@@ -170,7 +178,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42720263/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Na-dependent glucose transporter-2 inhibitors, bone mineral density, and fracture risk in type-2 diabetes mellitus with osteoporosis: A meta-analysis of 2,000 patients."
+   "originaltitel": "Na-dependent glucose transporter-2 inhibitors, bone mineral density, and fracture risk in type-2 diabetes mellitus with osteoporosis: A meta-analysis of 2,000 patients.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42708792",
@@ -204,7 +213,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112080/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43008639",
@@ -222,7 +232,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43008639/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Does the number of debridement procedures impact risk of infection in open fractures?"
+   "originaltitel": "Does the number of debridement procedures impact risk of infection in open fractures?",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43091421",
@@ -239,7 +250,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43091421/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Surgical Repair Strategies for Full-Thickness Supraspinatus Tears: A Systematic Review and Meta-Analysis."
+   "originaltitel": "Surgical Repair Strategies for Full-Thickness Supraspinatus Tears: A Systematic Review and Meta-Analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43083944",
@@ -256,7 +268,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43083944/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Analysis of PFNA closed reduction and internal fixation combined with extracorporeal shock wave therapy for intertrochanteric femoral fractures."
+   "originaltitel": "Analysis of PFNA closed reduction and internal fixation combined with extracorporeal shock wave therapy for intertrochanteric femoral fractures.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43008900",
@@ -274,7 +287,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43008900/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Comparative effectiveness of non-pharmacological interventions on postoperative kinesiophobia in total knee arthroplasty: A systematic review and network meta-analysis of randomized controlled trials."
+   "originaltitel": "Comparative effectiveness of non-pharmacological interventions on postoperative kinesiophobia in total knee arthroplasty: A systematic review and network meta-analysis of randomized controlled trials.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43025198",
@@ -308,7 +322,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42993996/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43038553",
@@ -326,7 +341,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43038553/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "AI Predictive Models for Discharge Disposition in Patients Following Primary Total Knee Arthroplasty: Systematic Review and Meta-Analysis."
+   "originaltitel": "AI Predictive Models for Discharge Disposition in Patients Following Primary Total Knee Arthroplasty: Systematic Review and Meta-Analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43017140",
@@ -343,7 +359,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43017140/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Effect of Two Desflurane Concentration-Based Anesthetic Strategies on Flash Visual Evoked Potential Monitoring During Spine Surgery: A Randomized Superiority Trial."
+   "originaltitel": "Effect of Two Desflurane Concentration-Based Anesthetic Strategies on Flash Visual Evoked Potential Monitoring During Spine Surgery: A Randomized Superiority Trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43013818",
@@ -361,7 +378,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43013818/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Prevention of Venous Thromboembolism after Total Hip or Knee Replacement."
+   "originaltitel": "Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43035607",
@@ -378,7 +396,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43035607/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Five-year outcomes after brace-free versus brace-based rehabilitation following isolated anterior cruciate ligament reconstruction with hamstring tendon autograft: long-term follow-up of a randomized controlled trial."
+   "originaltitel": "Five-year outcomes after brace-free versus brace-based rehabilitation following isolated anterior cruciate ligament reconstruction with hamstring tendon autograft: long-term follow-up of a randomized controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43024366",
@@ -396,7 +415,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43024366/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Effectiveness of Digital Health Interventions on Rehabilitation Outcomes in Patients After Total Knee Arthroplasty: Systematic Review and Network Meta-Analysis."
+   "originaltitel": "Effectiveness of Digital Health Interventions on Rehabilitation Outcomes in Patients After Total Knee Arthroplasty: Systematic Review and Network Meta-Analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42999027",
@@ -413,7 +433,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42999027/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "A Pilot Clinical and Experimental Study of Type I Collagen Matrix Implantation Versus Microfracture for Knee Cartilage Defects."
+   "originaltitel": "A Pilot Clinical and Experimental Study of Type I Collagen Matrix Implantation Versus Microfracture for Knee Cartilage Defects.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43009963",
@@ -430,7 +451,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43009963/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Impact of early versus delayed mobilization after arthroscopic rotator cuff repair in small and medium-sized tears: a prospective randomized study."
+   "originaltitel": "Impact of early versus delayed mobilization after arthroscopic rotator cuff repair in small and medium-sized tears: a prospective randomized study.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43033273",
@@ -537,7 +559,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42852924/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42833497",
@@ -553,7 +576,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42833497/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42874227",
@@ -570,7 +594,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42874227/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Impact of symmetrical and asymmetrical foot pronation and arch deformities on three-dimensional pelvic kinematics during standing and walking: A systematic review and Meta-analysis."
+   "originaltitel": "Impact of symmetrical and asymmetrical foot pronation and arch deformities on three-dimensional pelvic kinematics during standing and walking: A systematic review and Meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42994069",
@@ -588,7 +613,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42994069/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Does greater orthoplastic integration reduce deep infection after open tibial fracture? A systematic review and meta-analysis."
+   "originaltitel": "Does greater orthoplastic integration reduce deep infection after open tibial fracture? A systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42981910",
@@ -606,7 +632,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42981910/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Lumbopelvic fixation for high-energy sacral fractures and spinopelvic dissociation: A systematic review and meta-analysis of complications, unplanned revision and implant removal."
+   "originaltitel": "Lumbopelvic fixation for high-energy sacral fractures and spinopelvic dissociation: A systematic review and meta-analysis of complications, unplanned revision and implant removal.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42962541",
@@ -623,7 +650,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42962541/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Union rate and time to union following platelet-rich plasma therapy in fracture nonunion: A systematic review and meta-analysis."
+   "originaltitel": "Union rate and time to union following platelet-rich plasma therapy in fracture nonunion: A systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42950703",
@@ -641,7 +669,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42950703/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Early fecal diversion versus no initial diversion in blunt open pelvic fractures: A systematic review and meta-analysis of pelvic infection and mortality."
+   "originaltitel": "Early fecal diversion versus no initial diversion in blunt open pelvic fractures: A systematic review and meta-analysis of pelvic infection and mortality.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42925795",
@@ -659,7 +688,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42925795/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Long-term outcomes of suture button vs syndesmotic screw fixation for ankle syndesmotic injuries: A systematic review and meta-analysis of randomized controlled trials."
+   "originaltitel": "Long-term outcomes of suture button vs syndesmotic screw fixation for ankle syndesmotic injuries: A systematic review and meta-analysis of randomized controlled trials.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm43062323",
@@ -677,7 +707,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43062323/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "The Incidence of Late Periprosthetic Femoral Fractures by Implant Type-A Systematic Review and Meta-Analysis."
+   "originaltitel": "The Incidence of Late Periprosthetic Femoral Fractures by Implant Type-A Systematic Review and Meta-Analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42946095",
@@ -694,7 +725,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42946095/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Comparative effects of motor-control interventions on neuromuscular and biomechanical outcomes after anterior cruciate ligament reconstruction: A systematic review and network meta-analysis."
+   "originaltitel": "Comparative effects of motor-control interventions on neuromuscular and biomechanical outcomes after anterior cruciate ligament reconstruction: A systematic review and network meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42966216",
@@ -711,7 +743,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42966216/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Incidental dural tears under continuous irrigation in endoscopic lumbar spine surgery: A systematic review and meta-analysis."
+   "originaltitel": "Incidental dural tears under continuous irrigation in endoscopic lumbar spine surgery: A systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42913286",
@@ -728,7 +761,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42913286/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Comparison of short-foot and toe-curl exercises on movement control during single-leg landing after ACL reconstruction: An exploratory randomized controlled trial."
+   "originaltitel": "Comparison of short-foot and toe-curl exercises on movement control during single-leg landing after ACL reconstruction: An exploratory randomized controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42988394",
@@ -782,7 +816,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42815577/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Effect of vitamin D supplementation on bone health in Black, Asian and other non-White ethnic adults: a systematic review and meta-analysis."
+   "originaltitel": "Effect of vitamin D supplementation on bone health in Black, Asian and other non-White ethnic adults: a systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42772691",
@@ -798,7 +833,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42772691/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42701043",
@@ -816,7 +852,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42701043/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Dual-Approach AI for Pediatric Supracondylar Fractures: Multiclass Radiograph Classification with Explainable AI and Diagnostic Meta-analysis of AI-Based Computational Approaches."
+   "originaltitel": "Dual-Approach AI for Pediatric Supracondylar Fractures: Multiclass Radiograph Classification with Explainable AI and Diagnostic Meta-analysis of AI-Based Computational Approaches.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42863360",
@@ -834,7 +871,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42863360/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Meta-analysis of adverse outcomes following soft tissue reconstruction of complex open lower limb fractures."
+   "originaltitel": "Meta-analysis of adverse outcomes following soft tissue reconstruction of complex open lower limb fractures.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42759157",
@@ -852,7 +890,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42759157/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Optimizing perioperative intravenous corticosteroid dosing for postoperative outcomes in total joint arthroplasty: a network meta-analysis."
+   "originaltitel": "Optimizing perioperative intravenous corticosteroid dosing for postoperative outcomes in total joint arthroplasty: a network meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42743767",
@@ -871,7 +910,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42743767/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Association of testosterone replacement therapy on medical and implant-related complications after total knee arthroplasty: a systematic review and meta-analysis."
+   "originaltitel": "Association of testosterone replacement therapy on medical and implant-related complications after total knee arthroplasty: a systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42685462",
@@ -889,7 +929,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42685462/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Artificial intelligence-based versus conventional preoperative templating for tibial and femoral component size estimation in total knee arthroplasty: a systematic review and meta-analysis."
+   "originaltitel": "Artificial intelligence-based versus conventional preoperative templating for tibial and femoral component size estimation in total knee arthroplasty: a systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42784849",
@@ -906,7 +947,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42784849/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Combining three-dimensional ankle exercises with short-foot training improves proprioception and dynamic balance in female karatekas with flatfoot: A randomized controlled trial."
+   "originaltitel": "Combining three-dimensional ankle exercises with short-foot training improves proprioception and dynamic balance in female karatekas with flatfoot: A randomized controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42804769",
@@ -923,7 +965,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42804769/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Exercise Therapy and Education for Young Adults With Persistent Knee Problems After Anterior Cruciate Ligament Reconstruction : A Randomized Clinical Trial."
+   "originaltitel": "Exercise Therapy and Education for Young Adults With Persistent Knee Problems After Anterior Cruciate Ligament Reconstruction : A Randomized Clinical Trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42777425",
@@ -939,7 +982,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777425/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42727261",
@@ -955,7 +999,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42727261/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42700672",
@@ -971,7 +1016,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42700672/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42730713",
@@ -987,7 +1033,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42730713/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42777489",
@@ -1004,7 +1051,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777489/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Characterizing accuracy, retention, and dose-response of an 18-session real-time gait biofeedback program following anterior cruciate ligament reconstruction."
+   "originaltitel": "Characterizing accuracy, retention, and dose-response of an 18-session real-time gait biofeedback program following anterior cruciate ligament reconstruction.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42804936",
@@ -1020,7 +1068,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42804936/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42712049",
@@ -1093,7 +1142,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42594296/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Proximal Junctional Failure After Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis of Predictive Risk Factors."
+   "originaltitel": "Proximal Junctional Failure After Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis of Predictive Risk Factors.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42641204",
@@ -1111,7 +1161,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42641204/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Functional outcomes of patient-specific instrumentation versus conventional instrumentation for unicompartmental knee replacement: A systematic review and meta-analysis."
+   "originaltitel": "Functional outcomes of patient-specific instrumentation versus conventional instrumentation for unicompartmental knee replacement: A systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42617482",
@@ -1129,7 +1180,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42617482/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "High-dose intra-articular versus weight-based peri-articular tranexamic acid in primary total knee arthroplasty: a randomized controlled trial."
+   "originaltitel": "High-dose intra-articular versus weight-based peri-articular tranexamic acid in primary total knee arthroplasty: a randomized controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42607449",
@@ -1147,7 +1199,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42607449/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Effect of axial alignment on patient outcomes following total knee replacement (TKR): a systematic review and meta analysis."
+   "originaltitel": "Effect of axial alignment on patient outcomes following total knee replacement (TKR): a systematic review and meta analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42566984",
@@ -1164,7 +1217,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42566984/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Fixed-loop and adjustable-loop femoral fixation provide comparable outcomes after anterior cruciate ligament reconstruction: A meta-analysis of comparative studies."
+   "originaltitel": "Fixed-loop and adjustable-loop femoral fixation provide comparable outcomes after anterior cruciate ligament reconstruction: A meta-analysis of comparative studies.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42611193",
@@ -1181,7 +1235,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42611193/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Imaging-based prevalence of the peroneus quartus muscle and its association with peroneal tendon pathology: a systematic review and meta-analysis."
+   "originaltitel": "Imaging-based prevalence of the peroneus quartus muscle and its association with peroneal tendon pathology: a systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42612386",
@@ -1198,7 +1253,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42612386/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Injury risk associated with the transition to minimalist footwear in runners: A systematic review and meta-analysis."
+   "originaltitel": "Injury risk associated with the transition to minimalist footwear in runners: A systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42596767",
@@ -1250,7 +1306,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42457076/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Evaluation of spin bias in systematic reviews and meta-analyses comparing Bankart repair with remplissage versus the Latarjet procedure."
+   "originaltitel": "Evaluation of spin bias in systematic reviews and meta-analyses comparing Bankart repair with remplissage versus the Latarjet procedure.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42532463",
@@ -1266,7 +1323,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42532463/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42457075",
@@ -1283,7 +1341,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42457075/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Early electromyography-based low supraspinatus activity exercises after arthroscopic repair of medium-sized rotator cuff tears: a randomized controlled trial."
+   "originaltitel": "Early electromyography-based low supraspinatus activity exercises after arthroscopic repair of medium-sized rotator cuff tears: a randomized controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42390266",
@@ -1299,7 +1358,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42390266/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42383884",
@@ -1317,7 +1377,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42383884/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Effect of oral nutritional supplements on physical functional performance in older patients at nutritional risk discharged with a rehabilitation plan: A randomised controlled trial."
+   "originaltitel": "Effect of oral nutritional supplements on physical functional performance in older patients at nutritional risk discharged with a rehabilitation plan: A randomised controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42437501",
@@ -1335,7 +1396,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42437501/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Rivaroxaban Then Aspirin vs. Aspirin Alone after Total Hip or Knee Arthroplasty."
+   "originaltitel": "Rivaroxaban Then Aspirin vs. Aspirin Alone after Total Hip or Knee Arthroplasty.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42523033",
@@ -1353,7 +1415,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42523033/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Surgical Time Is More Predictive of Suture Contamination During Arthroscopic Rotator Cuff Repair Compared With Skin-Preparation Method: A Prospective Randomized Study on Male Patients."
+   "originaltitel": "Surgical Time Is More Predictive of Suture Contamination During Arthroscopic Rotator Cuff Repair Compared With Skin-Preparation Method: A Prospective Randomized Study on Male Patients.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42496014",
@@ -1369,7 +1432,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42496014/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42457108",
@@ -1385,7 +1449,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42457108/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42504098",
@@ -1401,7 +1466,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42504098/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42480657",
@@ -1417,7 +1483,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42480657/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42480043",
@@ -1519,7 +1586,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42233579/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42370877",
@@ -1537,7 +1605,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42370877/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Management trends and outcomes of femur fractures in children with cerebral palsy: a systematic review and meta-analysis."
+   "originaltitel": "Management trends and outcomes of femur fractures in children with cerebral palsy: a systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42299674",
@@ -1555,7 +1624,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42299674/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Effect of oral nutritional supplements on mortality and hospital admissions in older hip fracture patients at nutritional risk: secondary analysis of a randomised controlled trial."
+   "originaltitel": "Effect of oral nutritional supplements on mortality and hospital admissions in older hip fracture patients at nutritional risk: secondary analysis of a randomised controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42302095",
@@ -1574,7 +1644,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42302095/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Incisional Infiltration of Liposomal Bupivacaine in Geriatric Hip Fracture Surgery: A Randomized Parallel-Group Trial."
+   "originaltitel": "Incisional Infiltration of Liposomal Bupivacaine in Geriatric Hip Fracture Surgery: A Randomized Parallel-Group Trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42242426",
@@ -1591,7 +1662,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42242426/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Paraspinal musculature and adjacent segment disease after lumbar fusion: a systematic review and meta-analysis of fusion with and without posterior instrumentation."
+   "originaltitel": "Paraspinal musculature and adjacent segment disease after lumbar fusion: a systematic review and meta-analysis of fusion with and without posterior instrumentation.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42249596",
@@ -1609,7 +1681,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42249596/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "The Effects of Visual Training on Balance and Functional Recovery After Lower Extremity Injuries: A Systematic Review and Meta-analysis."
+   "originaltitel": "The Effects of Visual Training on Balance and Functional Recovery After Lower Extremity Injuries: A Systematic Review and Meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42338183",
@@ -1714,7 +1787,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42084138/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Daytime Versus After-hours Surgical Fixation of Pediatric Supracondylar Humeral Fractures: A Meta-analysis."
+   "originaltitel": "Daytime Versus After-hours Surgical Fixation of Pediatric Supracondylar Humeral Fractures: A Meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42200558",
@@ -1730,7 +1804,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42200558/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42162891",
@@ -1746,7 +1821,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42162891/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42169443",
@@ -1763,7 +1839,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42169443/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Association Between Autograft Choice and Risk of Contralateral ACL Injury in Patients ≤25 Years of Age: A Systematic Review and Meta-analysis."
+   "originaltitel": "Association Between Autograft Choice and Risk of Contralateral ACL Injury in Patients ≤25 Years of Age: A Systematic Review and Meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42116541",
@@ -1780,7 +1857,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42116541/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "A Comparison of Arthroscopic Bankart Repair and the Latarjet Procedure in Contact Athletes With Anterior Shoulder Instability: A Systematic Review and Meta-analysis."
+   "originaltitel": "A Comparison of Arthroscopic Bankart Repair and the Latarjet Procedure in Contact Athletes With Anterior Shoulder Instability: A Systematic Review and Meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42114824",
@@ -1797,7 +1875,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42114824/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "A Slim-Fit Knee Brace for Young Adults With a Symptomatic Knee Following Anterior Cruciate Ligament Reconstruction: A Feasibility Randomized Controlled Trial."
+   "originaltitel": "A Slim-Fit Knee Brace for Young Adults With a Symptomatic Knee Following Anterior Cruciate Ligament Reconstruction: A Feasibility Randomized Controlled Trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42177938",
@@ -1813,7 +1892,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42177938/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42080480",
@@ -1899,7 +1979,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41945463/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Intervention components, training dose, and adherence in exercise-based prevention of hamstring strain injury in football: a systematic review and meta-analysis."
+   "originaltitel": "Intervention components, training dose, and adherence in exercise-based prevention of hamstring strain injury in football: a systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41991400",
@@ -1986,7 +2067,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41786257/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "A Combined Multi-Route Regimen of Multiple Low-Dose Intravenous and Periarticular Dexamethasone Improves Perioperative Outcomes After Total Knee Arthroplasty: A Prospective, Double-Blind, Randomized Controlled Trial."
+   "originaltitel": "A Combined Multi-Route Regimen of Multiple Low-Dose Intravenous and Periarticular Dexamethasone Improves Perioperative Outcomes After Total Knee Arthroplasty: A Prospective, Double-Blind, Randomized Controlled Trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41847834",
@@ -2002,7 +2084,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41847834/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41865808",
@@ -2056,7 +2139,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41755546/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Comparing the efficacy of chlorhexidine and povidone-iodine for surgical site disinfection: a systematic review and meta-analysis from randomized controlled trials."
+   "originaltitel": "Comparing the efficacy of chlorhexidine and povidone-iodine for surgical site disinfection: a systematic review and meta-analysis from randomized controlled trials.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41719009",
@@ -2073,7 +2157,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41719009/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Prevalence, Incidence, Severity, and Anatomical Location of Overuse Injuries in Male and Female Ballet Dancers: A Systematic Review and Meta-Analysis."
+   "originaltitel": "Prevalence, Incidence, Severity, and Anatomical Location of Overuse Injuries in Male and Female Ballet Dancers: A Systematic Review and Meta-Analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41622914",
@@ -2092,7 +2177,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41622914/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Outcome of ankle fractures in children: an updated systematic review and meta-analysis."
+   "originaltitel": "Outcome of ankle fractures in children: an updated systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41769928",
@@ -2108,7 +2194,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41769928/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "aaos-feb",
@@ -2141,7 +2228,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41614388/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41614362",
@@ -2157,7 +2245,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41614362/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41491947",
@@ -2175,7 +2264,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41491947/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Risk prediction models for blood transfusion in patients undergoing total hip and knee arthroplasty: a systematic review and meta-analysis."
+   "originaltitel": "Risk prediction models for blood transfusion in patients undergoing total hip and knee arthroplasty: a systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41508374",
@@ -2295,7 +2385,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41414717/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Effects of core-lower limb coordinated Pilates on gait and balance in women with flexible pes planus: a pilot randomized controlled trial."
+   "originaltitel": "Effects of core-lower limb coordinated Pilates on gait and balance in women with flexible pes planus: a pilot randomized controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41467767",
@@ -2348,7 +2439,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41243400/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "The ALPS classification: Predicting ACL graft failure based on deviation from mean posterior tibial slope-A systematic review and meta-analysis."
+   "originaltitel": "The ALPS classification: Predicting ACL graft failure based on deviation from mean posterior tibial slope-A systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41235441",
@@ -2365,7 +2457,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41235441/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "All-inside anterior cruciate ligament reconstruction exhibited superior functional outcomes but increased knee laxity to the traditional technique in mid-to-long term: A systematic review and meta-analysis."
+   "originaltitel": "All-inside anterior cruciate ligament reconstruction exhibited superior functional outcomes but increased knee laxity to the traditional technique in mid-to-long term: A systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41190954",
@@ -2382,7 +2475,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41190954/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Clinical effects of different remnant-preserving versus standard nonpreserving techniques in anterior cruciate ligament reconstruction: A systematic review and meta-analysis."
+   "originaltitel": "Clinical effects of different remnant-preserving versus standard nonpreserving techniques in anterior cruciate ligament reconstruction: A systematic review and meta-analysis.",
+   "nachholVersuche": 1
   },
   {
    "id": "pm41186016",
@@ -2399,7 +2493,8 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/41186016/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Prehabilitation enhances functional and structural recovery following anterior cruciate ligament reconstruction: A randomized controlled trial."
+   "originaltitel": "Prehabilitation enhances functional and structural recovery following anterior cruciate ligament reconstruction: A randomized controlled trial.",
+   "nachholVersuche": 1
   },
   {
    "id": "gon-s3",
