@@ -1,8 +1,18 @@
 {
  "version": 1,
- "generated": "2026-12-02T05:30:32.421Z",
+ "generated": "2026-12-02T08:37:19.692Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
+ "diagnose": {
+  "lauf": "2026-12-02T08:37:19.686Z",
+  "ki": "Gemini",
+  "versucht": 0,
+  "kurzOk": 0,
+  "irrelevant": 0,
+  "nachgeholt": 0,
+  "gruende": {},
+  "beispiele": []
+ },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
   {
