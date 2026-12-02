@@ -24,7 +24,7 @@ const MODEL_SEARCH = process.env.OURADAR_MODEL_SEARCH || "claude-sonnet-5-5";
 const MAX_NEW_PER_RUN = 25;
 const START = Date.now();
 const BUDGET_MIN = Number(process.env.OURADAR_BUDGET_MIN || 70);   // danach keine KI-Zusammenfassungen mehr in diesem Lauf
-const MAX_AI_LOCAL = Number(process.env.OURADAR_MAX_AI || 8);       // freies Modell: höchstens so viele Zusammenfassungen pro Lauf
+const MAX_AI_LOCAL = Number(process.env.OURADAR_MAX_AI || 15);       // freies Modell: höchstens so viele Zusammenfassungen pro Lauf
 const SUMMARY_TYPES = /^(RCT|Meta-Analyse|Syst\. Review|Leitlinie)$/i; // nur hochwertige Studientypen werden zusammengefasst
 const minutes = () => (Date.now() - START) / 60000;      // Kostenbremse: höchstens so viele neue Studien pro Lauf
 const MAX_ITEMS = 400;           // so viele Einträge bleiben im Feed
@@ -181,7 +181,7 @@ async function local(prompt) {
             { role: "system", content: "Du bist ein sorgfältiger medizinischer Fachübersetzer. Du gibst ausschließlich Informationen wieder, die im gelieferten Text stehen. Du erfindest nichts. Du antwortest nur mit gültigem JSON." },
             { role: "user", content: prompt }
           ],
-          temperature: 0, top_p: 1, max_tokens: 600, response_format: { type: "json_object" }
+          temperature: 0, top_p: 1, max_tokens: 1000, response_format: { type: "json_object" }
         })
       });
       if (r.ok) { const j = await r.json(); return j.choices?.[0]?.message?.content || ""; }
@@ -193,7 +193,7 @@ async function local(prompt) {
 }
 
 // ---------- Prüfungen gegen erfundene Inhalte ----------
-const NUMWORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, twenty: 20, hundred: 100, single: 1, double: 2, twice: 2, half: 0.5, first: 1, second: 2, third: 3 };
+const NUMWORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90, hundred: 100, thousand: 1000, single: 1, double: 2, twice: 2, half: 0.5, first: 1, second: 2, third: 3 };
 const normNum = x => { let v = x.replace(/\s/g, "").replace(/(\d)[.,](\d{3})(?!\d)/g, "$1$2").replace(",", "."); const n = Number(v); return isFinite(n) ? String(n) : v; };
 function numbersIn(text) { return (String(text).match(/\d+(?:[.,]\d+)*(?:[.,]\d+)?/g) || []).map(normNum); }
 function sourceNumbers(src) {
@@ -210,8 +210,22 @@ export function checkAgainstSource(out, src) {
   // Empfehlungen nur, wenn die Quelle selbst eine ausspricht
   if (/(empfehl|sollte[n]? |sollen |muss |müssen |indiziert|Therapie der Wahl)/i.test(out) && !/(recommend|should|must|guideline|suggest|advis)/i.test(src))
     return "Empfehlung, die nicht in der Quelle steht";
-  if (out.length > 600) return "zu lang";
+  if (out.length > 900) return "zu lang";
   return null;
+}
+
+// Prüft Satz für Satz: Sätze mit nicht belegten Zahlen/Empfehlungen werden entfernt,
+// der Rest bleibt erhalten (statt die ganze Zusammenfassung zu verwerfen).
+const splitSaetze = t => String(t || "").trim().split(/(?<=[.!?])\s+(?=[A-ZÄÖÜ0-9„"])/).map(x => x.trim()).filter(Boolean);
+export function filterSentences(text, src, maxLen = 700) {
+  const keep = [], dropped = [];
+  for (const satz of splitSaetze(text)) {
+    const grund = checkAgainstSource(satz, src);
+    if (grund) { dropped.push(grund); continue; }
+    if ((keep.join(" ") + " " + satz).trim().length > maxLen) { dropped.push("gekürzt (Länge)"); break; }
+    keep.push(satz);
+  }
+  return { text: keep.join(" "), dropped };
 }
 
 // Einheitlicher Zugang: Claude (falls Schlüssel) > freies Modell > Gemini
@@ -251,12 +265,12 @@ Regeln:
 - Deutsch, prägnant.`;
 
 async function summarizeStudyStrict(a) {
-  const prompt = `Aufgabe: Gib die folgende englische Publikation auf Deutsch wieder. STRENGE REGELN:
-1. Verwende NUR Informationen aus Titel und Abstract unten. Nichts hinzufügen, nichts schlussfolgern, kein Hintergrundwissen.
-2. Übernimm Zahlen exakt so, wie sie im Abstract stehen. Keine Zahl, die nicht im Abstract steht. Keine Dosierungen, keine Rechenergebnisse.
-3. Keine eigenen Empfehlungen. "fazit" ist ausschließlich die Schlussfolgerung der Autoren aus dem Abstract (Abschnitt CONCLUSION/INTERPRETATION), sinngemäß übersetzt. Gibt es keine, dann "".
-4. Wenn du etwas nicht sicher aus dem Text entnehmen kannst, lass das Feld leer ("").
-5. Kurz und sachlich.
+  const prompt = `Aufgabe: Gib die folgende englische Publikation auf Deutsch wieder. REGELN:
+1. Verwende NUR Informationen aus Titel und Abstract unten. Kein Hintergrundwissen, keine eigenen Schlussfolgerungen.
+2. Zahlen exakt wie im Abstract übernehmen (nur Dezimalpunkt durch Komma ersetzen). NICHT runden, NICHT umrechnen, NICHT selbst ausrechnen (z. B. keine Gruppengrößen, die nicht dastehen).
+3. Keine eigenen Empfehlungen. "fazit" = nur die Schlussfolgerung der Autoren aus dem Abstract, sinngemäß übersetzt.
+4. Kurze, einfache Sätze. "worum" höchstens 2 Sätze, "ergebnis" höchstens 3 Sätze. Lieber weniger Zahlen als falsche.
+5. Fülle "worum" und "ergebnis" immer aus, sofern das Abstract dazu etwas sagt. Nur wenn es wirklich nichts hergibt: "".
 
 Titel: ${a.title}
 Typ: ${a.st}
@@ -265,13 +279,13 @@ ${a.abstract}
 
 Antworte nur mit JSON:
 {"titel": "deutsche Übersetzung des Titels",
- "worum": "1 Satz: Fragestellung und Studiendesign/Fallzahl laut Abstract",
- "ergebnis": "1–2 Sätze: Hauptergebnis laut Abstract",
- "fazit": "1 Satz: Schlussfolgerung der Autoren laut Abstract",
+ "worum": "Fragestellung, Studiendesign und Fallzahl laut Abstract",
+ "ergebnis": "Hauptergebnisse laut Abstract",
+ "fazit": "Schlussfolgerung der Autoren laut Abstract",
  "relevant": true oder false (false nur, wenn das Thema nichts mit Orthopädie/Unfallchirurgie zu tun hat),
  "bereich": Liste aus "trauma","alter","endo","fuss","knie","schulter","ws","kinder","infekt"}`;
   const s = await llm(prompt);
-  return { titel: s.titel, kurz: [s.worum, s.ergebnis].filter(Boolean).join(" "), praxis: s.fazit || "", relevant: s.relevant, bereich: s.bereich, praxisLabel: "Fazit der Autoren (laut Abstract)" };
+  return { titel: s.titel, kurz: [s.worum, s.ergebnis].filter(Boolean).join(" "), teile: [s.worum, s.ergebnis], praxis: s.fazit || "", relevant: s.relevant, bereich: s.bereich, praxisLabel: "Fazit der Autoren (laut Abstract)" };
 }
 
 async function summarizeStudy(a) {
@@ -384,6 +398,51 @@ async function awmfRegister(feed, known, blocked) {
   return { added, awmfStand: next };
 }
 
+// ---------- Zusammenfassung anwenden (mit satzweiser Prüfung) ----------
+async function applySummary(a, base, diag) {
+  diag.versucht++;
+  try {
+    const s = await summarizeStudy(a);
+    if (s.relevant === false) { log("nicht relevant:", a.pmid); diag.irrelevant++; return "irrelevant"; }
+    const src = a.title + "\n" + a.abstract;
+    const pTitel = checkAgainstSource(s.titel, src);
+    if (pTitel) { log("Titel verworfen", a.pmid, pTitel); diag.gruende["Titel: " + pTitel.split(":")[0]] = (diag.gruende["Titel: " + pTitel.split(":")[0]] || 0) + 1; }
+    // Kurzfassung: worum + ergebnis getrennt prüfen, nur belegte Sätze behalten
+    const teile = (s.teile || [s.kurz]).map(t => filterSentences(t, src, 450));
+    const kurz = teile.map(t => t.text).filter(Boolean).join(" ");
+    const fazit = filterSentences(s.praxis, src, 350);
+    const alleGruende = [...teile.flatMap(t => t.dropped), ...fazit.dropped];
+    for (const g of alleGruende) { const k = g.split(":")[0]; diag.gruende[k] = (diag.gruende[k] || 0) + 1; }
+    if (alleGruende.length) log("Sätze entfernt", a.pmid, alleGruende.join(" | "));
+    const kurzOk = kurz.length >= 60;
+    if (!kurzOk) {
+      const k = (s.kurz || "").trim() ? "Kurzfassung nach Prüfung zu kurz" : "Modell lieferte keine Kurzfassung";
+      diag.gruende[k] = (diag.gruende[k] || 0) + 1;
+      if (diag.beispiele.length < 8) diag.beispiele.push({ pmid: a.pmid, grund: k, entfernt: alleGruende.slice(0, 4), modell: String(s.kurz || "").slice(0, 300) });
+    } else diag.kurzOk++;
+    Object.assign(base, {
+      titel: (!pTitel && s.titel) ? s.titel : a.title, originaltitel: a.title,
+      kurz: kurzOk ? kurz : "",
+      praxis: kurzOk ? fazit.text : "",
+      bereich: cleanBereich(s.bereich).length ? cleanBereich(s.bereich) : (base.bereich || a.bereich),
+      ki: !!(kurzOk || (!pTitel && s.titel))
+    });
+    if (s.praxisLabel && base.praxis) base.praxisLabel = s.praxisLabel; else delete base.praxisLabel;
+    return kurzOk ? "ok" : "nurTitel";
+  } catch (e) {
+    log("Zusammenfassung fehlgeschlagen", a.pmid, e.message);
+    const k = "Fehler: " + String(e.message).slice(0, 60);
+    diag.gruende[k] = (diag.gruende[k] || 0) + 1;
+    return "fehler";
+  }
+}
+
+async function pubmedFetch(pmids) {
+  if (!pmids.length) return [];
+  const xml = await getText(`${EUTILS}efetch.fcgi?db=pubmed&retmode=xml&tool=ouradar&id=${pmids.join(",")}`);
+  return parsePubmedXml(xml);
+}
+
 // ---------- Hauptablauf ----------
 const cleanBereich = b => (Array.isArray(b) ? b : []).filter(k => BEREICH_KEYS.includes(k));
 
@@ -415,6 +474,7 @@ export async function main() {
   try { studies = await pubmedNew(known); } catch (e) { log("PubMed übersprungen:", e.message); }
   log(studies.length, "neue Publikationen gefunden");
   let aiCount = 0;
+  const diag = { lauf: new Date().toISOString(), ki: API_KEY ? "Claude" : LOCAL_OK ? "freies Modell" : GEMINI_KEY ? "Gemini" : "keine", versucht: 0, kurzOk: 0, irrelevant: 0, nachgeholt: 0, gruende: {}, beispiele: [] };
   for (const a of studies) {
     const id = "pm" + a.pmid;
     if (blocked.has(id)) continue;
@@ -431,30 +491,34 @@ export async function main() {
     }
     if (wantAI) {
       aiCount++;
-      try {
-        const s = await summarizeStudy(a);
-        if (s.relevant === false) { log("nicht relevant:", a.pmid); blocked.add(id); continue; }
-        const src = a.title + "\n" + a.abstract;
-        const pTitel = checkAgainstSource(s.titel, src);
-        const pKurz = checkAgainstSource(s.kurz, src);
-        const pPraxis = checkAgainstSource(s.praxis, src);
-        if (pTitel) log("Titel verworfen", a.pmid, pTitel);
-        if (pKurz) log("Kurzfassung verworfen", a.pmid, pKurz);
-        if (pPraxis) log("Fazit verworfen", a.pmid, pPraxis);
-        const kurzOk = !pKurz && s.kurz;
-        Object.assign(base, {
-          titel: (!pTitel && s.titel) ? s.titel : a.title, originaltitel: a.title,
-          kurz: kurzOk ? s.kurz : "",
-          praxis: (kurzOk && !pPraxis) ? (s.praxis || "") : "",
-          bereich: cleanBereich(s.bereich).length ? cleanBereich(s.bereich) : a.bereich,
-          ki: !!(kurzOk || (!pTitel && s.titel))
-        });
-        if (s.praxisLabel && base.praxis) base.praxisLabel = s.praxisLabel;
-      } catch (e) { log("Zusammenfassung fehlgeschlagen", a.pmid, e.message); }
+      const r = await applySummary(a, base, diag);
+      if (r === "irrelevant") { blocked.add(id); continue; }
       log(`KI ${aiCount} fertig nach ${minutes().toFixed(1)} min`);
     }
     added.push(base);
   }
+
+  // 2a) Nachholen: ältere Einträge, die bisher nur einen Titel haben, erneut zusammenfassen
+  const offen = items.filter(i => i.quelleTyp === "pubmed" && !i.kurz && /^pm\d+$/.test(i.id) && SUMMARY_TYPES.test((i.status || "").split(" · ")[0]) && (i.nachholVersuche || 0) < 2);
+  const frei = (!API_KEY && LOCAL_OK) ? Math.max(0, MAX_AI_LOCAL - aiCount) : (API_KEY ? 20 : 0);
+  if (HAS_AI() && frei > 0 && offen.length && minutes() < BUDGET_MIN) {
+    const batch = offen.slice(0, frei);
+    log(`Nachholen: ${batch.length} von ${offen.length} Einträgen ohne Kurzfassung`);
+    let arts = [];
+    try { arts = await pubmedFetch(batch.map(i => i.id.slice(2))); } catch (e) { log("Nachholen: PubMed nicht erreichbar", e.message); }
+    for (const a of arts) {
+      if (minutes() > BUDGET_MIN) break;
+      const it = items.find(i => i.id === "pm" + a.pmid);
+      if (!it || !a.abstract) continue;
+      it.nachholVersuche = (it.nachholVersuche || 0) + 1;
+      aiCount++;
+      const r = await applySummary(a, it, diag);
+      if (r === "irrelevant") { blocked.add(it.id); continue; }
+      if (r === "ok") { diag.nachgeholt++; delete it.nachholVersuche; }
+      log(`Nachholen ${aiCount} fertig nach ${minutes().toFixed(1)} min`);
+    }
+  }
+  log(`Prüfung: ${diag.kurzOk}/${diag.versucht} mit Kurzfassung`, JSON.stringify(diag.gruende));
 
   // 2b) AWMF per KI-Websuche (wöchentlich, nur mit Claude-Schlüssel)
   const lastAwmf = feed.lastAwmfCheck ? Date.parse(feed.lastAwmfCheck) : 0;
@@ -481,7 +545,7 @@ export async function main() {
 
   // ältere Einträge derselben AWMF-Leitlinie ausblenden, wenn ein neuer Stand dazukommt
   const awmfNeu = new Set(added.filter(a => a.quelleTyp === "awmf-register").map(a => a.id.replace(/-\d{4}-\d{2}$/, "")));
-  const itemsOhneAlt = items.filter(i => !(i.quelleTyp === "awmf-register" && awmfNeu.has(i.id.replace(/-\d{4}-\d{2}$/, ""))));
+  const itemsOhneAlt = items.filter(i => !blocked.has(i.id)).filter(i => !(i.quelleTyp === "awmf-register" && awmfNeu.has(i.id.replace(/-\d{4}-\d{2}$/, ""))));
   const all = [...added, ...itemsOhneAlt]
     .sort((a, b) => (b.datum || "").localeCompare(a.datum || ""))
     .slice(0, MAX_ITEMS);
@@ -490,6 +554,7 @@ export async function main() {
     generated: new Date().toISOString(),
     lastAwmfCheck,
     awmfStand,
+    diagnose: diag,
     hinweis: "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
     items: all
   };
