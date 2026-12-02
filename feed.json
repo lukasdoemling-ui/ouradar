@@ -1,10 +1,62 @@
 {
  "version": 1,
- "generated": "2026-12-01T06:23:31.119Z",
+ "generated": "2026-12-02T05:30:32.421Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43116475",
+   "typ": "studie",
+   "status": "RCT · Acta Anaesthesiol Scand",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Plexus-brachialis-Blockade versus Hämatomblock bei der Reposition distaler Radiusfrakturen: Statistischer Analyseplan für die BLOCK-Studie.",
+   "quelle": "Harwood et al., Acta Anaesthesiol Scand 2027 · PMID 43116475",
+   "kurz": "Dieser statistische Analyseplan beschreibt die multizentrische, verdeckt zugewiesene, auswerter- und analystenverblindete, randomisierte, kontrollierte Überlegenheitsstudie (1:1-Zuteilung, geplante Fallzahl: 1716, Rekrutierungsstopp am 24. August 2026 nach präspezifizierter Zwischenanalyse mit 1039 eingeschlossenen Teilnehmenden) zum Vergleich von Nutzen und Schaden einer ultraschallgeführten Plexus-brachialis-Blockade mit einem Hämatomblock bei der geschlossenen Reposition einer distalen Radiusfraktur.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43116475/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Brachial-Plexus-Block Versus Haematoma-Block for Distal Radius Fracture Reduction: Statistical Analysis Plan for the BLOCK Trial."
+  },
+  {
+   "id": "pm43114953",
+   "typ": "studie",
+   "status": "RCT · J Orthop Sports Phys Ther",
+   "datum": "2026-12",
+   "bereich": [
+    "endo",
+    "knie"
+   ],
+   "titel": "Bewegungsmuster-Biofeedback-Training verbessert die kurz- und langfristige Belastungsmechanik der Extremitäten beim Stufenabstieg nach Knietotalendoprothese: Sekundäranalyse einer randomisierten kontrollierten Studie.",
+   "quelle": "Thomsen-Freitas et al., J Orthop Sports Phys Ther 2026 · PMID 43114953",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43114953/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Movement Pattern Biofeedback Training Improves Short- and Long-term Limb Loading Mechanics During Step Descent After Total Knee Arthroplasty: Secondary Analysis of a Randomized Controlled Trial."
+  },
+  {
+   "id": "pm43113908",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arch Orthop Trauma Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Röntgenologische Migrationsanalyse zementfreier Schäfte mittels EBRA versus RSA in der Hüfttotalendoprothetik: ein systematisches Review und eine Meta-Analyse.",
+   "quelle": "Willmann et al., Arch Orthop Trauma Surg 2026 · PMID 43113908",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113908/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Radiographic migration analysis of cementless stems using EBRA versus RSA in total hip arthroplasty: a systematic review and meta-analysis."
+  },
   {
    "id": "pm43112910",
    "typ": "studie",
@@ -443,6 +495,25 @@
    "originaltitel": "Vegetarian and Vegan Diets and the Risk of Hip Fracture in Adults: A Systematic Review and Meta-analysis."
   },
   {
+   "id": "pm43119497",
+   "typ": "studie",
+   "status": "RCT · Appl Nurs Res",
+   "datum": "2026-10",
+   "bereich": [
+    "endo",
+    "knie"
+   ],
+   "titel": "Wirkung einer pflegegeleiteten Virtual-Reality-Intervention auf Schmerzen, Angst und Schlafqualität nach Knie-Totalendoprothetik: Eine randomisierte kontrollierte Studie.",
+   "quelle": "Şahin et al., Appl Nurs Res 2026 · PMID 43119497",
+   "kurz": "In dieser monozentrischen, randomisierten kontrollierten Parallelgruppenstudie mit 104 eingeschlossenen und 94 abschließenden Patienten (Interventionsgruppe n = 52; Kontrollgruppe n = 42) wurde die Wirksamkeit einer pflegegeleiteten Virtual-Reality-Intervention auf postoperative Schmerzen, Angst und wahrgenommene Schlafqualität nach Knie-Totalendoprothetik untersucht. Im Vergleich zur Kontrollgruppe berichteten die Patienten der Interventionsgruppe nach der Intervention über signifikant niedrigere postoperative Schmerz- und Angstwerte sowie eine signifikant höhere wahrgenommene Schlafqualität.",
+   "praxis": "Pflegegeleitete Virtual Reality könnte eine wirksame nicht-pharmakologische Ergänzung zur routinemäßigen postoperativen Pflege sein, um Schmerzen und Angst zu reduzieren sowie die wahrgenommene Schlafqualität während der frühen Erholung nach Knie-Totalendoprothetik zu verbessern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119497/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of a nurse-guided virtual reality intervention on pain, anxiety, and sleep quality after total knee arthroplasty: A randomized controlled trial.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42852924",
    "typ": "studie",
    "status": "RCT · Foot Ankle Int",
@@ -685,6 +756,23 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate."
+  },
+  {
+   "id": "pm42815577",
+   "typ": "studie",
+   "status": "Meta-Analyse · Am J Clin Nutr",
+   "datum": "2026-09",
+   "bereich": [
+    "kinder"
+   ],
+   "titel": "Wirkung einer Vitamin-D-Supplementierung auf die Knochengesundheit bei Erwachsenen schwarzer, asiatischer und anderer nicht-weißer Ethnien: eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "quelle": "Dong et al., Am J Clin Nutr 2026 · PMID 42815577",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42815577/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of vitamin D supplementation on bone health in Black, Asian and other non-White ethnic adults: a systematic review and meta-analysis."
   },
   {
    "id": "pm42772691",
