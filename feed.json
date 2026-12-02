@@ -1,19 +1,114 @@
 {
  "version": 1,
- "generated": "2026-12-02T09:06:36.003Z",
+ "generated": "2026-12-02T09:28:45.671Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "diagnose": {
-  "lauf": "2026-12-02T09:00:21.260Z",
+  "lauf": "2026-12-02T09:21:49.127Z",
   "ki": "Claude",
   "versucht": 93,
-  "kurzOk": 0,
-  "irrelevant": 0,
-  "nachgeholt": 0,
+  "kurzOk": 81,
+  "irrelevant": 2,
+  "nachgeholt": 81,
   "gruende": {
-   "Fehler: Kein JSON in Antwort": 93
+   "Zahl nicht in der Quelle": 26,
+   "Gegenprüfung": 212,
+   "Kurzfassung nach Prüfung zu kurz": 10,
+   "gekürzt (Länge)": 88,
+   "Gegenprüfung nicht möglich": 3,
+   "Empfehlung, die nicht in der Quelle steht": 3
   },
-  "beispiele": []
+  "beispiele": [
+   {
+    "pmid": "43114953",
+    "grund": "Kurzfassung nach Prüfung zu kurz",
+    "entfernt": [
+     "Zahl nicht in der Quelle: 138",
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt"
+    ],
+    "modell": "Untersucht wird, ob ein 10-wöchiges Bewegungsmuster-Biofeedback-Training (MOVE) die Belastungsmechanik beim Schrittabstieg nach einseitiger primärer Knieendoprothese verbessert, verglichen mit einer Kontrollgruppe. Es handelt sich um eine explorative Sekundäranalyse einer randomisiert-kontrollierten"
+   },
+   {
+    "pmid": "43083944",
+    "grund": "Kurzfassung nach Prüfung zu kurz",
+    "entfernt": [
+     "gekürzt (Länge)",
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt"
+    ],
+    "modell": "Untersucht wurde, ob die Kombination aus PFNA-Fixation und extrakorporaler Stoßwellentherapie (ESWT) bei intertrochantären Femurfrakturen einen therapeutischen Nutzen hat. Es handelte sich um eine randomisierte kontrollierte Studie mit 60 Patienten, die auf zwei Gruppen zu je 30 Patienten verteilt w"
+   },
+   {
+    "pmid": "42784849",
+    "grund": "Kurzfassung nach Prüfung zu kurz",
+    "entfernt": [
+     "Zahl nicht in der Quelle: 34",
+     "gekürzt (Länge)",
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt"
+    ],
+    "modell": "Untersucht wurde, ob ein Training aus dreidimensionalen Sprunggelenksübungen kombiniert mit Short-Foot-Übungen besser wirkt als Short-Foot-Übungen allein. Die Studie war eine randomisierte kontrollierte Studie mit 34 weiblichen Karateathletinnen mit Plattfuß, die auf zwei Gruppen mit je 17 Teilnehme"
+   },
+   {
+    "pmid": "42804769",
+    "grund": "Kurzfassung nach Prüfung zu kurz",
+    "entfernt": [
+     "gekürzt (Länge)",
+     "gekürzt (Länge)",
+     "Gegenprüfung nicht möglich",
+     "Gegenprüfung: nicht belegt"
+    ],
+    "modell": "Es wird untersucht, ob eine physiotherapeutisch betreute Übungstherapie mit Aufklärung besser ist als eine einmalige Aufklärungssitzung mit selbstständig durchzuführenden Übungen bei jungen Erwachsenen mit anhaltenden Knieproblemen nach einer vorderen Kreuzbandplastik. Es handelt sich um eine random"
+   },
+   {
+    "pmid": "42777425",
+    "grund": "Kurzfassung nach Prüfung zu kurz",
+    "entfernt": [
+     "gekürzt (Länge)",
+     "Empfehlung, die nicht in der Quelle steht",
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt"
+    ],
+    "modell": "Die Studie untersuchte, ob die Kombination aus multimodaler Analgesie und achtsamkeitsbasierter Stressreduktion nach einer Spondylodese Schmerzen, Rehabilitation und Schlafqualität verbessert. Es handelte sich um eine randomisierte kontrollierte Studie an einem Zentrum mit 124 Patienten, die 1:1 ein"
+   },
+   {
+    "pmid": "42730713",
+    "grund": "Kurzfassung nach Prüfung zu kurz",
+    "entfernt": [
+     "gekürzt (Länge)",
+     "gekürzt (Länge)",
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt"
+    ],
+    "modell": "Es wurde untersucht, ob Kreatin-Supplementierung zusammen mit einer physikalischen Rehabilitation Schmerz, Sehnendicke, Körperzusammensetzung und neuromuskuläre Leistung bei Athleten mit Patellasehnentendinopathie verbessert. Die Studie war eine randomisierte, dreifach verblindete Studie mit 20 Athl"
+   },
+   {
+    "pmid": "42777489",
+    "grund": "Kurzfassung nach Prüfung zu kurz",
+    "entfernt": [
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt",
+     "Gegenprüfung: nicht belegt"
+    ],
+    "modell": "Untersucht wurde, wie genau, wie dauerhaft und in welcher Dosis ein Echtzeit-Gangbiofeedback nach einer Kreuzbandplastik (ACLR) wirkt, da Betroffene oft eine verringerte erste Peak-vGRF in der frühen Standphase zeigen. Es handelt sich um eine RCT mit 13 Teilnehmenden, die über 6 Wochen 18 Sitzungen "
+   },
+   {
+    "pmid": "42566984",
+    "grund": "Kurzfassung nach Prüfung zu kurz",
+    "entfernt": [
+     "Zahl nicht in der Quelle: 22",
+     "gekürzt (Länge)",
+     "gekürzt (Länge)",
+     "Gegenprüfung nicht möglich"
+    ],
+    "modell": "Verglichen wurden klinische Ergebnisse, Kniestabilität und Komplikationen bei Oberschenkel-Aufhängefixierungen mit fester und mit verstellbarer Schlaufe bei der Kreuzbandplastik (VKB). Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse nach PRISMA, in die 22 vergleichende Studien"
+   }
+  ],
+  "nurFazit": 3
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -43,7 +138,7 @@
     "endo",
     "knie"
    ],
-   "titel": "Bewegungsmuster-Biofeedback-Training verbessert die kurz- und langfristige Belastungsmechanik der Extremitäten beim Stufenabstieg nach Knietotalendoprothese: Sekundäranalyse einer randomisierten kontrollierten Studie.",
+   "titel": "Bewegungsmuster-Biofeedback-Training verbessert die Belastungsmechanik der Gliedmaßen beim Schrittabstieg kurz- und langfristig nach Knieendoprothese: Sekundäranalyse einer randomisiert-kontrollierten Studie",
    "quelle": "Thomsen-Freitas et al., J Orthop Sports Phys Ther 2026 · PMID 43114953",
    "kurz": "",
    "praxis": "",
@@ -51,7 +146,7 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Movement Pattern Biofeedback Training Improves Short- and Long-term Limb Loading Mechanics During Step Descent After Total Knee Arthroplasty: Secondary Analysis of a Randomized Controlled Trial.",
-   "nachholVersuche": 1
+   "nachholVersuche": 2
   },
   {
    "id": "pm43113908",
@@ -61,15 +156,15 @@
    "bereich": [
     "endo"
    ],
-   "titel": "Röntgenologische Migrationsanalyse zementfreier Schäfte mittels EBRA versus RSA in der Hüfttotalendoprothetik: ein systematisches Review und eine Meta-Analyse.",
+   "titel": "Radiologische Migrationsanalyse zementfreier Schäfte mittels EBRA versus RSA bei der Totalendoprothetik der Hüfte: eine systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Willmann et al., Arch Orthop Trauma Surg 2026 · PMID 43113908",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren verglichen systematisch das Migrationsmuster von Femurschäften und die methodische Qualität von Studien, die EBRA bzw. RSA zur Messung der Schaftmigration bei zementfreien Hüftschäften einsetzten. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse, eingeschlossen wurden 43 Publikationen mit 40 unterschiedlichen Schaftdesigns. In EBRA-Studien zeigte sich im Mittel eine stärkere Einsenkung als in RSA-Studien, besonders bei kurzen Schäften im ersten postoperativen Jahr (EBRA: -0,47 mm vs. RSA: -0,03 mm von 3 bis 12 Monate postoperativ). Paradoxe Aufwärtswanderung des Schafts wurde in 25 Publikationen berichtet. Die eingeschlossenen RSA-Studien erreichten im Mittel eine retrospektive Berichtsvollständigkeit von 67 % (SD 13 %) gemäß der RSA-Richtlinie von 2024.",
+   "praxis": "Die Autoren sehen einen klinisch plausiblen Trend zu größerer Migration im ersten postoperativen Jahr, wobei EBRA-Studien größere Migration messen als RSA-Studien. Beide Methoden berichteten paradoxe Aufwärtswanderung, die jedoch unbeachtet blieb.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43113908/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Radiographic migration analysis of cementless stems using EBRA versus RSA in total hip arthroplasty: a systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43112910",
@@ -80,15 +175,14 @@
     "endo",
     "knie"
    ],
-   "titel": "Randomisierte kontrollierte Studie zum Vergleich der mechanischen Achse mit der anatomischen Achsenausrichtung bei der Knie-Totalendoprothetik: eine radiostereometrische Analysestudie.",
+   "titel": "Randomisierte kontrollierte Studie zum Vergleich der mechanischen Achsausrichtung mit der anatomischen Achsausrichtung bei der Totalen Knieendoprothese: eine radiostereometrische Analysestudie.",
    "quelle": "Turgeon et al., Bone Joint J 2026 · PMID 43112910",
-   "kurz": "",
+   "kurz": "Untersucht wurde, ob sich bei der Totalen Knieendoprothese (TKA) die Migration der tibialen Basisplatte zwischen der traditionellen mechanischen und der neueren anatomischen Ausrichtungstechnik unterscheidet. Zu keinem Nachuntersuchungszeitpunkt zeigte sich ein statistisch signifikanter Unterschied zwischen anatomischer und mechanischer Gruppe bei Migration, Subsidenz und maximaler Gesamtpunktbewegung (MTPM) der tibialen Basisplatte. In beiden Gruppen lag die MTPM zwischen 12 und 24 Monaten signifikant unter dem veröffentlichten Schwellenwert von 0,2 mm (anatomisch: 0,079 mm; mechanisch: 0,023 mm).",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112910/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Randomized controlled trial comparing mechanical axis with anatomical axis alignment in total knee arthroplasty : a radiostereometric analysis study.",
-   "nachholVersuche": 1
+   "originaltitel": "Randomized controlled trial comparing mechanical axis with anatomical axis alignment in total knee arthroplasty : a radiostereometric analysis study."
   },
   {
    "id": "pm43112893",
@@ -98,15 +192,15 @@
    "bereich": [
     "fuss"
    ],
-   "titel": "Eine zusätzliche Supinationsosteotomie im Rahmen einer Chevron-Osteotomie verbessert die radiologischen Ergebnisse nach Hallux-valgus-Operation nach sechs Monaten Nachbeobachtung: eine randomisierte kontrollierte Studie.",
+   "titel": "Zusätzliche Supinationsosteotomie innerhalb der Chevron-Osteotomie verbessert die radiologischen Ergebnisse nach Operation eines Hallux valgus nach sechs Monaten Nachbeobachtung: eine randomisierte kontrollierte Studie.",
    "quelle": "Lalevée et al., Bone Joint J 2026 · PMID 43112893",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersuchte, ob eine Chevron-Osteotomie mit oder ohne zusätzliche Supinations- und/oder Varisierungsosteotomie bei Hallux valgus klinisch und radiologisch besser wirkt. Nach sechs Monaten zeigte die Gruppe mit Chevron-Osteotomie plus Supination einen signifikant niedrigeren HVA, DMAA und eine bessere Sesambeinposition, der IMA unterschied sich nicht signifikant. Der postoperative AOFAS-Score sowie die Komplikationsraten unterschieden sich zwischen den Gruppen nicht signifikant.",
+   "praxis": "Das Hinzufügen einer Supinationskomponente zur Chevron-Osteotomie verbesserte die radiologischen Ergebnisse sechs Monate postoperativ, ohne die Komplikationen zu erhöhen, während die klinischen Ergebnisse unverändert blieben.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112893/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Additional supination osteotomy within chevron osteotomy improves the radiological outcomes after surgery for hallux valgus at six months' follow-up: a randomized controlled trial.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42929478",
@@ -116,14 +210,15 @@
    "bereich": [
     "ws"
    ],
-   "titel": "Haemodynamic and Respiratory Effects of Dexmedetomidine as an Adjuvant to Oxycodone Patient-Controlled Analgesia After Lumbar Spinal Fusion: A Post Hoc Analysis of the DoseRespDex Randomised Controlled Trial.",
+   "titel": "Hämodynamische und respiratorische Effekte von Dexmedetomidin als Adjuvans zur Oxycodon-PCA nach lumbaler Wirbelsäulenfusion: Eine Post-hoc-Analyse der randomisierten kontrollierten Studie DoseRespDex",
    "quelle": "Mäkelä et al., Acta Anaesthesiol Scand 2027 · PMID 42929478",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Es wurde untersucht, ob Dexmedetomidin als Zusatz zur patientenkontrollierten Analgesie (PCA) mit Oxycodon nach lumbaler Wirbelsäulenfusion hämodynamische Nebenwirkungen verursacht. In die Post-hoc-Analyse einer randomisierten, doppelt verblindeten, placebokontrollierten Studie wurden 98 Erwachsene eingeschlossen, die auf vier Gruppen verteilt wurden. Mittlerer arterieller Blutdruck (MAP) und Herzfrequenz unterschieden sich im zeitlichen Verlauf signifikant zwischen den Gruppen (MAP p = 0,005; HR p < 0,001). Über 72 Stunden war der MAP in der 5-μg/mL-Gruppe gegenüber Placebo um -11,2 mmHg (95%-KI -19,9 bis -2,5; p = 0,004) und in der 10-μg/mL-Gruppe um -9,1 mmHg (95%-KI -17,4 bis -0,8; p = 0,032) niedriger.",
+   "praxis": "Dexmedetomidin als Zusatz zur Oxycodon-PCA verursachte vorübergehende hämodynamische Effekte, ohne Unterschiede bei Bradykardie oder respiratorischen Parametern. Eine klare Dosis-Wirkungs-Beziehung zeigte sich im untersuchten Bereich nicht.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42929478/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Haemodynamic and Respiratory Effects of Dexmedetomidine as an Adjuvant to Oxycodone Patient-Controlled Analgesia After Lumbar Spinal Fusion: A Post Hoc Analysis of the DoseRespDex Randomised Controlled Trial.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42924980",
@@ -133,15 +228,14 @@
    "bereich": [
     "trauma"
    ],
-   "titel": "Studie zur Wirksamkeit und Sicherheit eines topischen Diclofenac-Epolamin-Pflasters zur Beschleunigung der Rehabilitation bei moderater Hamstring-Zerrung: Eine randomisierte kontrollierte Studie.",
+   "titel": "Wirksamkeits- und Sicherheitsstudie eines topischen Diclofenac-Epolamin-Pflasters zur Beschleunigung der Rehabilitation bei mittelschwerer Hamstring-Zerrung: Eine randomisierte kontrollierte Studie.",
    "quelle": "Niu et al., Pak J Pharm Sci 2027 · PMID 42924980",
-   "kurz": "",
+   "kurz": "Es handelt sich um eine einzentrige, doppelblinde, placebokontrollierte randomisierte Studie mit 120 Patienten. Die Diclofenac-Gruppe zeigte an den Tagen 14, 21 und 28 nach der Intervention eine signifikant stärkere Schmerzreduktion (alle p < 0,01).",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42924980/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Efficacy and safety study of diclofenac epolamine topical patch in accelerating rehabilitation of moderate hamstring strain: A randomized controlled trial.",
-   "nachholVersuche": 1
+   "originaltitel": "Efficacy and safety study of diclofenac epolamine topical patch in accelerating rehabilitation of moderate hamstring strain: A randomized controlled trial."
   },
   {
    "id": "pm42998057",
@@ -168,18 +262,18 @@
    "status": "Meta-Analyse · Int J Clin Pharmacol Ther",
    "datum": "2026-12",
    "bereich": [
-    "trauma",
-    "alter"
+    "alter",
+    "endo"
    ],
-   "titel": "Na-abhängige Glukosetransporter-2-Inhibitoren, Knochenmineraldichte und Frakturrisiko bei Typ-2-Diabetes-mellitus mit Osteoporose: Eine Meta-Analyse von 2.000 Patienten.",
+   "titel": "Natrium-abhängige Glukose-Transporter-2-Inhibitoren, Knochenmineraldichte und Frakturrisiko bei Typ-2-Diabetes mellitus mit Osteoporose: Eine Meta-Analyse von 2.000 Patienten",
    "quelle": "Kong et al., Int J Clin Pharmacol Ther 2026 · PMID 42720263",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren untersuchten, welche Wirkung SGLT2-Inhibitoren auf die Knochenmineraldichte und das Frakturrisiko bei Patienten mit Typ-2-Diabetes und Osteoporose haben. Es handelt sich um eine Meta-Analyse randomisierter kontrollierter Studien mit insgesamt 1.998 Probanden aus 8 Studien. Der HbA1c-Wert war in der SGLT2-Inhibitor-Gruppe signifikant niedriger (MD = -0,11; 95 %-KI -0,18 bis -0,05; p = 0,0008). Die Veränderung der Knochendichte war in der SGLT2-Inhibitor-Gruppe signifikant höher (standardisierte MD = 0,69; 95 %-KI 0,45 bis 0,93; p < 0,00001). Die Frakturinzidenz war in der SGLT2-Inhibitor-Gruppe niedriger (RR = 0,09; 95 %-KI 0,02 bis 0,47; p = 0,004).",
+   "praxis": "Die Autoren sehen vorläufige Hinweise, dass SGLT2-Inhibitoren mit moderaten Verbesserungen der Knochendichte und ohne Hinweis auf ein erhöhtes Frakturrisiko einhergehen könnten. Diese Befunde müssen in größeren und längerfristigen randomisierten kontrollierten Studien bestätigt werden.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42720263/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Na-dependent glucose transporter-2 inhibitors, bone mineral density, and fracture risk in type-2 diabetes mellitus with osteoporosis: A meta-analysis of 2,000 patients.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42708792",
@@ -205,16 +299,17 @@
    "status": "Meta-Analyse · Medicine (Baltimore)",
    "datum": "2026-11",
    "bereich": [
-    "schulter"
+    "trauma"
    ],
-   "titel": "Comparative efficacy and safety of different strategies for the terrible triad of the elbow.",
+   "titel": "Vergleichende Wirksamkeit und Sicherheit verschiedener Strategien bei der terrible triad des Ellenbogens",
    "quelle": "Zhou et al., Medicine (Baltimore) 2026 · PMID 43112080",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Verglichen werden chirurgische Zugangswege bei Erwachsenen mit einer terrible triad des Ellenbogens, hinsichtlich funktioneller Ergebnisse, Frakturheilungszeit und Komplikationen. Es handelt sich um eine Meta-Analyse, in die retrospektive vergleichende Studien mit insgesamt 956 Patienten eingeschlossen wurden. Der kombinierte laterale und anteromediale Zugang war im Vergleich zum anteromedialen Zugang mit höheren Chancen für ein gutes bis exzellentes MEPS-Ergebnis verbunden (OR 2,87; 95%-KI 1,21 bis 6,83). Auch gegenüber zwei weiteren Kombinationszugängen zeigte sich ein höheres Chancenverhältnis für gute bis exzellente MEPS-Ergebnisse (OR 12,34; 95%-KI 1,21 bis 125,74 bzw. OR 12,03; 95%-KI 1,53 bis 94,40).",
+   "praxis": "Die Autoren sehen für den lateralen und anteromedialen Kombinationszugang potenzielle Vorteile gegenüber dem anteromedialen Zugang bei MEPS-Ergebnissen und Komplikationen. Wegen des retrospektiven Designs, der Inkonsistenz im Netzwerk und der begrenzten Präzision sei jedoch vorsichtige Interpretation und weitere Bestätigung nötig.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112080/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Comparative efficacy and safety of different strategies for the terrible triad of the elbow.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43008639",
@@ -225,15 +320,15 @@
     "trauma",
     "infekt"
    ],
-   "titel": "Hat die Anzahl der Débridement-Eingriffe Einfluss auf das Infektionsrisiko bei offenen Frakturen?",
+   "titel": "Beeinflusst die Anzahl der Debridement-Eingriffe das Infektionsrisiko bei offenen Frakturen?",
    "quelle": "Bateman et al., Injury 2026 · PMID 43008639",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersuchte den Zusammenhang zwischen der Anzahl der Debridements und dem Infektionsrisiko, stratifiziert nach dem Grad der Wundkontamination. Pro zusätzlich durchgeführtem Debridement stieg das Infektionsrisiko in der Gesamtkohorte um 27 % (OR 1,27 [1,12-1,43], p < 0,001). In der Gruppe mit eingebetteter Kontamination betrug der Anstieg 45 % (OR 1,45 [1,12-1,88], p = 0,004). Zwischen der Gruppe mit minimaler Kontamination und der Gruppe mit Oberflächenkontamination gab es keinen statistisch signifikanten Unterschied.",
+   "praxis": "Eine höhere Anzahl an Debridement-Eingriffen war nicht mit niedrigeren Infektionsraten verbunden. Die Autoren betonen, dass unnötige zusätzliche Debridements limitiert werden sollten, um das Infektionsrisiko zu senken und die Ergebnisse zu optimieren.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43008639/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Does the number of debridement procedures impact risk of infection in open fractures?",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43091421",
@@ -243,15 +338,15 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Chirurgische Reparaturstrategien bei vollständigen Supraspinatusrissen: Ein systematisches Review und eine Metaanalyse",
+   "titel": "Operative Reparaturstrategien für Supraspinatussehnenrisse in voller Dicke: Eine systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Enescu et al., Med Sci (Basel) 2026 · PMID 43091421",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Strukturintegrität war primäres Zielkriterium. Im Vergleich zur konventionellen Doppelreihenreparatur war das Ergebnis nicht eindeutig (RR 0,51; 95%-KI 0,20-1,33). Klinische Ergebnisse verbesserten sich über alle Techniken hinweg, ohne konsistente funktionelle Überlegenheit.",
+   "praxis": "Die aktuelle randomisierte Evidenz belegt keine Überlegenheit der TOE/SB-Reparatur gegenüber der einreihigen Fixation. Strukturelle Ergebnisse bleiben unsicher, und Unterschiede in der Sehnenheilung führten nicht durchgehend zu besseren klinischen Ergebnissen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43091421/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Surgical Repair Strategies for Full-Thickness Supraspinatus Tears: A Systematic Review and Meta-Analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43083944",
@@ -261,7 +356,7 @@
    "bereich": [
     "trauma"
    ],
-   "titel": "Analyse der geschlossenen Reposition und internen Fixation mittels PFNA in Kombination mit extrakorporaler Stoßwellentherapie bei intertrochantären Femurfrakturen.",
+   "titel": "Analyse der geschlossenen Reposition und internen Fixation mit PFNA kombiniert mit extrakorporaler Stoßwellentherapie bei intertrochantären Femurfrakturen",
    "quelle": "Liu et al., Lasers Med Sci 2026 · PMID 43083944",
    "kurz": "",
    "praxis": "",
@@ -269,7 +364,7 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Analysis of PFNA closed reduction and internal fixation combined with extracorporeal shock wave therapy for intertrochanteric femoral fractures.",
-   "nachholVersuche": 1
+   "nachholVersuche": 2
   },
   {
    "id": "pm43008900",
@@ -280,15 +375,15 @@
     "endo",
     "knie"
    ],
-   "titel": "Vergleichende Wirksamkeit nicht-pharmakologischer Interventionen auf postoperative Kinesiophobie bei Knietotalendoprothetik: Ein systematisches Review und eine Netzwerk-Metaanalyse randomisierter kontrollierter Studien",
+   "titel": "Vergleichende Wirksamkeit nicht-medikamentöser Interventionen auf die postoperative Kinesiophobie nach Knieendoprothese (TKA): Systematische Übersichtsarbeit und Netzwerk-Metaanalyse randomisierter kontrollierter Studien",
    "quelle": "Xie et al., Complement Ther Med 2026 · PMID 43008900",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren wollten nicht-medikamentöse Interventionen zur Verringerung der postoperativen Kinesiophobie (Bewegungsangst) nach Knieendoprothese vergleichen und einstufen. Es handelt sich um eine Netzwerk-Metaanalyse, in die 71 randomisierte kontrollierte Studien mit insgesamt 6776 Teilnehmenden eingeschlossen wurden. Zehn Interventionen reduzierten die Kinesiophobie im Vergleich zur Standardversorgung signifikant.",
+   "praxis": "Die aktuelle Evidenz deutet auf mögliche Vorteile mehrerer nicht-medikamentöser Interventionen hin, besonders der CBT. Das Vertrauen in die vergleichenden Effekte und Rangfolgen ist jedoch durch Verzerrungsrisiko, Small-Study-Effekte, Heterogenität und wenige direkte Vergleiche eingeschränkt.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43008900/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Comparative effectiveness of non-pharmacological interventions on postoperative kinesiophobia in total knee arthroplasty: A systematic review and network meta-analysis of randomized controlled trials.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43025198",
@@ -316,14 +411,15 @@
    "bereich": [
     "trauma"
    ],
-   "titel": "Three-dimensional versus conventional miniplates in the management of mandibular angle fractures: A systematic review and meta-analysis.",
+   "titel": "Dreidimensionale versus konventionelle Miniplatten bei der Versorgung von Unterkieferwinkelfrakturen: Systematische Übersichtsarbeit und Metaanalyse.",
    "quelle": "Rashid et al., J Craniomaxillofac Surg 2026 · PMID 42993996",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren verglichen die Ergebnisse von dreidimensionalen (3D) und konventionellen (2D) Miniplatten bei der Behandlung von Unterkieferwinkelfrakturen. Zwischen 3D- und 2D-Miniplatten zeigten sich bei postoperativer Infektion, Fehlstellung des Bisses, Wunddehiszenz, Materialversagen und Materialentfernung keine statistisch signifikanten Unterschiede. Auch die Operationszeit unterschied sich nicht signifikant, bei hoher Heterogenität (I² = 81,5 %). Die Sicherheit der Evidenz reichte von niedrig bis moderat.",
+   "praxis": "Nach aktueller Evidenz bieten 3D-Miniplatten bei Unterkieferwinkelfrakturen keinen signifikanten klinischen Vorteil gegenüber konventionellen Miniplatten. Beide Systeme liefern vergleichbare Ergebnisse, und die Behandlungswahl sollte individuell getroffen werden.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42993996/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Three-dimensional versus conventional miniplates in the management of mandibular angle fractures: A systematic review and meta-analysis.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43038553",
@@ -331,18 +427,18 @@
    "status": "Meta-Analyse · J Med Internet Res",
    "datum": "2026-11",
    "bereich": [
-    "endo",
-    "knie"
+    "knie",
+    "endo"
    ],
-   "titel": "KI-Vorhersagemodelle für die Entlassungsdisposition bei Patienten nach primärer Knie-Totalendoprothese: Systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "KI-basierte Vorhersagemodelle für die Entlassungsart nach primärer Knieendoprothese: Systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Xie et al., J Med Internet Res 2026 · PMID 43038553",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren wollten Leistung, Qualität und Anwendbarkeit veröffentlichter KI-basierter Vorhersagemodelle für die Entlassungsart nach primärer Knieendoprothese (TKA) bewerten. Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse, in die 5 retrospektive Studien aus den USA mit Stichproben von 175.042 bis 434.550 Patienten eingingen. Vier der Modelle basierten auf maschinellem Lernen, eines auf Deep Learning. Alle eingeschlossenen Studien wurden nach PROBAST+AI mit hohem Verzerrungsrisiko bewertet. Die gepoolte AUC betrug 0,75 (95%-KI 0,67 bis 0,82) bei interner und 0,77 (95%-KI 0,51 bis 1,00) bei externer Validierung, bei sehr hoher Heterogenität (I² = 99,9% bzw. 99,8%).",
+   "praxis": "KI-basierte Modelle zur Entlassungsart nach primärer TKA zeigen eine gewisse diskriminative Leistung. Die aktuelle Evidenz ist jedoch begrenzt, da alle Studien ein hohes Verzerrungsrisiko und eine hohe Heterogenität aufweisen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43038553/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "AI Predictive Models for Discharge Disposition in Patients Following Primary Total Knee Arthroplasty: Systematic Review and Meta-Analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43017140",
@@ -352,15 +448,15 @@
    "bereich": [
     "ws"
    ],
-   "titel": "Wirkung zweier auf Desfluran-Konzentration basierender Anästhesiestrategien auf das Monitoring visuell evozierter Blitzpotenziale während Wirbelsäulenoperationen: Eine randomisierte Überlegenheitsstudie",
+   "titel": "Wirkung zweier Desfluran-Anästhesiestrategien auf das monitoring visuell evozierter Potenziale (FVEP) während Wirbelsäulenoperationen: eine randomisierte Überlegenheitsstudie",
    "quelle": "Wang et al., Drug Des Devel Ther 2026 · PMID 43017140",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Verglichen wurden zwei konzentrationsbasierte Desfluran-Anästhesiestrategien für das intraoperative FVEP-Monitoring bei Wirbelsäulenoperationen. Die N75-P100-Amplitude war in der Gruppe mit ausbalancierter Anästhesie (0,5 MAC Desfluran mit Propofol und Remifentanil) signifikant höher als in der Gruppe mit Desfluran-dominierter Inhalationsanästhesie (0,7-1,0 MAC Desfluran mit Remifentanil): 10,1 (5,2) µV vs. 6,3 (2,7) µV; mittlere Differenz 3,81 µV, 95%-KI 1,81 bis 5,80 µV; P < 0,001.",
+   "praxis": "Desfluran-basierte ausbalancierte Anästhesie ist für den Erhalt der FVEP-Signalverläufe der Desfluran-dominierten Inhalationsanästhesie überlegen. Wenn eine volatile Anästhesie erforderlich ist, kann das Regime mit 0,5 MAC Desfluran als praktikable Alternative für das intraoperative FVEP-Monitoring dienen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43017140/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Effect of Two Desflurane Concentration-Based Anesthetic Strategies on Flash Visual Evoked Potential Monitoring During Spine Surgery: A Randomized Superiority Trial.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43013818",
@@ -369,17 +465,18 @@
    "datum": "2026-11",
    "bereich": [
     "endo",
-    "knie"
+    "knie",
+    "alter"
    ],
-   "titel": "Prävention venöser Thromboembolien nach totalem Hüft- oder Kniegelenkersatz.",
+   "titel": "Vorbeugung von venösen Thromboembolien nach Totalendoprothese von Hüfte oder Knie",
    "quelle": "Pellegrini et al., N Engl J Med 2026 · PMID 43013818",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie umfasste 18.883 randomisierte Teilnehmer, davon wurden 15.317 in die primäre Per-Protokoll-Analyse eingeschlossen. Die Wirksamkeitsereignisse (Tod oder symptomatische VTE) traten bei 1,26 % der Aspirin-Gruppe, 1,23 % der Warfarin-Gruppe und 0,94 % der Rivaroxaban-Gruppe auf. Die Sicherheitsereignisse (Blutung, Reoperation wegen Wundproblemen oder Myokardinfarkt) lagen bei 2,91 %, 3,36 % bzw. 3,48 %. Die Ergebnisse der Intention-to-treat-Analysen waren ähnlich.",
+   "praxis": "Aspirin war zur Prophylaxe nach Hüft- oder Knie-Totalendoprothese in Bezug auf Tod oder symptomatische VTE nicht nichtunterlegen gegenüber Rivaroxaban oder Warfarin. Warfarin und Rivaroxaban waren hinsichtlich der Sicherheit nicht nichtunterlegen gegenüber Aspirin.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43013818/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43035607",
@@ -387,17 +484,17 @@
    "status": "RCT · Arch Orthop Trauma Surg",
    "datum": "2026-11",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Fünf-Jahres-Ergebnisse nach orthesenfreier versus orthesenbasierter Rehabilitation nach isolierter Rekonstruktion des vorderen Kreuzbands mit Hamstring-Sehnen-Autotransplantat: Langzeit-Follow-up einer randomisierten kontrollierten Studie.",
+   "titel": "Fünfjahresergebnisse nach bracefreier versus bracebasierter Rehabilitation nach isolierter vorderer Kreuzbandrekonstruktion mit Semitendinosus-/Gracilis-Sehnen-Autograft: Langzeit-Follow-up einer randomisierten kontrollierten Studie.",
    "quelle": "Schoepp et al., Arch Orthop Trauma Surg 2026 · PMID 43035607",
-   "kurz": "",
+   "kurz": "Zwischen den Gruppen gab es keine signifikanten Unterschiede bei Kniefunktion, Aktivitätsniveau, Lebensqualität, Rerupturrate, Revisionsoperationen oder anhaltenden knieassoziierten Beschwerden.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43035607/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Five-year outcomes after brace-free versus brace-based rehabilitation following isolated anterior cruciate ligament reconstruction with hamstring tendon autograft: long-term follow-up of a randomized controlled trial.",
-   "nachholVersuche": 1
+   "originaltitel": "Five-year outcomes after brace-free versus brace-based rehabilitation following isolated anterior cruciate ligament reconstruction with hamstring tendon autograft: long-term follow-up of a randomized controlled trial."
   },
   {
    "id": "pm43024366",
@@ -405,18 +502,17 @@
    "status": "Meta-Analyse · J Med Internet Res",
    "datum": "2026-11",
    "bereich": [
-    "endo",
-    "knie"
+    "knie",
+    "endo"
    ],
-   "titel": "Wirksamkeit digitaler Gesundheitsinterventionen auf Rehabilitationsergebnisse bei Patienten nach Knie-Totalendoprothetik: Systematischer Review und Netzwerk-Metaanalyse.",
+   "titel": "Wirksamkeit digitaler Gesundheitsinterventionen auf die Rehabilitationsergebnisse bei Patienten nach totalem Kniegelenkersatz: Systematische Übersichtsarbeit und Netzwerk-Metaanalyse",
    "quelle": "Zhang et al., J Med Internet Res 2026 · PMID 43024366",
-   "kurz": "",
+   "kurz": "Dafür wurden randomisierte kontrollierte Studien ausgewertet (Systematische Übersicht mit Netzwerk-Metaanalyse), in die 36 Studien mit insgesamt 3067 Patienten eingingen. Bei der Hospital for Special Surgery Knee Score waren Virtual Reality, Telerehabilitation mit einem intelligenten Rehabilitationssystem und Rehabilitationsroboter signifikant überlegen.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43024366/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Effectiveness of Digital Health Interventions on Rehabilitation Outcomes in Patients After Total Knee Arthroplasty: Systematic Review and Network Meta-Analysis.",
-   "nachholVersuche": 1
+   "originaltitel": "Effectiveness of Digital Health Interventions on Rehabilitation Outcomes in Patients After Total Knee Arthroplasty: Systematic Review and Network Meta-Analysis."
   },
   {
    "id": "pm42999027",
@@ -424,17 +520,17 @@
    "status": "RCT · Med Sci Monit",
    "datum": "2026-11",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Eine klinische und experimentelle Pilotstudie zur Implantation einer Typ-I-Kollagenmatrix im Vergleich zur Mikrofrakturierung bei Knorpeldefekten des Knies.",
+   "titel": "Eine klinische und experimentelle Pilotstudie zur Implantation einer Typ-I-Kollagenmatrix im Vergleich zur Mikrofrakturierung bei Knorpeldefekten des Kniegelenks",
    "quelle": "Zhu et al., Med Sci Monit 2026 · PMID 42999027",
-   "kurz": "",
+   "kurz": "Verglichen werden die kurzfristige klinische Wirksamkeit und die Qualität der Knorpelreparatur bei Implantation einer Typ-I-Kollagenmatrix versus Mikrofrakturierung; zusätzlich wurden die klinischen Befunde in einem Tiermodell überprüft. Im Tiermodell zeigte die Kollagenimplantation eine bessere Reparatur von Knorpel und subchondralem Knochen als Kontrollgruppe und Mikrofrakturierung.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42999027/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "A Pilot Clinical and Experimental Study of Type I Collagen Matrix Implantation Versus Microfracture for Knee Cartilage Defects.",
-   "nachholVersuche": 1
+   "originaltitel": "A Pilot Clinical and Experimental Study of Type I Collagen Matrix Implantation Versus Microfracture for Knee Cartilage Defects."
   },
   {
    "id": "pm43009963",
@@ -444,15 +540,15 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Einfluss einer frühen versus verzögerten Mobilisation nach arthroskopischer Rotatorenmanschettenrekonstruktion bei kleinen und mittelgroßen Rissen: eine prospektive randomisierte Studie.",
+   "titel": "Auswirkung von früher versus verzögerter Mobilisation nach arthroskopischer Rotatorenmanschetten-Rekonstruktion bei kleinen und mittelgroßen Rissen: eine prospektive randomisierte Studie.",
    "quelle": "Abdallah et al., J Orthop Surg Res 2026 · PMID 43009963",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Verglichen wurden frühe und verzögerte Mobilisation nach arthroskopischer einreihiger knotenloser Rotatorenmanschetten-Rekonstruktion bei kleinen und mittelgroßen Rissen, durchgeführt in Beach-Chair-Position ohne Abduktionsschiene. 115°; p = 0,02). In dieser Gruppe trat ein Re-Riss (2,8 %) auf, in der Gruppe mit verzögerter Mobilisation keiner. Nach 12 Monaten waren Funktion und Schmerzergebnisse in beiden Gruppen vergleichbar.",
+   "praxis": "Frühe Mobilisation beschleunigt die kurzfristige Erholung der Beweglichkeit, während beide Protokolle nach 12 Monaten vergleichbare Funktions- und Schmerzergebnisse liefern.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43009963/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Impact of early versus delayed mobilization after arthroscopic rotator cuff repair in small and medium-sized tears: a prospective randomized study.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43033273",
@@ -553,31 +649,15 @@
    "bereich": [
     "fuss"
    ],
-   "titel": "To Walk or Not? A Prospective, Randomised Controlled Trial to Evaluate the Effect of Weightbearing on Patient Outcomes Following First Metatarsophalangeal Joint Fusion.",
+   "titel": "Gehen oder nicht gehen? Eine prospektive, randomisierte kontrollierte Studie zur Wirkung der Belastung auf das Ergebnis nach Versteifung des ersten Großzehengrundgelenks",
    "quelle": "Purdie et al., Foot Ankle Int 2026 · PMID 42852924",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Es wurde untersucht, ob eine sofortige Vollbelastung nach Versteifung des ersten Großzehengrundgelenks zu anderen Ergebnissen führt als eine Phase ohne Belastung (NWB). Die Studie war eine prospektive randomisierte kontrollierte Studie mit 68 Patienten, die die Nachbeobachtung abschlossen (33 WBAT, 35 NWB). Beide Gruppen zeigten nach 12 Monaten signifikante Verbesserungen bei Schmerz und Funktion (jeweils P < ,001). Zwischen den Gruppen gab es keine statistisch signifikanten Unterschiede bei VAS-Schmerzwerten (2,97 ± 2,215 vs. 2,54 ± 2,147; P = ,423), FAAM-Werten (81,31 ± 16,028 vs. 85,02 ± 18,863; P = ,387) oder Patientenzufriedenheit (8,00 ± 2,76 vs. 8,34 ± 2,52; P = ,594).",
+   "praxis": "Nach Versteifung des ersten Großzehengrundgelenks ist die sofortige Belastung laut den Autoren sicher und führt zu ähnlicher Schmerzlinderung, Zufriedenheit und Komplikationsrate wie das traditionelle NWB-Protokoll. Ein klinisch bedeutsamer funktioneller Vorteil für NWB konnte jedoch nicht ausgeschlossen werden.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42852924/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
-  },
-  {
-   "id": "pm42833497",
-   "typ": "studie",
-   "status": "Meta-Analyse · J Hosp Infect",
-   "datum": "2026-10",
-   "bereich": [
-    "infekt"
-   ],
-   "titel": "Antibiotic vs saline wound irrigation after appendectomy for prevention of incisional surgical site infection: a systematic review and meta-analysis of randomised controlled trials.",
-   "quelle": "Hajri et al., J Hosp Infect 2026 · PMID 42833497",
-   "kurz": "",
-   "praxis": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42833497/",
-   "ki": false,
-   "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "To Walk or Not? A Prospective, Randomised Controlled Trial to Evaluate the Effect of Weightbearing on Patient Outcomes Following First Metatarsophalangeal Joint Fusion.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42874227",
@@ -587,15 +667,15 @@
    "bereich": [
     "fuss"
    ],
-   "titel": "Einfluss symmetrischer und asymmetrischer Fußpronation und Fußgewölbedeformitäten auf die dreidimensionale Beckenkinematik beim Stehen und Gehen: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Einfluss von symmetrischer und asymmetrischer Fußpronation sowie Fußgewölbedeformitäten auf die dreidimensionale Beckenkinematik im Stehen und Gehen: Eine systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Lee et al., Clin Biomech (Bristol) 2027 · PMID 42874227",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Übersichtsarbeit untersuchte, ob die dreidimensionalen Beckenbewegungen davon abhängen, ob der Fußzustand beidseitig symmetrisch oder einseitig asymmetrisch ist, und ob sich Stehen und dynamische Belastung unterscheiden. Zwei Studien mit beidseitigen 10°-Keilen zeigten eine vermehrte anteriore Beckenkippung; die explorative Zusammenfassung war unpräzise (MD 0,97°, 95%-KI [-0,05; 1,99]; I² = 81,8 %). Drei Studien berichteten für einseitige Fußbefunde positive Unterschiede der lateralen Beckenkippung; die explorative gepoolte Schätzung war stark heterogen (MD 2,18°, 95%-KI [-0,36; 4,71]; I² = 96,5 %).",
+   "praxis": "Art des Fußbefunds und die Untersuchungsaufgabe scheinen für die Beckenausrichtung relevant zu sein, die geringe Evidenzbasis und die starke Heterogenität begrenzen aber die gepoolten Schlussfolgerungen. Die Ergebnisse sind vorläufige biomechanische Beobachtungen und kein Nachweis für Kausalität oder Behandlungswirksamkeit.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42874227/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Impact of symmetrical and asymmetrical foot pronation and arch deformities on three-dimensional pelvic kinematics during standing and walking: A systematic review and Meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42994069",
@@ -606,15 +686,15 @@
     "trauma",
     "infekt"
    ],
-   "titel": "Verringert eine stärkere orthoplastische Integration tiefe Infektionen nach offenen Tibiafrakturen? Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Führt eine stärkere orthoplastische Integration zu weniger tiefen Infektionen nach offener Tibiafraktur? Eine systematische Übersichtsarbeit und Metaanalyse.",
    "quelle": "Choi et al., Injury 2026 · PMID 42994069",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Untersucht wurde, ob der Grad der Integration der Versorgungspfade (vier Modelle mit zunehmender Teamkontinuität) mit einem abgestuften Unterschied bei tiefen Infektionen und Sekundärergebnissen nach offenen Tibiafrakturen zusammenhängt. Die gepoolten Raten tiefer Infektionen stiegen mit abnehmender Versorgungsintegration: 8 % (95 %-KI 5-12 %) in Gruppe 1, 16 % (9-24 %) in Gruppe 2, 28 % (11-49 %) in Gruppe 3 und 37 % (25-50 %) in Gruppe 4. Ein ähnlicher Gradient zeigte sich bei der Pseudarthrose (4-26 % über die Gruppen). Die Extremitätenerhaltung lag fast überall bei 94-99 % und unterschied die Pfade nicht.",
+   "praxis": "Eine fortschreitende Integration des Versorgungspfads ist laut den Autoren mit einer konsistenten, abgestuften Verringerung des Risikos für tiefe Infektionen und Pseudarthrosen nach offenen Tibiafrakturen verbunden.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42994069/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Does greater orthoplastic integration reduce deep infection after open tibial fracture? A systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42981910",
@@ -625,15 +705,15 @@
     "trauma",
     "ws"
    ],
-   "titel": "Lumbopelvine Fixation bei Hochenergie-Sakrumfrakturen und spinopelviner Dissoziation: Ein systematisches Review und eine Meta-Analyse zu Komplikationen, ungeplanten Revisionen und Implantatentfernungen.",
+   "titel": "Lumbopelvine Fixation bei hochenergetischen Kreuzbeinfrakturen und spinopelvinaler Dissoziation: Systematische Übersichtsarbeit und Meta-Analyse zu Komplikationen, ungeplanter Revision und Implantatentfernung",
    "quelle": "Patel et al., Injury 2026 · PMID 42981910",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren untersuchten Folgeeingriffe nach lumbopelviner Fixation (LPF), also geplante Implantatentfernung, Entfernung bei Beschwerden und Revision bei Komplikationen. In 19 Kohorten mit hochenergetischen Verletzungen (564 Patienten) lag die gepoolte Rate an Wundinfektionen (Operationsstelle) bei 9,3 % (95 %-KI 6,1-14,1). Die gepoolte ungeplante Revisionsrate betrug 11,9 % (95 %-KI 8,7-16,0), am häufigsten wegen Infektion oder Wundkomplikationen. Die Implantatentfernung lag bei 79,0 % in Serien mit routinemäßiger Entfernung und bei 17,3 % in Serien mit selektiver Entfernung.",
+   "praxis": "Pseudarthrosen und Repositionsverlust traten nach LPF selten auf, während ungeplante Revisionen meist Infektionen oder Wundkomplikationen betrafen. Die Implantatentfernung hängt von der jeweiligen Institutionspolitik ab und erfordert eine separate Aufklärung.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42981910/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Lumbopelvic fixation for high-energy sacral fractures and spinopelvic dissociation: A systematic review and meta-analysis of complications, unplanned revision and implant removal.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42962541",
@@ -643,15 +723,15 @@
    "bereich": [
     "trauma"
    ],
-   "titel": "Heilungsrate und Zeit bis zur Heilung nach Therapie mit plättchenreichem Plasma bei Frakturpseudarthrose: Ein systematisches Review und eine Meta-Analyse",
+   "titel": "Union-Rate und Zeit bis zur Konsolidierung nach Platelet-rich-Plasma-Therapie bei Frakturpseudarthrose: Systematische Übersicht und Metaanalyse",
    "quelle": "Regmi et al., Injury 2026 · PMID 42962541",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersucht, ob Platelet-rich Plasma (PRP) die knöcherne Heilung bei Frakturpseudarthrosen verbessert. In zwei vergleichenden Studien (n = 119) hatte PRP eine höhere Wahrscheinlichkeit für eine Konsolidierung (RR 1,17; 95%-KI 1,01-1,36; p < 0,05). Bei der Zeit bis zur Konsolidierung zeigte sich in sechs Studien (n = 250) kein signifikanter Unterschied (SMD -0,72; 95%-KI -1,48 bis 0,05), bei hoher Heterogenität (I² = 85 %).",
+   "praxis": "Die Autoren schreiben, dass PRP in der begrenzten vergleichenden Evidenz mit höheren Union-Raten assoziiert war, ein signifikanter Unterschied bei der Zeit bis zur Konsolidierung jedoch nicht nachgewiesen wurde.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42962541/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Union rate and time to union following platelet-rich plasma therapy in fracture nonunion: A systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42950703",
@@ -662,15 +742,15 @@
     "trauma",
     "infekt"
    ],
-   "titel": "Frühe Stuhldiversion versus keine initiale Diversion bei stumpfen offenen Beckenfrakturen: Eine systematische Übersichtsarbeit und Meta-Analyse zu Beckeninfektion und Mortalität.",
+   "titel": "Frühe fäkale Diversion versus keine initiale Diversion bei stumpfen offenen Beckenfrakturen: Systematische Übersicht und Metaanalyse zu Beckeninfektion und Mortalität",
    "quelle": "Ferrari et al., Injury 2026 · PMID 42950703",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Für die breite Definition der Beckeninfektion (171 Teilnehmer aus sieben auswertbaren Kohorten) ergab sich ein RR von 0,78 (95%-KI 0,35 bis 1,70). Für die Mortalität (236 Teilnehmer aus acht Kohorten) ergab sich ein RR von 0,82 (95%-KI 0,33 bis 2,07).",
+   "praxis": "Die verfügbare Evidenz belegt keine Reduktion von Beckeninfektionen oder Kurzzeitmortalität durch routinemäßige frühe Diversion. Confounding, uneinheitliche Ergebniserfassung und Unpräzision verhindern kausale Schlussfolgerungen sowie den Ausschluss eines Nutzens bei ausgewählten Hochrisikoverletzungen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42950703/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Early fecal diversion versus no initial diversion in blunt open pelvic fractures: A systematic review and meta-analysis of pelvic infection and mortality.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42925795",
@@ -681,15 +761,15 @@
     "trauma",
     "fuss"
    ],
-   "titel": "Langzeitergebnisse der Suture-Button- versus Syndesmoseschrauben-Fixierung bei Syndesmosenverletzungen des Sprunggelenks: Eine systematische Übersichtsarbeit und Meta-Analyse randomisierter kontrollierter Studien.",
+   "titel": "Langzeitergebnisse von Knopfplatten-Fixation (Suture Button) versus syndesmotischer Schraubenfixation bei Syndesmosenverletzungen des Sprunggelenks: Systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien.",
    "quelle": "Oesman et al., Foot (Edinb) 2026 · PMID 42925795",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Verglichen werden die Langzeitergebnisse von Suture-Button- und syndesmotischer Schraubenfixation bei Syndesmosenverletzungen des Sprunggelenks. Eingeschlossen wurden randomisierte kontrollierte Studien mit einem Nachbeobachtungszeitraum von mindestens 24 Monaten, nach PRISMA-2020-Leitlinien.",
+   "praxis": "Die vorliegende randomisierte Evidenz ist nicht ausreichend, um eine langfristige Überlegenheit eines der beiden Verfahren zu belegen. Die Aussagekraft ist durch wenige unabhängige Kohorten, Heterogenität und eine begrenzte Evidenzsicherheit eingeschränkt.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42925795/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Long-term outcomes of suture button vs syndesmotic screw fixation for ankle syndesmotic injuries: A systematic review and meta-analysis of randomized controlled trials.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43062323",
@@ -700,15 +780,15 @@
     "endo",
     "trauma"
    ],
-   "titel": "Die Inzidenz später periprothetischer Femurfrakturen nach Implantattyp – eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Die Inzidenz später periprothetischer Femurfrakturen nach Implantattyp – Systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Brkljac et al., J Am Acad Orthop Surg 2026 · PMID 43062323",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren untersuchten die Häufigkeit später periprothetischer Femurfrakturen (mehr als 3 Monate nach der Operation) bei verschiedenen Schaftdesigns nach Hüftendoprothese. Die Studie ist eine systematische Übersichtsarbeit und Metaanalyse, eingeschlossen wurden 28.854 Hüften aus 27 Studien. Zwischen zementierten und zementfreien Schäften zeigte sich kein deutlicher Unterschied im Risiko (Inzidenzratenverhältnis 1,00; 95%-Konfidenzintervall 0,74 bis 1,35).",
+   "praxis": "Zementfreie Schäfte bergen kein höheres spätes Frakturrisiko als zementierte. PTS-Schäfte haben besonders hohe Frakturraten mit großen Unterschieden zwischen einzelnen Designs. French Paradox und Composite-Beam-Schäfte scheinen dagegen schützend zu sein und könnten eine sicherere zementierte Option darstellen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43062323/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "The Incidence of Late Periprosthetic Femoral Fractures by Implant Type-A Systematic Review and Meta-Analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42946095",
@@ -716,17 +796,18 @@
    "status": "Meta-Analyse · Complement Ther Med",
    "datum": "2026-10",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Vergleichende Effekte von Interventionen zur motorischen Kontrolle auf neuromuskuläre und biomechanische Ergebnisse nach Rekonstruktion des vorderen Kreuzbandes: Eine systematische Übersichtsarbeit und Netzwerk-Metaanalyse.",
+   "titel": "Vergleichende Effekte von motorischen Kontrollinterventionen auf neuromuskuläre und biomechanische Ergebnisse nach vorderer Kreuzbandplastik: Systematische Übersichtsarbeit und Netzwerk-Metaanalyse.",
    "quelle": "Liang et al., Complement Ther Med 2026 · PMID 42946095",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Propriozeptives Training verbesserte den Gelenklagesinn im Vergleich zur üblichen Rehabilitation (SMD 1,02; 95%-KI 0,54 bis 1,50; mäßige Vertrauenssicherheit).",
+   "praxis": "Mäßig gesicherte Evidenz stützt propriozeptives Training zur Verbesserung des Gelenklagesinns nach ACLR. Die Evidenz belegt keinen einzelnen besten Ansatz über alle Ergebnisse hinweg.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42946095/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Comparative effects of motor-control interventions on neuromuscular and biomechanical outcomes after anterior cruciate ligament reconstruction: A systematic review and network meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42966216",
@@ -734,17 +815,18 @@
    "status": "Meta-Analyse · J Clin Neurosci",
    "datum": "2026-10",
    "bereich": [
-    "ws"
+    "ws",
+    "endo"
    ],
-   "titel": "Inzidentelle Durarisse unter kontinuierlicher Spülung in der endoskopischen Lendenwirbelsäulenchirurgie: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Zufällige Duraverletzungen unter kontinuierlicher Spülung bei endoskopischer Lendenwirbelsäulenchirurgie: Eine systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Ghodke et al., J Clin Neurosci 2027 · PMID 42966216",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die gepoolte Rate lag bei 2,74 % (95 %-KI 1,72 bis 4,16; Freeman-Tukey 3,00 %), wobei die Werte zwischen den Serien stark schwankten (I² 86 %). Ein signifikanter Unterschied zwischen biportalen und uniportalen Serien nach Adjustierung zeigte sich nicht (Odds Ratio 1,58, 95 %-KI 0,63 bis 3,94; sehr geringe Sicherheit).",
+   "praxis": "Die Raten schwanken stark zwischen den Serien, und eine einzelne gepoolte Zahl beschreibt das Risiko einer einzelnen Operation nicht.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42966216/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Incidental dural tears under continuous irrigation in endoscopic lumbar spine surgery: A systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42913286",
@@ -752,17 +834,18 @@
    "status": "RCT · Phys Ther Sport",
    "datum": "2026-10",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Vergleich von Short-Foot- und Toe-Curl-Übungen hinsichtlich der Bewegungskontrolle bei der einbeinigen Landung nach Rekonstruktion des vorderen Kreuzbandes: Eine explorative randomisierte kontrollierte Studie.",
+   "titel": "Vergleich von Short-Foot- und Toe-Curl-Übungen auf die Bewegungskontrolle bei einseitiger Landung nach vorderer Kreuzbandplastik: Eine explorative randomisierte kontrollierte Studie.",
    "quelle": "Suzuki et al., Phys Ther Sport 2026 · PMID 42913286",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Verglichen wurden die Wirkungen von Short-Foot-Übungen und Toe-Curl-Übungen auf die Bewegungskontrolle bei einseitiger Landung bei Personen nach vorderer Kreuzbandrekonstruktion (VKB-Plastik). Nach 6 Wochen war die Hüftadduktionsexkursion in der Short-Foot-Gruppe niedriger als in der Toe-Curl-Gruppe, mit einem Gruppenunterschied von -6,30° (95%-Konfidenzintervall -9,19 bis -3,41; Effektstärke -1,41). Der Gruppenunterschied der Veränderung gegenüber dem Ausgangswert betrug -6,98° (95%-KI -9,88 bis -4,08; Effektstärke -1,57). Nach 12 Wochen blieb die Hüftadduktionsexkursion in der Short-Foot-Gruppe niedriger.",
+   "praxis": "Short-Foot-Übungen könnten eine frühere Verbesserung der Bewegungskontrolle in der Frontalebene bei Patientinnen und Patienten nach VKB-Plastik begünstigen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42913286/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Comparison of short-foot and toe-curl exercises on movement control during single-leg landing after ACL reconstruction: An exploratory randomized controlled trial.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42988394",
@@ -807,17 +890,17 @@
    "status": "Meta-Analyse · Am J Clin Nutr",
    "datum": "2026-09",
    "bereich": [
-    "kinder"
+    "alter"
    ],
-   "titel": "Wirkung einer Vitamin-D-Supplementierung auf die Knochengesundheit bei Erwachsenen schwarzer, asiatischer und anderer nicht-weißer Ethnien: eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Wirkung der Vitamin-D-Supplementierung auf die Knochengesundheit bei erwachsenen Personen Schwarzer, asiatischer und anderer nicht-weißer ethnischer Herkunft: eine systematische Übersicht und Metaanalyse.",
    "quelle": "Dong et al., Am J Clin Nutr 2026 · PMID 42815577",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: Die Evidenz zur Unterstützung einer Vitamin-D-Supplementierung für die Verbesserung der Knochengesundheit bei nicht-weißen erwachsenen Personen bleibt begrenzt.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42815577/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Effect of vitamin D supplementation on bone health in Black, Asian and other non-White ethnic adults: a systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42772691",
@@ -825,16 +908,18 @@
    "status": "RCT · J Hosp Infect",
    "datum": "2026-09",
    "bereich": [
+    "trauma",
     "infekt"
    ],
-   "titel": "Single-dose intranasal 10% povidone-iodine for perioperative nasal decolonization of Staphylococcus spp.: a randomized, open-lable, placebo-controlled trial.",
+   "titel": "Einmalige intranasale Anwendung von 10%igem Povidon-Iod zur perioperativen Nasendekolonisation von Staphylococcus spp.: eine randomisierte, offene, placebokontrollierte Studie",
    "quelle": "Grech et al., J Hosp Infect 2026 · PMID 42772691",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Es wird untersucht, ob eine einmalige präoperative intranasale Anwendung von 10%igem Povidon-Iod die Staphylokokkenbesiedelung der Nase verringert, verglichen mit steriler Kochsalzlösung. Die Studie war randomisiert, offen und placebokontrolliert und wurde an einem Universitätskrankenhaus bei erwachsenen ambulanten Operationspatienten durchgeführt; eingeschlossen wurden 192 Patienten, ausgewertet wurden 179 (88 Povidon-Iod, 91 Kochsalzlösung). Die mediane Reduktion der Keimzahl war mit Povidon-Iod bei allen drei Erregern größer (jeweils P < 0,001).",
+   "praxis": "Ob dies zu weniger postoperativen Infektionen führt, ist nicht geklärt; die klinischen Endpunkte waren explorativ, und größere Studien sind nötig.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42772691/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Single-dose intranasal 10% povidone-iodine for perioperative nasal decolonization of Staphylococcus spp.: a randomized, open-lable, placebo-controlled trial.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42701043",
@@ -842,18 +927,17 @@
    "status": "Meta-Analyse · Acad Radiol",
    "datum": "2026-09",
    "bereich": [
-    "trauma",
-    "kinder"
+    "kinder",
+    "trauma"
    ],
-   "titel": "Dualer KI-Ansatz für pädiatrische suprakondyläre Frakturen: Multiklassen-Röntgenklassifikation mit erklärbarer KI und diagnostische Meta-Analyse KI-basierter rechnergestützter Ansätze.",
+   "titel": "KI mit dualem Ansatz für pädiatrische suprakondyläre Frakturen: Multiklassen-Klassifikation von Röntgenaufnahmen mit erklärbarer KI und diagnostische Metaanalyse KI-basierter computergestützter Verfahren",
    "quelle": "Lin et al., Acad Radiol 2026 · PMID 42701043",
-   "kurz": "",
+   "kurz": "Die Studie entwickelte ein Deep-Learning-Modell zur Erkennung suprakondylärer Frakturen und zur Gartland-Klassifikation bei Kindern und verglich die diagnostische Leistung KI-basierter Verfahren in einer Metaanalyse. Grundlage waren retrospektiv 1082 pädiatrische Ellenbogenröntgenaufnahmen (2004-2018), in der Metaanalyse vier Studien mit 2232 Bildern. Die Multiklassen-Genauigkeit ohne Knochensegmentierung lag bei 90,98 %, 93,12 % und 90,81 % (je nach Validierungsstrategie). Die gepoolte Sensitivität betrug 92,0 % (95%-KI: 87,0-96,0 %), die gepoolte Spezifität 85,0 % (95%-KI: 77,0-92,0 %; I²=92,9 %). YOLOv11 erreichte die höchste Spezifität mit 98,0 %.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42701043/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Dual-Approach AI for Pediatric Supracondylar Fractures: Multiclass Radiograph Classification with Explainable AI and Diagnostic Meta-analysis of AI-Based Computational Approaches.",
-   "nachholVersuche": 1
+   "originaltitel": "Dual-Approach AI for Pediatric Supracondylar Fractures: Multiclass Radiograph Classification with Explainable AI and Diagnostic Meta-analysis of AI-Based Computational Approaches."
   },
   {
    "id": "pm42863360",
@@ -864,15 +948,15 @@
     "trauma",
     "infekt"
    ],
-   "titel": "Meta-Analyse unerwünschter Ergebnisse nach Weichteilrekonstruktion komplexer offener Frakturen der unteren Extremität",
+   "titel": "Metaanalyse zu unerwünschten Ergebnissen nach Weichteilrekonstruktion bei komplexen offenen Frakturen der unteren Extremität",
    "quelle": "Koubeh et al., J Plast Reconstr Aesthet Surg 2026 · PMID 42863360",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die gepoolte Rate des Totalverlusts von Lappen lag bei 8,0 % (95 %-KI 6,9-9,2) bei 6071 Lappen. Eine tiefe Infektion oder Osteomyelitis trat bei 12,9 % der rekonstruierten Extremitäten auf (95 %-KI 10,6-15,6). Eine Amputation war bei 6,3 % der 5276 Extremitäten nötig (95 %-KI 5,2-7,6).",
+   "praxis": "Diese Daten könnten künftige Forschung in dieser Patientengruppe informieren.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42863360/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Meta-analysis of adverse outcomes following soft tissue reconstruction of complex open lower limb fractures.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42759157",
@@ -883,15 +967,14 @@
     "endo",
     "knie"
    ],
-   "titel": "Optimierung der perioperativen intravenösen Kortikosteroiddosierung für postoperative Ergebnisse bei der Totalendoprothetik: eine Netzwerk-Meta-Analyse.",
+   "titel": "Optimierung der perioperativen intravenösen Kortikosteroiddosierung für postoperative Ergebnisse bei Totalendoprothetik der Gelenke: eine Netzwerk-Metaanalyse",
    "quelle": "Kao et al., Knee 2026 · PMID 42759157",
-   "kurz": "",
+   "kurz": "Die Studie untersucht, wie wirksam verschiedene intravenöse Steroiddosen bei Hüft- oder Knieendoprothesen sind, um postoperative Schmerzen und den Bedarf an Antiemetika zu senken.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42759157/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Optimizing perioperative intravenous corticosteroid dosing for postoperative outcomes in total joint arthroplasty: a network meta-analysis.",
-   "nachholVersuche": 1
+   "originaltitel": "Optimizing perioperative intravenous corticosteroid dosing for postoperative outcomes in total joint arthroplasty: a network meta-analysis."
   },
   {
    "id": "pm42743767",
@@ -899,19 +982,19 @@
    "status": "Meta-Analyse · Knee",
    "datum": "2026-09",
    "bereich": [
-    "endo",
     "knie",
-    "infekt"
+    "infekt",
+    "trauma"
    ],
-   "titel": "Zusammenhang zwischen einer Testosteronersatztherapie und medizinischen sowie implantatbezogenen Komplikationen nach Knie-Totalendoprothetik: eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Assoziation von Testosteronersatztherapie mit medizinischen und implantatbezogenen Komplikationen nach Totalendoprothese des Kniegelenks: eine systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Regmi et al., Knee 2026 · PMID 42743767",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren untersuchten, ob eine Testosteronersatztherapie (TRT) das Risiko für postoperative medizinische und implantatbezogene Komplikationen nach einer Knie-Totalendoprothese (TKA) beeinflusst. Innerhalb von 3 Monaten zeigte sich kein erhöhtes Risiko für Lungenembolie (OR 1,2; 95%-KI 0,9-1,6) oder tiefe Venenthrombose (OR 1,1; 95%-KI 0,8-1,4). Die TRT war jedoch mit einem höheren Risiko für akutes Nierenversagen (OR 1,3; 95%-KI 1,1-1,6) assoziiert.",
+   "praxis": "Die TRT war nicht mit frühen thromboembolischen Komplikationen nach TKA assoziiert, wohl aber mit höheren Risiken für akutes Nierenversagen und implantatbezogene Komplikationen. Die Autoren sehen die TRT daher als möglichen assoziierten perioperativen Risikofaktor bei TKA-Patienten.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42743767/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Association of testosterone replacement therapy on medical and implant-related complications after total knee arthroplasty: a systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42685462",
@@ -919,18 +1002,17 @@
    "status": "Meta-Analyse · Knee",
    "datum": "2026-09",
    "bereich": [
-    "endo",
     "knie"
    ],
-   "titel": "Künstliche-Intelligenz-basierte versus konventionelle präoperative Planung zur Schätzung der tibialen und femoralen Komponentengröße in der Knie-Totalendoprothetik: eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "KI-gestützte versus konventionelle präoperative Templating-Verfahren zur Schätzung der Größe von Tibia- und Femurkomponenten bei der Knieendoprothetik: eine systematische Übersichtsarbeit und Metaanalyse.",
    "quelle": "Jancevski et al., Knee 2026 · PMID 42685462",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie vergleicht, wie genau KI-gestützte präoperative Planung im Vergleich zur konventionellen Planung die exakte Größe der implantierten Femur- und Tibiakomponenten bei der primären Knieendoprothese vorhersagt. Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse von acht eingeschlossenen Studien. Die KI-gestützte Planung verbesserte die exakte Vorhersage der Femurkomponentengröße nicht signifikant (RR 1,38; 95%-KI 0,92 bis 2,08; P = 0,09). CT-basierte KI-Planung war mit einer höheren Treffergenauigkeit verbunden als die konventionelle radiografische Planung, während die auf Röntgenbildern basierenden KI-Analysen nicht eindeutig waren.",
+   "praxis": "CT-basierte KI-gestützte Planung kann die exakte Vorhersage der Komponentengröße bei der primären Knieendoprothese verbessern. Die Prädiktionsintervalle schließen jedoch den Nulleffekt ein, sodass Unsicherheit über Konsistenz und Ausmaß des Nutzens besteht.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42685462/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Artificial intelligence-based versus conventional preoperative templating for tibial and femoral component size estimation in total knee arthroplasty: a systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42784849",
@@ -940,7 +1022,7 @@
    "bereich": [
     "fuss"
    ],
-   "titel": "Die Kombination aus dreidimensionalen Sprunggelenksübungen und Short-Foot-Training verbessert die Propriozeption und das dynamische Gleichgewicht bei weiblichen Karatekas mit Plattfuß: Eine randomisierte kontrollierte Studie.",
+   "titel": "Kombination dreidimensionaler Sprunggelenksübungen mit Short-Foot-Training verbessert Propriozeption und dynamische Balance bei weiblichen Karateka mit Plattfuß: Eine randomisierte kontrollierte Studie",
    "quelle": "Ghadiri et al., Phys Ther Sport 2026 · PMID 42784849",
    "kurz": "",
    "praxis": "",
@@ -948,7 +1030,7 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Combining three-dimensional ankle exercises with short-foot training improves proprioception and dynamic balance in female karatekas with flatfoot: A randomized controlled trial.",
-   "nachholVersuche": 1
+   "nachholVersuche": 2
   },
   {
    "id": "pm42804769",
@@ -958,7 +1040,7 @@
    "bereich": [
     "knie"
    ],
-   "titel": "Bewegungstherapie und Schulung für junge Erwachsene mit anhaltenden Knieproblemen nach Rekonstruktion des vorderen Kreuzbands: Eine randomisierte klinische Studie.",
+   "titel": "Übungstherapie und Aufklärung für junge Erwachsene mit anhaltenden Knieproblemen nach vorderer Kreuzbandplastik: Eine randomisierte kontrollierte Studie",
    "quelle": "Culvenor et al., Ann Intern Med 2026 · PMID 42804769",
    "kurz": "",
    "praxis": "",
@@ -966,7 +1048,7 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Exercise Therapy and Education for Young Adults With Persistent Knee Problems After Anterior Cruciate Ligament Reconstruction : A Randomized Clinical Trial.",
-   "nachholVersuche": 1
+   "nachholVersuche": 2
   },
   {
    "id": "pm42777425",
@@ -976,31 +1058,15 @@
    "bereich": [
     "ws"
    ],
-   "titel": "Application effect and sleep quality impact of multimodal analgesia (MMA) combined with Mindfulness-Based stress reduction (MBSR) therapy in Post-Spinal fusion surgery patients.",
+   "titel": "Anwendungseffekt und Einfluss auf die Schlafqualität einer multimodalen Analgesie (MMA) in Kombination mit achtsamkeitsbasierter Stressreduktion (MBSR) bei Patienten nach Wirbelsäulenversteifungsoperation",
    "quelle": "Wu et al., J Clin Neurosci 2026 · PMID 42777425",
    "kurz": "",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777425/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
-  },
-  {
-   "id": "pm42727261",
-   "typ": "studie",
-   "status": "Meta-Analyse · Arch Gerontol Geriatr",
-   "datum": "2026-09",
-   "bereich": [
-    "ws"
-   ],
-   "titel": "Serum uric acid, sarcopenia, and muscle strength: A systematic review of dose-response evidence with exploratory meta-analysis.",
-   "quelle": "Liu et al., Arch Gerontol Geriatr 2026 · PMID 42727261",
-   "kurz": "",
-   "praxis": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42727261/",
-   "ki": false,
-   "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "nachholVersuche": 2,
+   "originaltitel": "Application effect and sleep quality impact of multimodal analgesia (MMA) combined with Mindfulness-Based stress reduction (MBSR) therapy in Post-Spinal fusion surgery patients."
   },
   {
    "id": "pm42700672",
@@ -1010,14 +1076,14 @@
    "bereich": [
     "ws"
    ],
-   "titel": "Standalone lateral and oblique approaches vs traditional posterior approaches for adjacent segment disease: A systematic review and meta-analysis.",
+   "titel": "Eigenständige (standalone) laterale und schräge Zugänge im Vergleich zu traditionellen dorsalen Zugängen bei Anschlusssegmenterkrankung: Eine systematische Übersichtsarbeit und Meta-Analyse.",
    "quelle": "Shah et al., J Clin Neurosci 2026 · PMID 42700672",
-   "kurz": "",
+   "kurz": "Eingeschlossen wurden 8 Studien mit 281 Patienten. Die Standalone-Gruppe hatte einen signifikant geringeren Blutverlust (MD: -311,66 ml), eine kürzere Operationszeit (MD: -85,14 min) und einen kürzeren Krankenhausaufenthalt (MD: -3,23 Tage) als die dorsale Gruppe.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42700672/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Standalone lateral and oblique approaches vs traditional posterior approaches for adjacent segment disease: A systematic review and meta-analysis."
   },
   {
    "id": "pm42730713",
@@ -1025,16 +1091,18 @@
    "status": "RCT · J Int Soc Sports Nutr",
    "datum": "2026-09",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Could creatine supplementation combined with physical rehabilitation accelerate return to play in athletes with patellar tendinopathy?",
+   "titel": "Könnte die Kreatin-Supplementierung in Kombination mit physikalischer Rehabilitation die Rückkehr zum Sport bei Athleten mit Patellasehnentendinopathie beschleunigen?",
    "quelle": "Sánchez-Gómez et al., J Int Soc Sports Nutr 2026 · PMID 42730713",
    "kurz": "",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42730713/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "nachholVersuche": 2,
+   "originaltitel": "Could creatine supplementation combined with physical rehabilitation accelerate return to play in athletes with patellar tendinopathy?"
   },
   {
    "id": "pm42777489",
@@ -1042,9 +1110,10 @@
    "status": "RCT · Clin Biomech (Bristol)",
    "datum": "2026-09",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Charakterisierung von Genauigkeit, Retention und Dosis-Wirkungs-Beziehung eines 18 Sitzungen umfassenden Echtzeit-Gang-Biofeedback-Programms nach Rekonstruktion des vorderen Kreuzbandes.",
+   "titel": "Charakterisierung von Genauigkeit, Retention und Dosis-Wirkungs-Beziehung eines 18-sitzungigen Echtzeit-Gangbiofeedback-Programms nach vorderer Kreuzbandplastik",
    "quelle": "Lemus et al., Clin Biomech (Bristol) 2026 · PMID 42777489",
    "kurz": "",
    "praxis": "",
@@ -1052,7 +1121,7 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Characterizing accuracy, retention, and dose-response of an 18-session real-time gait biofeedback program following anterior cruciate ligament reconstruction.",
-   "nachholVersuche": 1
+   "nachholVersuche": 2
   },
   {
    "id": "pm42804936",
@@ -1060,16 +1129,18 @@
    "status": "RCT · Injury",
    "datum": "2026-09",
    "bereich": [
+    "trauma",
+    "alter",
     "schulter"
    ],
-   "titel": "Locked plate fixation versus non-operative management for three and four-part proximal humeral fractures in elderly; A randomized controlled trial.",
+   "titel": "Winkelstabile Plattenosteosynthese versus nicht-operative Behandlung bei dreiteiligen und vierteiligen proximalen Humerusfrakturen älterer Patienten; eine randomisierte kontrollierte Studie.",
    "quelle": "Abouelsoud et al., Injury 2026 · PMID 42804936",
-   "kurz": "",
+   "kurz": "Es handelte sich um eine prospektive randomisierte Studie mit 52 Patienten (≥65 Jahre).",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42804936/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Locked plate fixation versus non-operative management for three and four-part proximal humeral fractures in elderly; A randomized controlled trial."
   },
   {
    "id": "pm42712049",
@@ -1133,17 +1204,17 @@
    "status": "Meta-Analyse · Spine (Phila Pa 1976)",
    "datum": "2026-08",
    "bereich": [
-    "ws"
+    "ws",
+    "alter"
    ],
-   "titel": "Proximales junktionales Versagen nach Operation einer Wirbelsäulendeformität im Erwachsenenalter: Eine systematische Übersichtsarbeit und Meta-Analyse prädiktiver Risikofaktoren.",
+   "titel": "Proximales Junktionsversagen nach Operation einer erwachsenen Wirbelsäulendeformität: Eine systematische Übersichtsarbeit und Metaanalyse prädiktiver Risikofaktoren",
    "quelle": "Patel et al., Spine (Phila Pa 1976) 2026 · PMID 42594296",
-   "kurz": "",
+   "kurz": "Bei 1064 Patienten (23,3 %) trat ein PJF auf.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42594296/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Proximal Junctional Failure After Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis of Predictive Risk Factors.",
-   "nachholVersuche": 1
+   "originaltitel": "Proximal Junctional Failure After Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis of Predictive Risk Factors."
   },
   {
    "id": "pm42641204",
@@ -1151,18 +1222,17 @@
    "status": "Meta-Analyse · Knee",
    "datum": "2026-08",
    "bereich": [
-    "endo",
     "knie"
    ],
-   "titel": "Funktionelle Ergebnisse von patientenspezifischer Instrumentierung im Vergleich zu konventioneller Instrumentierung beim unikompartimentellen Kniegelenkersatz: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Funktionelle Ergebnisse von patientenspezifischer Instrumentierung versus konventioneller Instrumentierung beim unikompartimentellen Knieersatz: Eine systematische Übersichtsarbeit und Metaanalyse.",
    "quelle": "Ruhle et al., Knee 2026 · PMID 42641204",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie verglich, ob patientenspezifische Instrumentierung (PSI) bei der unikompartimentellen Knieendoprothese (UKA) bessere funktionelle Ergebnisse und Implantatüberleben bringt als konventionelle Instrumentierung. Der mittlere Unterschied im Oxford Knee Score (OKS) ein Jahr postoperativ betrug 0,90 (95%-Konfidenzintervall -2,65 bis 4,45; I² = 0%), also kein signifikanter Unterschied.",
+   "praxis": "Die Autoren schlussfolgern, dass PSI im Vergleich zur konventionellen Instrumentierung bei der UKA keine besseren postoperativen Funktionsergebnisse zeigt. Der Einfluss auf das Revisionsrisiko bleibt aufgrund der begrenzten und heterogenen Evidenz unklar.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42641204/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Functional outcomes of patient-specific instrumentation versus conventional instrumentation for unicompartmental knee replacement: A systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42617482",
@@ -1170,18 +1240,17 @@
    "status": "RCT · Knee",
    "datum": "2026-08",
    "bereich": [
-    "endo",
     "knie"
    ],
-   "titel": "Hochdosierte intraartikuläre versus gewichtsbasierte periartikuläre Tranexamsäure bei primärer Knietotalendoprothetik: eine randomisierte kontrollierte Studie",
+   "titel": "Hochdosierte intraartikuläre versus gewichtsbasierte periartikuläre Tranexamsäure bei primärer totaler Knieendoprothetik: eine randomisierte kontrollierte Studie",
    "quelle": "Plangsiri et al., Knee 2026 · PMID 42617482",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Verglichen wurden periartikuläre Tranexamsäure mit 10 mg/kg Körpergewicht und intraartikuläre Tranexamsäure mit fixer Dosis von 3 g bei Patienten mit primärer einseitiger Knie-TEP. Die randomisierte, prospektive Studie umfasste 80 Patienten, die 1:1 zugeteilt wurden. Der transfusionsbereinigte berechnete Blutverlust war in der intraartikulären Gruppe niedriger als in der periartikulären Gruppe (537 ± 282 vs. 754 ± 476 mL; mittlere Differenz 218 mL; 95 %-KI 43-393 ml; P = 0,019). Eine Transfusion von Erythrozytenkonzentraten war in der intraartikulären Gruppe bei 3 von 40 Patienten (7,5 %) und in der periartikulären Gruppe bei 11 von 40 (27,5 %) nötig (Risikoratio 3,67; 95 %-KI 1,11-12,16; P = 0,037).",
+   "praxis": "Intraartikuläre Tranexamsäure mit 3 g war mit geringerem transfusionsbereinigtem Blutverlust und weniger Transfusionen verbunden als periartikuläre Tranexamsäure mit 10 mg/kg, während die übrigen Blutverlustmaße zwischen den Gruppen ähnlich waren.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42617482/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "High-dose intra-articular versus weight-based peri-articular tranexamic acid in primary total knee arthroplasty: a randomized controlled trial.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42607449",
@@ -1189,18 +1258,18 @@
    "status": "Meta-Analyse · Knee",
    "datum": "2026-08",
    "bereich": [
-    "endo",
-    "knie"
+    "knie",
+    "endo"
    ],
-   "titel": "Einfluss der axialen Ausrichtung auf die Patientenergebnisse nach Knie-Totalendoprothese (TKR): eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Einfluss der axialen Ausrichtung auf die Patientenergebnisse nach Totalendoprothese des Kniegelenks (TKR): ein systematischer Review und eine Metaanalyse",
    "quelle": "Kumar et al., Knee 2026 · PMID 42607449",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersucht, ob die axiale Ausrichtung bei Knie-Totalendoprothesen (TKR) die patientenberichteten Ergebnisse (PROMs) beeinflusst. Eine stärkere externe Rotation der femoralen Komponente, eine höhere externe Rotation der tibialen Komponente und eine geringere Fehlrotation (MR) waren mit besseren PROMs verbunden. Die kombinierte Rotation (CR) zeigte keine signifikanten Effekte.",
+   "praxis": "Wegen uneinheitlicher Messprotokolle und unvollständiger Angaben sind jedoch standardisierte, multiplanare Berichte nötig, um evidenzbasierte Zielwerte festzulegen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42607449/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Effect of axial alignment on patient outcomes following total knee replacement (TKR): a systematic review and meta analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42566984",
@@ -1208,9 +1277,10 @@
    "status": "Meta-Analyse · Knee",
    "datum": "2026-08",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Femorale Fixierung mit fester und verstellbarer Schlaufe liefert vergleichbare Ergebnisse nach Rekonstruktion des vorderen Kreuzbands: Eine Meta-Analyse vergleichender Studien.",
+   "titel": "Fixierung mit fester Schlaufe und mit verstellbarer Schlaufe am Oberschenkel liefert nach vorderer Kreuzbandplastik vergleichbare Ergebnisse: Eine Metaanalyse vergleichender Studien",
    "quelle": "D'Ambrosi et al., Knee 2026 · PMID 42566984",
    "kurz": "",
    "praxis": "",
@@ -1218,7 +1288,7 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Fixed-loop and adjustable-loop femoral fixation provide comparable outcomes after anterior cruciate ligament reconstruction: A meta-analysis of comparative studies.",
-   "nachholVersuche": 1
+   "nachholVersuche": 2
   },
   {
    "id": "pm42611193",
@@ -1226,17 +1296,18 @@
    "status": "Meta-Analyse · Skeletal Radiol",
    "datum": "2026-08",
    "bereich": [
-    "fuss"
+    "fuss",
+    "trauma"
    ],
-   "titel": "Bildgebungsbasierte Prävalenz des Musculus peroneus quartus und sein Zusammenhang mit Peronealsehnenpathologien: eine systematische Übersichtsarbeit und Metaanalyse",
+   "titel": "Bildgebungsbasierte Prävalenz des Musculus peroneus quartus und sein Zusammenhang mit peronealer Sehnenpathologie: systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Madruga et al., Skeletal Radiol 2026 · PMID 42611193",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Gesamtprävalenz des Musculus peroneus quartus lag bei 11% (95%-KI: 8-15%), bei deutlicher Heterogenität (I² = 80,5%). In sechs Studien (315 betroffene Sprunggelenke) fand sich bei 51,4% (95%-KI: 41,9-60,8%) eine periphere Sehnenpathologie. In drei Studien mit Vergleichsgruppe war das Vorhandensein des Muskels mit höheren Chancen für Risse der peronealen Sehnen verbunden (gepoolte Odds Ratio 3,40; 95%-KI: 2,03-5,68).",
+   "praxis": "Der Musculus peroneus quartus wird etwa bei einer von neun Sprunggelenk-Bildgebungsuntersuchungen gefunden. Die Autoren sehen dies als Stütze für die Hypothese des Engpasseffekts (Crowding-Effekt), betonen jedoch, dass ein kausaler Zusammenhang noch nicht belegt ist.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42611193/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Imaging-based prevalence of the peroneus quartus muscle and its association with peroneal tendon pathology: a systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42612386",
@@ -1244,17 +1315,17 @@
    "status": "Meta-Analyse · Gait Posture",
    "datum": "2026-08",
    "bereich": [
-    "fuss"
+    "fuss",
+    "trauma"
    ],
-   "titel": "Verletzungsrisiko im Zusammenhang mit dem Übergang zu minimalistischem Schuhwerk bei Läufern: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Verletzungsrisiko beim Übergang zu minimalistischem Schuhwerk bei Läufern: Eine systematische Übersicht und Metaanalyse",
    "quelle": "Río et al., Gait Posture 2027 · PMID 42612386",
-   "kurz": "",
+   "kurz": "Insgesamt wurden 12 Studien qualitativ und 7 Studien metaanalytisch ausgewertet, mit 313 Teilnehmern. Der Umstieg auf minimalistisches Schuhwerk war mit einem moderaten Anstieg des Verletzungsrisikos verbunden (Effektgröße 3,529; 95%-KI: 2,41–4,646), bei geringer Heterogenität. Am häufigsten berichtet wurden Knochenmarködeme im Mittelfußbereich, Achillessehnenentzündungen und Wadenschmerzen, die mit einem Vorfußaufsetzen zusammenhingen.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42612386/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Injury risk associated with the transition to minimalist footwear in runners: A systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "originaltitel": "Injury risk associated with the transition to minimalist footwear in runners: A systematic review and meta-analysis."
   },
   {
    "id": "pm42596767",
@@ -1299,15 +1370,15 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Bewertung von Spin-Bias in systematischen Übersichtsarbeiten und Meta-Analysen zum Vergleich der Bankart-Reparatur mit Remplissage gegenüber dem Latarjet-Verfahren.",
+   "titel": "Bewertung von Spin-Bias in systematischen Übersichtsarbeiten und Meta-Analysen zum Vergleich von Bankart-Naht mit Remplissage und Latarjet-Operation",
    "quelle": "Olaonipekun et al., J Shoulder Elbow Surg 2027 · PMID 42457076",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Es wurde untersucht, wie häufig Spin-Bias, also falsche Darstellung oder Überinterpretation von Studienergebnissen, in den Abstracts systematischer Übersichtsarbeiten und Meta-Analysen vorkommt, die die Bankart-Naht mit Remplissage und die Latarjet-Operation bei vorderer Schulterinstabilität vergleichen. Dafür wurde ein Review von Reviews durchgeführt, das 13 systematische Übersichtsarbeiten einschloss. In 12 von 13 Abstracts (92,3 %) wurde Spin festgestellt, am häufigsten als irreführende Berichterstattung (51,2 %) und irreführende Interpretation (41,5 %). Die Spin-Typen 5 (Nutzenbehauptung trotz hohem Verzerrungsrisiko) und 12 (Gleichwertigkeitsbehauptung trotz nicht signifikanter Ergebnisse mit breiten Konfidenzintervallen) traten am häufigsten auf, jeweils in 46,2 %.",
+   "praxis": "Spin ist in den Abstracts dieser Übersichtsarbeiten sehr verbreitet, und die Schlussfolgerungen überschätzen Nutzen oder Gleichwertigkeit oft trotz begrenzter Evidenz. Kliniker sollten diese Übersichtsarbeiten bei der Behandlung der vorderen Schulterinstabilität mit Vorsicht heranziehen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42457076/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Evaluation of spin bias in systematic reviews and meta-analyses comparing Bankart repair with remplissage versus the Latarjet procedure.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42532463",
@@ -1317,14 +1388,15 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Short-term results of structural bone grafting of glenoid defects in reverse total shoulder arthroplasty: a systematic review/meta-analysis of implant design and graft characteristics.",
+   "titel": "Kurzfristige Ergebnisse der strukturellen Knochentransplantation bei glenoidalen Defekten in der inversen Totalendoprothetik der Schulter: eine systematische Übersichtsarbeit/Metaanalyse zu Implantatdesign und Transplantat-Eigenschaften",
    "quelle": "Penvose et al., J Shoulder Elbow Surg 2027 · PMID 42532463",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie vergleicht verschiedene Arten strukturierter Knochentransplantate und Glenoid-Basisplatten-Designs bei der Glenoidrekonstruktion in primärer und Revisions-inverser Schulterprothetik. Ziel ist es, herauszufinden, welche Transplantate und Designs zu besseren Ergebnissen hinsichtlich Transplantat-Einheilung, Lockerung der Basisplatte und Reoperation führen. Autograft und Allograft zeigten beide hohe Einheilungsraten, ohne signifikanten Unterschied zwischen ihnen, sowohl in der primären als auch in der Revisionssituation. Die Einheilungsrate unterschied sich zwischen primärer und Revisions-rTSA nicht signifikant (96,2 % gegenüber 94,2 %; P = ,26). Lockerung (11,5 % gegenüber 5,4 %) und Revision (7,8 % gegenüber 3,0 %) traten nach Revisions-rTSA signifikant häufiger auf als nach primärer rTSA.",
+   "praxis": "Autograft und Allograft heilen in der primären und Revisions-rTSA beide mit hohen Raten ein.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42532463/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Short-term results of structural bone grafting of glenoid defects in reverse total shoulder arthroplasty: a systematic review/meta-analysis of implant design and graft characteristics.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42457075",
@@ -1334,15 +1406,14 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Frühzeitige elektromyographiebasierte Übungen mit geringer Supraspinatusaktivität nach arthroskopischer Rekonstruktion mittelgroßer Rotatorenmanschettenrupturen: eine randomisierte kontrollierte Studie.",
+   "titel": "Frühe elektromyographiebasierte Übungen mit geringer Supraspinatus-Aktivität nach arthroskopischer Reparatur mittelgroßer Rotatorenmanschettenrisse: eine randomisierte kontrollierte Studie",
    "quelle": "Kuş et al., J Shoulder Elbow Surg 2027 · PMID 42457075",
-   "kurz": "",
+   "kurz": "Nach 4 Wochen berichtete Gruppe I über signifikant weniger Nachtschmerz (mittlere Differenz = 2,56, P = ,018) und weniger Schmerz bei Aktivität (mittlere Differenz = 2,73, P = ,001) als Gruppe II; beide Reduktionen überschritten die minimal klinisch wichtige Differenz.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42457075/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Early electromyography-based low supraspinatus activity exercises after arthroscopic repair of medium-sized rotator cuff tears: a randomized controlled trial.",
-   "nachholVersuche": 1
+   "originaltitel": "Early electromyography-based low supraspinatus activity exercises after arthroscopic repair of medium-sized rotator cuff tears: a randomized controlled trial."
   },
   {
    "id": "pm42390266",
@@ -1350,16 +1421,18 @@
    "status": "Meta-Analyse · Pediatr Emerg Care",
    "datum": "2026-07",
    "bereich": [
+    "trauma",
     "kinder"
    ],
-   "titel": "How Accurate Is Point-of-Care Ultrasound for Detecting Pediatric Elbow Fractures Presenting to the Emergency Department?: A Systematic Review and Meta-Analysis.",
+   "titel": "Wie genau ist die Point-of-Care-Ultraschalluntersuchung zur Erkennung kindlicher Ellenbogenfrakturen in der Notaufnahme? Eine systematische Übersichtsarbeit und Metaanalyse.",
    "quelle": "Girdhar et al., Pediatr Emerg Care 2026 · PMID 42390266",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersucht die diagnostische Genauigkeit der Point-of-Care-Ultraschalluntersuchung (POCUS) zur Erkennung von Ellenbogenfrakturen bei Kindern, die mit Verdacht auf eine Fraktur in die Notaufnahme kommen. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse von 9 eingeschlossenen Studien mit insgesamt 1444 Patienten. POCUS zeigte eine Sensitivität von 92,7% (95%-KI: 87,9%-95,8%) und eine Spezifität von 84,5% (75,4% bis 90,7%). Die Heterogenität zwischen den Studien war nach Berücksichtigung der Stichprobengröße gering. Die Studien waren überwiegend von guter Qualität, wobei Referenzstandard sowie Ablauf und Timing die Hauptquellen für Bias waren.",
+   "praxis": "Die Autoren schließen, dass POCUS ein wirksames Instrument zur Diagnose kindlicher Ellenbogenfrakturen in der Notaufnahme ist.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42390266/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "How Accurate Is Point-of-Care Ultrasound for Detecting Pediatric Elbow Fractures Presenting to the Emergency Department?: A Systematic Review and Meta-Analysis.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42383884",
@@ -1370,15 +1443,15 @@
     "trauma",
     "alter"
    ],
-   "titel": "Wirkung oraler Nahrungsergänzungsmittel auf die körperliche Funktionsfähigkeit bei älteren Patienten mit Ernährungsrisiko, die mit einem Rehabilitationsplan entlassen wurden: Eine randomisierte kontrollierte Studie.",
+   "titel": "Wirkung oraler Ernährungsergänzung auf die körperliche Funktionsfähigkeit älterer Patienten mit Ernährungsrisiko, die mit einem Rehabilitationsplan entlassen werden: Eine randomisierte kontrollierte Studie",
    "quelle": "Jensen et al., Clin Rehabil 2026 · PMID 42383884",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Ernährungsergänzung nach der Entlassung die Proteinaufnahme erhöhte, die körperliche Funktionsfähigkeit aber nicht verbesserte.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42383884/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Effect of oral nutritional supplements on physical functional performance in older patients at nutritional risk discharged with a rehabilitation plan: A randomised controlled trial.",
-   "nachholVersuche": 1
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42437501",
@@ -1389,15 +1462,15 @@
     "endo",
     "knie"
    ],
-   "titel": "Rivaroxaban gefolgt von Aspirin vs. Aspirin allein nach Hüft- oder Knie-Totalendoprothetik.",
+   "titel": "Rivaroxaban gefolgt von Aspirin vs. Aspirin allein nach totaler Hüft- oder Knieendoprothese",
    "quelle": "Shivakumar et al., N Engl J Med 2026 · PMID 42437501",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Es handelt sich um eine multizentrische, doppelblinde, randomisierte kontrollierte Studie mit 5429 randomisierten Patienten. 54 von 2647 Patienten (2,04 %) auf, wobei die Risikodifferenz -0,38 % betrug (95%-KI -1,11 bis 0,34).",
+   "praxis": "Nach totaler Hüft- und Knieendoprothese war Aspirin allein in der Verhinderung symptomatischer venöser Thromboembolien nicht unterlegen gegenüber Rivaroxaban gefolgt von Aspirin, ohne klinisch relevanten Unterschied bei den Blutungsereignissen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42437501/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Rivaroxaban Then Aspirin vs. Aspirin Alone after Total Hip or Knee Arthroplasty.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42523033",
@@ -1408,15 +1481,15 @@
     "schulter",
     "infekt"
    ],
-   "titel": "Die Operationszeit ist bei der arthroskopischen Rotatorenmanschettenrekonstruktion ein besserer Prädiktor für eine Nahtkontamination als die Methode der Hautvorbereitung: Eine prospektive randomisierte Studie an männlichen Patienten.",
+   "titel": "Die Operationsdauer sagt die Kontamination der Nähte bei der arthroskopischen Rotatorenmanschetten-Refixation besser voraus als die Hautdesinfektionsmethode: Eine prospektive randomisierte Studie an männlichen Patienten",
    "quelle": "Kamijo et al., Arthroscopy 2026 · PMID 42523033",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Verglichen werden drei Antiseptika und es wird untersucht, welche Faktoren mit einer Nahtkontamination bei der arthroskopischen Rotatorenmanschetten-Refixation zusammenhängen. Cutibacterium acnes wurde in 92 Schultern (61 %) nachgewiesen, andere Bakterien in 34 Schultern (23 %). Zwischen den Antiseptika-Gruppen gab es bei den C.-acnes-positiven Raten keine signifikanten Unterschiede. Die Gesamtkontaminationsrate war bei olanexidine signifikant höher als bei alkoholhaltigem Povidon-Iod (Odds Ratio 3,82; P = ,013).",
+   "praxis": "Die Autoren schließen, dass C. acnes der häufigste Keim bei der Nahtkontamination ist und dass die drei Desinfektionsmittel bei der Verhinderung einer C.-acnes-Kontamination gleich wirksam sind.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42523033/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Surgical Time Is More Predictive of Suture Contamination During Arthroscopic Rotator Cuff Repair Compared With Skin-Preparation Method: A Prospective Randomized Study on Male Patients.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42496014",
@@ -1426,14 +1499,15 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Comparable Midterm Outcomes for Ultrasound-Guided Needling Versus High-Energy Shockwave Therapy for Rotator Cuff Calcific Tendinitis: A Randomized Controlled Trial.",
+   "titel": "Vergleichbare mittelfristige Ergebnisse für ultraschallgesteuerte Nadelung versus hochenergetische Stoßwellentherapie bei kalkifizierender Tendinitis der Rotatorenmanschette: Eine randomisierte kontrollierte Studie.",
    "quelle": "van Noort et al., Arthroscopy 2026 · PMID 42496014",
    "kurz": "",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42496014/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "nachholVersuche": 2,
+   "originaltitel": "Comparable Midterm Outcomes for Ultrasound-Guided Needling Versus High-Energy Shockwave Therapy for Rotator Cuff Calcific Tendinitis: A Randomized Controlled Trial."
   },
   {
    "id": "pm42457108",
@@ -1443,14 +1517,15 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Adherence to Exercise Intervention Including Pain Threshold, Exercise and Physiotherapy Sessions for Patients With Chronic Rotator Cuff Tendinopathy.",
+   "titel": "Adhärenz an ein Übungsprogramm mit Schmerzschwellen, Übungs- und Physiotherapiesitzungen bei Patienten mit chronischer Rotatorenmanschetten-Tendinopathie",
    "quelle": "Åxman et al., Arch Phys Med Rehabil 2026 · PMID 42457108",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersuchte, wie gut sich Patienten während eines 26-wöchigen Übungsprogramms an zwei Schmerzschwellen-Protokolle hielten. Es handelt sich um die Sekundärauswertung einer randomisiert kontrollierten Studie mit einjährigem Follow-up, an der 84 Patienten mit chronischer Rotatorenmanschetten-Tendinopathie teilnahmen. Die mittlere Schmerzintensität beim Üben betrug 2,8 (SD ±0,21) in der PAllow-Gruppe und 1,6 (SD ±0,19) in der PAvoid-Gruppe (p<0,001), die Protokolle wurden also eingehalten. Die Führung des Schmerztagebuchs sank von 76 % auf 68 %, das Übungstagebuch von 75 % auf 61 %, ohne Gruppenunterschied (p=0,847). 75 % der Teilnehmer besuchten mindestens 6 von 8 Physiotherapiesitzungen, ohne Gruppenunterschied (p=0,726).",
+   "praxis": "Die Teilnehmer hielten sich an ihre zugewiesenen Schmerzschwellen. Die Adhärenz bei Übung und Physiotherapie war in beiden Gruppen gut, die Tagebuchführung ließ jedoch im Zeitverlauf nach, besonders nach Ende der Betreuung.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42457108/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Adherence to Exercise Intervention Including Pain Threshold, Exercise and Physiotherapy Sessions for Patients With Chronic Rotator Cuff Tendinopathy.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42504098",
@@ -1460,14 +1535,15 @@
    "bereich": [
     "ws"
    ],
-   "titel": "Liposomal bupivacaine versus ropivacaine for surgical site infiltration in lumbar fusion: a prospective randomized controlled trial.",
+   "titel": "Liposomales Bupivacain versus Ropivacain zur Wundinfiltration bei lumbaler Fusion: eine prospektive randomisierte kontrollierte Studie",
    "quelle": "Yue et al., Ann Med 2026 · PMID 42504098",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Untersucht wird, ob eine Wundinfiltration mit liposomalem Bupivacain (LB) die postoperative Opioidgabe nach lumbaler Dekompression und Fusion im Vergleich zu Ropivacain senkt. Es handelt sich um eine prospektive, randomisierte, monozentrische Studie mit verblindeten Patienten und Outcome-Erhebern, in die 202 Patienten in der modifizierten Intention-to-treat-Analyse eingingen. Der Opioidverbrauch innerhalb von 72 Stunden war in der LB-Gruppe signifikant niedriger als in der Ropivacain-Gruppe (43,0 mg vs. 58,0 mg MME; relative Reduktion 22%, p < 0,001). Die Schmerzscores in Ruhe und bei Bewegung sowie die Schmerzfläche über 72 Stunden waren in der LB-Gruppe niedriger. Zwischen den Gruppen gab es keine signifikanten Unterschiede bei Notfallanalgesie, Nebenwirkungen und funktioneller Erholung.",
+   "praxis": "Die Autoren schließen, dass die Wundinfiltration mit einem LB-basierten Kombinationsschema im Vergleich zur Ropivacain-Monotherapie den Opioidverbrauch und die postoperative Schmerzbelastung senkte, ohne mehr Nebenwirkungen oder eine Beeinträchtigung der frühen funktionellen Erholung.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42504098/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Liposomal bupivacaine versus ropivacaine for surgical site infiltration in lumbar fusion: a prospective randomized controlled trial.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42480657",
@@ -1477,14 +1553,15 @@
    "bereich": [
     "ws"
    ],
-   "titel": "Cost-effectiveness of biportal endoscopic spine surgery compared with microscopic surgery for lumbar degenerative diseases: a pooled analysis of 2 randomized controlled trials.",
+   "titel": "Kosteneffektivität der biportalen endoskopischen Wirbelsäulenchirurgie im Vergleich zur mikroskopischen Chirurgie bei lumbalen degenerativen Erkrankungen: eine gepoolte Analyse von 2 randomisierten kontrollierten Studien.",
    "quelle": "Park et al., Spine J 2026 · PMID 42480657",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die mittleren QALYs nach 1 Jahr betrugen 0,823±0,079 für BESS und 0,801±0,112 für MSS. Die Gesamtkosten betrugen USD 3.028 für BESS und USD 3.080 für MSS. Die Konfidenzintervalle für Kostenunterschied und QALY-Unterschied schlossen die Null ein. Bei einer Zahlungsbereitschaft von USD 21.429 (30.000.000 KRW) pro QALY lag die Wahrscheinlichkeit, dass BESS kosteneffektiv ist, bei 94,9 %.",
+   "praxis": "Die Autoren schlussfolgern, dass BESS eine kosteneffektive Alternative zu MSS bei lumbalen degenerativen Erkrankungen ist.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42480657/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Cost-effectiveness of biportal endoscopic spine surgery compared with microscopic surgery for lumbar degenerative diseases: a pooled analysis of 2 randomized controlled trials.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42480043",
@@ -1578,16 +1655,18 @@
    "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
    "datum": "2026-06",
    "bereich": [
-    "infekt"
+    "infekt",
+    "endo"
    ],
-   "titel": "Imaging modalities demonstrate moderate and heterogeneous diagnostic accuracy for periprosthetic joint infection: A systematic review and meta-analysis.",
+   "titel": "Bildgebende Verfahren zeigen eine mäßige und heterogene diagnostische Genauigkeit bei periprothetischer Gelenkinfektion: Systematische Übersicht und Metaanalyse.",
    "quelle": "Abedi et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 42233579",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Für MRT und CT wurden keine geeigneten Studien gefunden. Es bestand eine erhebliche Heterogenität.",
+   "praxis": "Kein Verfahren war durchgängig überlegen. Bildgebung sollte die umfassende diagnostische Abklärung ergänzen und nicht isoliert verwendet werden.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42233579/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Imaging modalities demonstrate moderate and heterogeneous diagnostic accuracy for periprosthetic joint infection: A systematic review and meta-analysis.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42370877",
@@ -1598,15 +1677,14 @@
     "trauma",
     "kinder"
    ],
-   "titel": "Behandlungstrends und Ergebnisse von Femurfrakturen bei Kindern mit Zerebralparese: eine systematische Übersichtsarbeit und Meta-Analyse",
+   "titel": "Behandlungsstrategien und Ergebnisse bei Oberschenkelfrakturen von Kindern mit Zerebralparese: eine systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Garabedian et al., J Pediatr Orthop B 2027 · PMID 42370877",
-   "kurz": "",
+   "kurz": "Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse. Die meisten Frakturen lagen im distalen Femur (52%), gefolgt von mitte-diaphysären Frakturen (32%).",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42370877/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Management trends and outcomes of femur fractures in children with cerebral palsy: a systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "originaltitel": "Management trends and outcomes of femur fractures in children with cerebral palsy: a systematic review and meta-analysis."
   },
   {
    "id": "pm42299674",
@@ -1617,15 +1695,15 @@
     "trauma",
     "alter"
    ],
-   "titel": "Wirkung oraler Nahrungsergänzungsmittel auf Mortalität und Krankenhausaufnahmen bei älteren Hüftfrakturpatienten mit Ernährungsrisiko: Sekundäranalyse einer randomisierten kontrollierten Studie.",
+   "titel": "Wirkung von oralen Trinknahrungen auf Sterblichkeit und Krankenhausaufnahmen bei älteren Hüftfrakturpatienten mit Ernährungsrisiko: Sekundäranalyse einer randomisierten kontrollierten Studie.",
    "quelle": "Jensen et al., Clin Rehabil 2026 · PMID 42299674",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Untersucht wurde, ob eine erhöhte Energie- und Proteinzufuhr durch orale Trinknahrung bei älteren Hüftfrakturpatienten mit Ernährungsrisiko mit Sterblichkeit und Krankenhausaufnahmen zusammenhängt. Es handelt sich um eine vorab geplante Sekundäranalyse einer randomisierten kontrollierten Studie; die Fallzahl wird im Abstract nicht genannt. In der Interventionsgruppe wurden 31% (n = 19) gegenüber 47% (n = 29) in der Kontrollgruppe ins Krankenhaus aufgenommen; im Intention-to-treat-Ansatz war dies nicht signifikant (Risk Ratio 0,72, 95% KI 0,51-1,03, p = 0,075), in der Per-Protocol-Analyse dagegen signifikant (18% vs.",
+   "praxis": "Die Autoren schreiben, dass eine Trinknahrungsgabe nach der Entlassung mit einem Trend zu weniger Krankenhausaufnahmen einherging, am stärksten bei adhärenten Teilnehmern. Auf Sterblichkeit, Aufnahmehäufigkeit, Verweildauer und Zeit bis zur Aufnahme zeigten sich keine signifikanten Effekte.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42299674/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Effect of oral nutritional supplements on mortality and hospital admissions in older hip fracture patients at nutritional risk: secondary analysis of a randomised controlled trial.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42302095",
@@ -1634,18 +1712,17 @@
    "datum": "2026-06",
    "bereich": [
     "trauma",
-    "alter",
-    "endo"
+    "alter"
    ],
-   "titel": "Inzisionale Infiltration von liposomalem Bupivacain bei geriatrischer Hüftfraktur-Chirurgie: Eine randomisierte Parallelgruppen-Studie",
+   "titel": "Infiltration von liposomalem Bupivacain bei der Hüftfrakturchirurgie im Alter: Eine randomisierte Parallelgruppenstudie",
    "quelle": "Yu et al., J Bone Joint Surg Am 2026 · PMID 42302095",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: Im Rahmen eines standardisierten multimodalen Analgesie-Protokolls verbesserte die lokale Infiltration von liposomalem Bupivacain den primären Endpunkt nicht. Nach Ansicht der Autoren stützt die bisherige Evidenz keinen routinemäßigen klinischen Einsatz, weitere Untersuchungen sind jedoch notwendig.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42302095/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Incisional Infiltration of Liposomal Bupivacaine in Geriatric Hip Fracture Surgery: A Randomized Parallel-Group Trial.",
-   "nachholVersuche": 1
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42242426",
@@ -1655,15 +1732,14 @@
    "bereich": [
     "ws"
    ],
-   "titel": "Paraspinale Muskulatur und Anschlusssegmenterkrankung nach lumbaler Fusion: eine systematische Übersichtsarbeit und Meta-Analyse der Fusion mit und ohne posteriore Instrumentierung.",
+   "titel": "Paravertebrale Muskulatur und Anschlusssegment-Erkrankung nach lumbaler Fusion: systematische Übersichtsarbeit und Meta-Analyse der Fusion mit und ohne hintere Instrumentierung",
    "quelle": "McNamee et al., Spine J 2026 · PMID 42242426",
-   "kurz": "",
+   "kurz": "Die Studie vergleicht eigenständige (standalone) anteriore, oblique oder laterale lumbale Zwischenwirbelfusionen mit Fusionen, bei denen die Wirbelsäule von hinten freigelegt und mit Pedikelschrauben versorgt wird. Untersucht werden Anschlusssegment-Erkrankungen, erneute Operationen und weitere Ergebnisse. Fusionen ohne hintere Instrumentierung waren mit einer signifikant geringeren Chance auf radiologische Anschlusssegment-Erkrankung (OR 0,51; 95%-KI: 0,28-0,96) und Revisionseingriffe wegen dieser Erkrankung (OR 0,58; 95%-KI: 0,33; 0,86) verbunden. Bei Gesamt-Revisionen, Fusionserfolg und perioperativen Komplikationen gab es keinen Unterschied. Eigenständige Fusionen hatten häufiger ein Absinken des Cages (OR 1,99; 95%-KI: 1,22; 3,12).",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42242426/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Paraspinal musculature and adjacent segment disease after lumbar fusion: a systematic review and meta-analysis of fusion with and without posterior instrumentation.",
-   "nachholVersuche": 1
+   "originaltitel": "Paraspinal musculature and adjacent segment disease after lumbar fusion: a systematic review and meta-analysis of fusion with and without posterior instrumentation."
   },
   {
    "id": "pm42249596",
@@ -1672,17 +1748,18 @@
    "datum": "2026-06",
    "bereich": [
     "trauma",
-    "fuss"
+    "fuss",
+    "knie"
    ],
-   "titel": "Die Auswirkungen von visuellem Training auf das Gleichgewicht und die funktionelle Erholung nach Verletzungen der unteren Extremität: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Die Auswirkungen des visuellen Trainings auf Gleichgewicht und funktionelle Erholung nach Verletzungen der unteren Extremität: Eine systematische Übersichtsarbeit und Meta-Analyse",
    "quelle": "Liu et al., Sports Health 2026 · PMID 42249596",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren untersuchten, ob visuelles Training das Gleichgewicht und die funktionelle Erholung bei Menschen mit Verletzungen der unteren Extremität verbessert, verglichen mit der Standardrehabilitation oder anderen aktiven Kontrollen. Visuelles Training verbesserte das statische Gleichgewicht signifikant (SMD = 0,46; 95%-KI 0,10 bis 0,81; P = 0,01) und das dynamische Gleichgewicht (SMD = 0,88; 95%-KI 0,31 bis 1,44; P = 0,002). Für subjektive Funktion, körperliche Funktion und sportliche Leistung zeigten sich keine signifikanten Effekte.",
+   "praxis": "Es verbessert jedoch nicht signifikant die subjektive Funktion, körperliche Funktion oder sportliche Leistung.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42249596/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "The Effects of Visual Training on Balance and Functional Recovery After Lower Extremity Injuries: A Systematic Review and Meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42338183",
@@ -1780,15 +1857,14 @@
     "trauma",
     "kinder"
    ],
-   "titel": "Operative Versorgung pädiatrischer suprakondylärer Humerusfrakturen tagsüber versus außerhalb der regulären Arbeitszeiten: Eine Meta-Analyse.",
+   "titel": "Operative Versorgung suprakondylärer Humerusfrakturen bei Kindern tagsüber versus außerhalb der Dienstzeit: eine Meta-Analyse",
    "quelle": "Boutros et al., J Pediatr Orthop 2026 · PMID 42084138",
-   "kurz": "",
+   "kurz": "Sieben Studien mit insgesamt 913 pädiatrischen Patienten wurden eingeschlossen.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42084138/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Daytime Versus After-hours Surgical Fixation of Pediatric Supracondylar Humeral Fractures: A Meta-analysis.",
-   "nachholVersuche": 1
+   "originaltitel": "Daytime Versus After-hours Surgical Fixation of Pediatric Supracondylar Humeral Fractures: A Meta-analysis."
   },
   {
    "id": "pm42200558",
@@ -1798,14 +1874,14 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Platelet-Rich Products Can Have Variable Effects on Outcomes After Arthroscopic Full-Thickness Rotator Cuff Repair: A Meta-analysis of Randomized Controlled Trials.",
+   "titel": "Thrombozytenreiche Produkte können unterschiedliche Effekte auf die Ergebnisse nach arthroskopischer transmuraler Rotatorenmanschetten-Rekonstruktion haben: Eine Metaanalyse randomisierter kontrollierter Studien",
    "quelle": "Chen et al., Arthroscopy 2026 · PMID 42200558",
-   "kurz": "",
+   "kurz": "Die Autoren werteten randomisierte kontrollierte Studien aus MEDLINE, EMBASE und Cochrane aus; 15 Studien wurden eingeschlossen. Beim ASES-Score zeigte sich kein signifikanter Effekt.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42200558/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Platelet-Rich Products Can Have Variable Effects on Outcomes After Arthroscopic Full-Thickness Rotator Cuff Repair: A Meta-analysis of Randomized Controlled Trials."
   },
   {
    "id": "pm42162891",
@@ -1815,14 +1891,15 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "A nonopioid multimodal pain protocol achieves equivalent pain control after total shoulder arthroplasty: a randomized controlled trial.",
+   "titel": "Ein nicht-opioidhaltiges multimodales Schmerzprotokoll erzielt eine gleichwertige Schmerzkontrolle nach totaler Schulterendoprothetik: eine randomisierte kontrollierte Studie.",
    "quelle": "Evans et al., J Shoulder Elbow Surg 2026 · PMID 42162891",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Es wurde untersucht, ob ein postoperatives nicht-opioidhaltiges multimodales Schmerzprotokoll bei Patienten mit totaler Schulterendoprothese gleich wirksam ist wie ein opioidbasiertes Protokoll. Die Schmerzwerte nach 10 Tagen waren zwischen den Gruppen vergleichbar (VAS 2,4 ± 1,7 vs. 2,3 ± 1,6; P = ,52; PROMIS-Schmerzinterferenz-Median 61,5 vs. 62,0; P = ,90). Die Opioidgruppe verbrauchte signifikant mehr Morphinäquivalente (3,7 ± 5,07 vs. 0,4 ± 1,35 MME; P < ,001). Zwischen den Gruppen gab es keine signifikanten Unterschiede bei den Nebenwirkungen.",
+   "praxis": "Die Autoren schließen, dass das nicht-opioidhaltige multimodale Schmerzprotokoll bei Schulterendoprothetik eine nicht unterlegene Schmerzlinderung im Vergleich zum opioidbasierten Schema bietet. Sie sehen darin eine Unterstützung für opioidsparende Strategien in der orthopädischen Chirurgie.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42162891/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "A nonopioid multimodal pain protocol achieves equivalent pain control after total shoulder arthroplasty: a randomized controlled trial.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42169443",
@@ -1832,15 +1909,15 @@
    "bereich": [
     "knie"
    ],
-   "titel": "Zusammenhang zwischen der Wahl des Autografts und dem Risiko einer kontralateralen Verletzung des vorderen Kreuzbands bei Patienten ≤25 Jahren: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Zusammenhang zwischen der Wahl des Autografts und dem Risiko einer kontralateralen VKB-Verletzung bei Patienten ≤25 Jahren: Systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Petit et al., Am J Sports Med 2026 · PMID 42169443",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie vergleicht die Rate kontralateraler vorderer Kreuzband (VKB)-Verletzungen nach VKB-Rekonstruktion je nach Art des Autografts bei Patienten bis 25 Jahren mit einer Nachbeobachtungszeit von mindestens 24 Monaten. Zudem werden die Raten nach Einflussfaktoren wie dem Geschlecht aufgeschlüsselt. Die Metaanalyse umfasste 22 Studien mit insgesamt 4435 Patienten. Die gepoolte kontralaterale VKB-Verletzungsrate lag bei 10,8 % (95 %-KI 8,2 %-14,0 %) für Hamstring-Sehne, 10,5 % (95 %-KI 7,4 %-14,8 %) für BPTB und 12,2 % (95 %-KI 9,7 %-15,3 %) für Quadrizepssehne, insgesamt 10,6 % (95 %-KI 8,8 %-12,8 %). Zwischen den Graft-Typen gab es keine Unterschiede.",
+   "praxis": "Bei Patienten bis 25 Jahren sind die Raten kontralateraler VKB-Verletzungen nach primärer Rekonstruktion mit Hamstring-, BPTB- oder Quadrizepssehnen-Autograft ähnlich. Das Verletzungsrisiko war nach BPTB-Rekonstruktion bei Männern niedriger als bei Frauen, nicht jedoch nach Hamstring- oder Quadrizepssehnen-Rekonstruktion.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42169443/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Association Between Autograft Choice and Risk of Contralateral ACL Injury in Patients ≤25 Years of Age: A Systematic Review and Meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42116541",
@@ -1850,15 +1927,15 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Ein Vergleich der arthroskopischen Bankart-Reparatur und des Latarjet-Verfahrens bei Kontaktsportlern mit vorderer Schulterinstabilität: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Ein Vergleich von arthroskopischer Bankart-Reparatur und Latarjet-Operation bei Kontaktsportlern mit vorderer Schulterinstabilität: Systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Peckston et al., Am J Sports Med 2026 · PMID 42116541",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Verglichen werden klinische Ergebnisse, Rezidive, Komplikationen und die Rückkehr in den Sport zwischen arthroskopischer Bankart-Reparatur und Latarjet-Operation bei Kontaktsportlern. Die Studie ist eine systematische Übersichtsarbeit mit Metaanalyse (Evidenzlevel 4). In die Analyse wurden 29 Studien mit 2103 Patienten (1443 Bankart, 660 Latarjet) eingeschlossen. Die Latarjet-Operation hatte eine niedrigere Rezidivrate (7% vs. 15%; P = ,014), ähnliche Revisionsraten (6% vs. 7%; P = ,402) und mehr Komplikationen (8% vs. 2% bei Bankart; P < ,0001). Die Rückkehr in den Sport (89% vs. 86%), das gleiche Spielniveau (78% vs. 76%), die Zeit bis zur Rückkehr (5,34 vs.",
+   "praxis": "Die Latarjet-Operation bietet weniger Rezidive, aber ein höheres Komplikationsrisiko; die Bankart-Reparatur ist perioperativ sicherer, hat aber mehr Rezidive. Beide Verfahren erreichen vergleichbare Revisionsraten, funktionelle Ergebnisse und Rückkehrraten, daher sollte die Verfahrenswahl individuell erfolgen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42116541/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "A Comparison of Arthroscopic Bankart Repair and the Latarjet Procedure in Contact Athletes With Anterior Shoulder Instability: A Systematic Review and Meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42114824",
@@ -1868,15 +1945,15 @@
    "bereich": [
     "knie"
    ],
-   "titel": "Eine eng anliegende Knieorthese für junge Erwachsene mit einem symptomatischen Knie nach vorderer Kreuzbandrekonstruktion: Eine randomisierte kontrollierte Machbarkeitsstudie.",
+   "titel": "Eine schlanke Kniebandage für junge Erwachsene mit symptomatischem Knie nach vorderer Kreuzbandrekonstruktion: Eine randomisierte kontrollierte Machbarkeitsstudie",
    "quelle": "Savage et al., J Sport Rehabil 2026 · PMID 42114824",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie war eine 6-wöchige randomisierte kontrollierte Machbarkeitsstudie mit 21 eingeschlossenen Teilnehmenden (14 Bandage, 7 Kontrollgruppe). Eine Teilnehmerin bzw. ein Teilnehmer der Kontrollgruppe ging verloren (5 % Dropout). In der Bandagegruppe traten 2 schwerwiegende und 3 leichte, nicht mit der Bandage zusammenhängende unerwünschte Ereignisse sowie 6 leichte hautbezogene Ereignisse auf. Die Bandage wurde an 43 % der Tage mindestens 1 Stunde pro Tag getragen. Die Zufriedenheit wurde mit 70/100 Punkten bewertet.",
+   "praxis": "Eine groß angelegte randomisierte kontrollierte Studie ist machbar, da die Rekrutierungs- und Verbleibziele erreicht wurden, die Therapietreue jedoch noch verbessert werden muss.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42114824/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "A Slim-Fit Knee Brace for Young Adults With a Symptomatic Knee Following Anterior Cruciate Ligament Reconstruction: A Feasibility Randomized Controlled Trial.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42177938",
@@ -1886,14 +1963,15 @@
    "bereich": [
     "schulter"
    ],
-   "titel": "Subscapularis repair in reverse shoulder arthroplasty: a systematic review and meta-analysis with a sub-analysis by implant lateralization and repair techniques.",
+   "titel": "Subskapularisreparatur bei der Reverse-Schulterendoprothetik: eine systematische Übersichtsarbeit und Metaanalyse mit einer Subanalyse nach Lateralisierung des Implantats und Reparaturtechnik",
    "quelle": "Daher et al., J Shoulder Elbow Surg 2026 · PMID 42177938",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Es wurde verglichen, ob eine Reparatur des Musculus subscapularis bei der Reverse-Schulterendoprothetik (rTSA) gegenüber keiner Reparatur bessere Ergebnisse bringt, mit Subanalysen nach Implantatdesign (lateralisiert vs. medialisiert) und Reparaturtechnik. Die Reparaturgruppe hatte eine niedrigere Instabilitätsrate (Odds Ratio = 0,26; P < ,001), eine bessere Schmerzverbesserung (Mittelwertdifferenz = 0,47; P = ,01) und eine bessere Verbesserung der Innenrotation (standardisierte Mittelwertdifferenz = 0,17; P = ,04).",
+   "praxis": "Die Autoren schlussfolgern, dass die Subskapularisreparatur bei medialisierten Implantaten von Nutzen ist, während bei lateralisierten Implantaten nur minimale Vorteile berichtet werden. Künftige Studien sollen verschiedene Sehnenreparaturtechniken bei lateralisierten Implantaten untersuchen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42177938/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Subscapularis repair in reverse shoulder arthroplasty: a systematic review and meta-analysis with a sub-analysis by implant lateralization and repair techniques.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42080480",
@@ -1970,17 +2048,18 @@
    "status": "Meta-Analyse · Ann Med",
    "datum": "2026-04",
    "bereich": [
-    "trauma"
+    "trauma",
+    "knie"
    ],
-   "titel": "Interventionskomponenten, Trainingsdosis und Adhärenz bei der übungsbasierten Prävention von Hamstring-Zerrungen im Fußball: eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Interventionskomponenten, Trainingsdosis und Adhärenz bei übungsbasierter Prävention von Hamstring-Zerrungen im Fußball: systematische Übersicht und Meta-Analyse",
    "quelle": "Gu et al., Ann Med 2026 · PMID 41945463",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Untersucht wurde, inwieweit übungsbasierte Präventionsprogramme das Risiko für Hamstring-Verletzungen (HSI) bei Fußballspielern senken und ob Trainingsdosis und Adhärenz diesen Effekt beeinflussen. Die Programme senkten das HSI-Risiko (RR = 0,51; 95%-KI 0,36-0,71), die Heterogenität war mittelgradig (I² = 57%). Bei hoher Adhärenz (≥75%) zeigte sich ein deutlicher Effekt (RR = 0,36; 95%-KI 0,28-0,48), bei niedriger Adhärenz (<75%) dagegen kein klarer Nutzen (RR = 0,92; 95%-KI 0,68-1,23).",
+   "praxis": "Übungsbasierte Programme reduzieren das HSI-Risiko im Fußball, wenn die Umsetzung eine nachhaltige Adhärenz unterstützt. Die Evidenz reicht jedoch nicht aus, um zwischen Programmtypen oder einzelnen Komponenten zu unterscheiden.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41945463/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Intervention components, training dose, and adherence in exercise-based prevention of hamstring strain injury in football: a systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm41991400",
@@ -2057,18 +2136,17 @@
    "status": "RCT · J Arthroplasty",
    "datum": "2026-03",
    "bereich": [
-    "endo",
-    "knie"
+    "knie",
+    "endo"
    ],
-   "titel": "Ein kombiniertes Multi-Routen-Regime aus mehreren niedrig dosierten intravenösen und periartikulären Dexamethason-Gaben verbessert perioperative Ergebnisse nach Knie-Totalendoprothese: Eine prospektive, doppelblinde, randomisierte kontrollierte Studie.",
+   "titel": "Ein kombiniertes Multi-Route-Schema aus mehrfach niedrig dosiertem intravenösem und periartikulärem Dexamethason verbessert die perioperativen Ergebnisse nach Knieendoprothese: Eine prospektive, doppelblinde, randomisierte kontrollierte Studie.",
    "quelle": "Xia et al., J Arthroplasty 2026 · PMID 41786257",
-   "kurz": "",
+   "kurz": "Es handelt sich um eine prospektive, doppelblinde, randomisierte kontrollierte Studie; die Fallzahl wird im Abstract nicht genannt.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41786257/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "A Combined Multi-Route Regimen of Multiple Low-Dose Intravenous and Periarticular Dexamethasone Improves Perioperative Outcomes After Total Knee Arthroplasty: A Prospective, Double-Blind, Randomized Controlled Trial.",
-   "nachholVersuche": 1
+   "originaltitel": "A Combined Multi-Route Regimen of Multiple Low-Dose Intravenous and Periarticular Dexamethasone Improves Perioperative Outcomes After Total Knee Arthroplasty: A Prospective, Double-Blind, Randomized Controlled Trial."
   },
   {
    "id": "pm41847834",
@@ -2076,16 +2154,18 @@
    "status": "RCT · J Neurotrauma",
    "datum": "2026-03",
    "bereich": [
-    "knie"
+    "trauma",
+    "kinder"
    ],
-   "titel": "Sex Differences in the Treatment Effect of Targeted Heart Rate Aerobic Exercise in Adolescents with Acute Sport-Related Concussion.",
+   "titel": "Geschlechtsunterschiede in der Behandlungswirkung von gezieltem Ausdauertraining mit Herzfrequenzsteuerung bei Jugendlichen mit akuter sportbedingter Gehirnerschütterung",
    "quelle": "Castro et al., J Neurotrauma 2026 · PMID 41847834",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersuchte, ob ärztlich verordnetes Ausdauertraining innerhalb von 10 Tagen nach einer sportbedingten Gehirnerschütterung bei männlichen und weiblichen Jugendlichen die Genesung unterschiedlich beschleunigt, verglichen mit Dehnübungen. Dafür wurden Daten aus zwei früher veröffentlichten randomisierten kontrollierten Studien neu ausgewertet (n = 103 und n = 115). Zwischen Jungen und Mädchen gab es in beiden Studien keine signifikanten Unterschiede in den Genesungszeiten. Bei Mädchen war der Unterschied nicht signifikant (jeweils 3 Tage).",
+   "praxis": "Bei männlichen Jugendlichen verkürzte Ausdauertraining innerhalb von 10 Tagen nach der Verletzung die Genesung signifikant um 7 bis 8 Tage, bei weiblichen Jugendlichen zeigte sich nur eine nicht signifikante Verbesserung von 3 Tagen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41847834/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Sex Differences in the Treatment Effect of Targeted Heart Rate Aerobic Exercise in Adolescents with Acute Sport-Related Concussion.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm41865808",
@@ -2132,15 +2212,15 @@
    "bereich": [
     "infekt"
    ],
-   "titel": "Vergleich der Wirksamkeit von Chlorhexidin und Povidon-Iod zur Desinfektion des Operationsgebiets: eine systematische Übersichtsarbeit und Meta-Analyse randomisierter kontrollierter Studien.",
+   "titel": "Vergleich der Wirksamkeit von Chlorhexidin und Povidon-Iod zur Desinfektion des Operationsgebiets: systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien.",
    "quelle": "Wang et al., Ann Med 2026 · PMID 41755546",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Randomisierte kontrollierte Studien verglichen die präoperative Hautdesinfektion mit Povidon-Iod (PVI) und Chlorhexidin (CH) zur Vorbeugung von Wundinfektionen (SSI). Die Metaanalyse umfasste die Literatur bis Februar 2025. Chlorhexidin war Povidon-Iod bei der Vorbeugung von Wundinfektionen insgesamt überlegen (26 Studien, n = 29.356; RR: 0,89; 95%-KI: 0,80 bis 0,99). Die Infektionsrate betrug 7,1 % in der CH-Gruppe und 7,8 % in der PVI-Gruppe. Bei oberflächlichen Infektionen zeigte sich ein Vorteil für Chlorhexidin (RR: 0,77; 95%-KI: 0,64 bis 0,92), nicht jedoch bei tiefen oder Organ-/Hohlrauminfektionen.",
+   "praxis": "Chlorhexidin ist Povidon-Iod bei der Verhinderung von Wundinfektionen insgesamt und oberflächlichen Infektionen statistisch überlegen, der absolute klinische Nutzen ist jedoch gering. Für tiefe oder Organ-/Hohlrauminfektionen sowie für die sekundären Endpunkte wurden keine signifikanten Unterschiede beobachtet.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41755546/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Comparing the efficacy of chlorhexidine and povidone-iodine for surgical site disinfection: a systematic review and meta-analysis from randomized controlled trials.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm41719009",
@@ -2148,17 +2228,18 @@
    "status": "Meta-Analyse · J Dance Med Sci",
    "datum": "2026-02",
    "bereich": [
-    "fuss"
+    "fuss",
+    "trauma"
    ],
-   "titel": "Prävalenz, Inzidenz, Schweregrad und anatomische Lokalisation von Überlastungsverletzungen bei männlichen und weiblichen Balletttänzern: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Prävalenz, Inzidenz, Schweregrad und anatomische Lokalisation von Überlastungsverletzungen bei männlichen und weiblichen Balletttänzern: Eine systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Rupendran et al., J Dance Med Sci 2026 · PMID 41719009",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Der Fuß und das Sprunggelenk waren bei beiden Geschlechtern am häufigsten betroffen. Bei Prävalenz, Inzidenz und anatomischer Lokalisation der Überlastungsverletzungen fand sich kein signifikanter Unterschied zwischen Frauen und Männern (P > ,05).",
+   "praxis": "Insgesamt unterscheiden sich Prävalenz, Inzidenz und anatomische Lokalisation von Überlastungsverletzungen bei männlichen und weiblichen Balletttänzern nicht.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41719009/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Prevalence, Incidence, Severity, and Anatomical Location of Overuse Injuries in Male and Female Ballet Dancers: A Systematic Review and Meta-Analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm41622914",
@@ -2170,15 +2251,14 @@
     "fuss",
     "kinder"
    ],
-   "titel": "Ergebnis von Sprunggelenksfrakturen bei Kindern: eine aktualisierte systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Ergebnis von Sprunggelenkfrakturen bei Kindern: eine aktualisierte systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Badhe et al., Ann R Coll Surg Engl 2026 · PMID 41622914",
-   "kurz": "",
+   "kurz": "Es wurde untersucht, welche Ruhigstellung bei niedrigrisikanten Sprunggelenkfrakturen von Kindern am besten ist. Orthesen signifikant ungeplante Arztbesuche (RR 0,26; 95%-KI 0,13 bis 0,52; p = 0,0001), verkürzten die Rückkehr zu normalen Aktivitäten (MD -6,83 Tage; 95%-KI -11,20 bis -2,96; p = 0,0031) und verbesserten die funktionellen Scores (SMD -0,79; 95%-KI -1,03 bis -0,55; p < 0,00001).",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41622914/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "Outcome of ankle fractures in children: an updated systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "originaltitel": "Outcome of ankle fractures in children: an updated systematic review and meta-analysis."
   },
   {
    "id": "pm41769928",
@@ -2186,16 +2266,17 @@
    "status": "RCT · Ann Afr Med",
    "datum": "2026-02",
    "bereich": [
-    "knie"
+    "knie",
+    "infekt"
    ],
-   "titel": "Assessing the Outcomes of Anterior Cruciate Ligament Reconstruction with or without the use of Antibiotic Solution in Graft Preparation: A Randomized Control Trial.",
+   "titel": "Bewertung der Ergebnisse der vorderen Kreuzbandrekonstruktion mit oder ohne Antibiotika-Lösung bei der Transplantat-Vorbereitung: eine randomisierte kontrollierte Studie",
    "quelle": "Gourab et al., Ann Afr Med 2026 · PMID 41769928",
-   "kurz": "",
+   "kurz": "Es wird untersucht, ob das Vortränken von Kreuzband-Transplantaten in einer Vancomycin-Lösung postoperative Infektionen verringert. Die Studie ist eine prospektive randomisierte kontrollierte Studie mit 76 Patienten mit kompletter vorderer Kreuzbandruptur. In der Vancomycin-Gruppe (n = 38) gab es 0 % Infektionen, in der Kochsalz-Gruppe (n = 38) 5,26 % (P = 0,152). Es traten keine Transplantatversagen auf. Die IKDC-Scores betrugen 87,02 ± 6,75 (Vancomycin) gegenüber 87,19 ± 6,24 (Kochsalz) (P = 0,838); die Lysholm-Scores betrugen 83,68 ± 7,66 gegenüber 86,47 ± 6,38 (P > 0,05).",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41769928/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Assessing the Outcomes of Anterior Cruciate Ligament Reconstruction with or without the use of Antibiotic Solution in Graft Preparation: A Randomized Control Trial."
   },
   {
    "id": "aaos-feb",
@@ -2220,16 +2301,18 @@
    "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
    "datum": "2026-01",
    "bereich": [
-    "endo"
+    "endo",
+    "knie"
    ],
-   "titel": "Robotic arm-assisted patellofemoral joint arthroplasty achieves good short-term survival and functional outcomes: A systematic review and meta-analysis.",
+   "titel": "Robotergestützte Patellofemorale Gelenkarthroplastik erzielt gute kurzfristige Überlebensraten und funktionelle Ergebnisse: Eine systematische Übersichtsarbeit und Metaanalyse.",
    "quelle": "Williamson et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41614388",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse von acht Studien mit insgesamt 893 Patienten. Die Überlebensrate lag bei 93,6 % (95 %-Konfidenzintervall: 91,2-95,8) bei einer mittleren Nachbeobachtungszeit von 3,3 Jahren.",
+   "praxis": "Wegen der geringen Zahl an Studien, der kurzen Nachbeobachtungszeit und des Fehlens randomisierter Studien sind jedoch keine eindeutigen Schlussfolgerungen möglich.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41614388/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "Robotic arm-assisted patellofemoral joint arthroplasty achieves good short-term survival and functional outcomes: A systematic review and meta-analysis.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm41614362",
@@ -2237,16 +2320,18 @@
    "status": "RCT · Knee Surg Sports Traumatol Arthrosc",
    "datum": "2026-01",
    "bereich": [
+    "knie",
     "endo"
    ],
-   "titel": "Process evaluation of an integrated personalized eHealth programme after total and unicompartmental knee arthroplasty-Results of the multicenter ACTIVE randomized controlled trial.",
+   "titel": "Prozessevaluation eines integrierten, personalisierten eHealth-Programms nach totalem und unikompartimentellem Kniegelenkersatz – Ergebnisse der multizentrischen randomisierten kontrollierten ACTIVE-Studie.",
    "quelle": "Straat et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41614362",
    "kurz": "",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41614362/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "nachholVersuche": 2,
+   "originaltitel": "Process evaluation of an integrated personalized eHealth programme after total and unicompartmental knee arthroplasty-Results of the multicenter ACTIVE randomized controlled trial."
   },
   {
    "id": "pm41491947",
@@ -2257,15 +2342,15 @@
     "endo",
     "knie"
    ],
-   "titel": "Risikovorhersagemodelle für Bluttransfusionen bei Patienten mit Hüft- und Knietotalendoprothetik: eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Risikovorhersagemodelle für Bluttransfusionen bei Patienten mit totalem Hüft- und Kniegelenkersatz: eine systematische Übersicht und Metaanalyse",
    "quelle": "Liu et al., Ann Med 2026 · PMID 41491947",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren haben veröffentlichte Risikovorhersagemodelle für perioperative Bluttransfusionen bei Patienten mit Hüft- oder Knieendoprothese (THA/TEP) systematisch überprüft und bewertet. Die Transfusionsrate bei THA/TKA-Patienten lag zwischen 3,2 % und 30,8 %. Häufig verwendete Prädiktoren waren präoperatives Hämoglobin, Tranexamsäure-Gabe, Operationsdauer, intraoperativer Blutverlust und Alter. Die gepoolte AUC der 13 validierten Modelle betrug 0,87 (95 %-KI: 0,85–0,90), was auf eine gute Trennschärfe hindeutet; alle Modelle wurden jedoch mit hohem Verzerrungsrisiko bewertet.",
+   "praxis": "Die Autoren sehen zwar eine vielversprechende Trennschärfe der Vorhersagemodelle, bewerten aber alle als hoch verzerrt. Künftige Forschung sollte daher Modelle mit größeren Stichproben, strengeren Studiendesigns und multizentrischer externer Validierung priorisieren.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41491947/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Risk prediction models for blood transfusion in patients undergoing total hip and knee arthroplasty: a systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm41508374",
@@ -2376,17 +2461,18 @@
    "status": "RCT · Int Biomech",
    "datum": "2025-12",
    "bereich": [
-    "fuss"
+    "fuss",
+    "alter"
    ],
-   "titel": "Auswirkungen eines koordinierten Pilates-Trainings für Rumpf und untere Extremitäten auf Gang und Gleichgewicht bei Frauen mit flexiblem Pes planus: eine randomisierte kontrollierte Pilotstudie.",
+   "titel": "Auswirkungen von rumpf-untere-Extremität-koordiniertem Pilates auf Gangbild und Gleichgewicht bei Frauen mit flexiblem Plattfuß: eine randomisierte kontrollierte Pilotstudie.",
    "quelle": "Kim et al., Int Biomech 2026 · PMID 41414717",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "In dieser randomisierten kontrollierten Pilotstudie wurden die Effekte eines rumpf-untere-Extremität-koordinierten Pilates-Trainings auf Gangbild und posturale Balance bei Frauen mit beidseitigem flexiblem Plattfuß untersucht. In der Pilates-Gruppe verbesserten sich im Vergleich zur Kontrollgruppe die Schrittzeit (p = 0,014), die Schrittzyklusdauer (p = 0,045) und die Kadenz (p = 0,033). Auch Gleichgewichtsparameter verbesserten sich, besonders der ML-RMS (p = 0,003).",
+   "praxis": "Die Autoren schlussfolgern, dass Pilates-Training Gangbild und posturale Balance bei Personen mit flexiblem Plattfuß günstig beeinflussen könnte.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41414717/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Effects of core-lower limb coordinated Pilates on gait and balance in women with flexible pes planus: a pilot randomized controlled trial.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm41467767",
@@ -2430,17 +2516,18 @@
    "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
    "datum": "2025-11",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Die ALPS-Klassifikation: Vorhersage eines Transplantatversagens des vorderen Kreuzbands basierend auf der Abweichung vom mittleren posterioren tibialen Slope – Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Die ALPS-Klassifikation: Vorhersage des Versagens von VKB-Transplantaten anhand der Abweichung vom mittleren posterioren Tibiaplateau-Gefälle – Systematische Übersichtsarbeit und Meta-Analyse",
    "quelle": "Murphy et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41243400",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersucht den Zusammenhang zwischen dem posterioren Tibiaplateau-Gefälle (PTS) und dem Versagen von vorderen Kreuzband-(VKB-)Transplantaten mittels Meta-Analyse. Sie stellt zudem die ALPS-Klassifikation als einfaches, klinisch orientiertes Instrument zur Risikoeinteilung vor. Vierundzwanzig Studien mit 6335 Knien (1597 Versagensfälle) wurden eingeschlossen. Ein lateral höheres PTS war mit einem erhöhten Versagensrisiko assoziiert (aOR = 1,15 pro 1° Anstieg; 95%-Konfidenzintervall: 1,06–1,23). Die Versagenshäufigkeit stieg über die ALPS-Kategorien hinweg an (9 % grün; 16 %–23 % blau; 41 % rot und 50 % schwarz), während mediale PTS-Unterschiede kleiner waren und nicht konsistent vorhersagten.",
+   "praxis": "Ein erhöhtes PTS, insbesondere die laterale Neigung, ist mit dem Versagen von VKB-Transplantaten assoziiert.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41243400/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "The ALPS classification: Predicting ACL graft failure based on deviation from mean posterior tibial slope-A systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm41235441",
@@ -2448,17 +2535,17 @@
    "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
    "datum": "2025-11",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "All-inside-Rekonstruktion des vorderen Kreuzbandes zeigte mittel- bis langfristig überlegene funktionelle Ergebnisse, aber eine erhöhte Knielaxität im Vergleich zur traditionellen Technik: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Die All-inside-Rekonstruktion des vorderen Kreuzbands zeigte bessere funktionelle Ergebnisse, aber eine erhöhte Knielockerung im Vergleich zur traditionellen Technik im mittel- bis langfristigen Verlauf: Eine systematische Übersicht und Metaanalyse.",
    "quelle": "Zhu et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41235441",
-   "kurz": "",
+   "kurz": "Untersucht wird der klinische Nutzen der All-inside-Rekonstruktion des vorderen Kreuzbands (ACLR) im Vergleich zur traditionellen ACLR.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41235441/",
    "ki": true,
    "quelleTyp": "pubmed",
-   "originaltitel": "All-inside anterior cruciate ligament reconstruction exhibited superior functional outcomes but increased knee laxity to the traditional technique in mid-to-long term: A systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "originaltitel": "All-inside anterior cruciate ligament reconstruction exhibited superior functional outcomes but increased knee laxity to the traditional technique in mid-to-long term: A systematic review and meta-analysis."
   },
   {
    "id": "pm41190954",
@@ -2468,15 +2555,15 @@
    "bereich": [
     "knie"
    ],
-   "titel": "Klinische Effekte verschiedener Rest-erhaltender gegenüber standardmäßigen nicht-erhaltenden Techniken bei der Rekonstruktion des vorderen Kreuzbandes: Eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "titel": "Klinische Effekte verschiedener remnant-erhaltender versus standardmäßiger nicht-erhaltender Techniken bei der Rekonstruktion des vorderen Kreuzbandes: Eine systematische Übersichtsarbeit und Metaanalyse.",
    "quelle": "Liu et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41190954",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Es wird untersucht, welche klinischen Vorteile und Grenzen nicht-erhaltende im Vergleich zu verschiedenen remnant-erhaltenden Verfahren bei der Kreuzbandplastik haben, sowie die Länge des Kreuzband-Remnants. Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse, in die 36 Artikel eingeschlossen wurden. Die remnant-erhaltende Gruppe zeigte bessere Werte bei Lachman-Test (WMD = 1,61, p = 0,0003), seitendifferenter anteriorer Laxität (WMD = -0,27, p = 0,03) und Pivot-shift-Test (WMD = 1,34, p = 0,03), am stärksten in der Sparing-Untergruppe. Bei den Funktionsscores waren Lysholm (WMD = 1,52, p = 0,01), Tegner (WMD = 0,40, p < 0,00001) und IKDC subjektiv (WMD = 1,00, p = 0,001) höher, wobei die Tension-Untergruppe die größte Verbesserung zeigte.",
+   "praxis": "Die remnant-erhaltende Kreuzbandplastik verbessert Stabilität und Synovialabdeckung. Bei den klinischen Ergebnissen erreicht die Verbesserung der funktionellen Erholung jedoch kein signifikantes Niveau. Eine größere Remnant-Erhaltung verbessert Stabilität und Funktion und reduziert gleichzeitig Komplikationen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41190954/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Clinical effects of different remnant-preserving versus standard nonpreserving techniques in anterior cruciate ligament reconstruction: A systematic review and meta-analysis.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm41186016",
@@ -2484,17 +2571,18 @@
    "status": "RCT · Knee Surg Sports Traumatol Arthrosc",
    "datum": "2025-11",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Prähabilitation verbessert die funktionelle und strukturelle Erholung nach Rekonstruktion des vorderen Kreuzbandes: Eine randomisierte kontrollierte Studie.",
+   "titel": "Prähabilitation verbessert die funktionelle und strukturelle Erholung nach vorderer Kreuzbandrekonstruktion: Eine randomisierte kontrollierte Studie.",
    "quelle": "Fu et al., Knee Surg Sports Traumatol Arthrosc 2026 · PMID 41186016",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersuchte, ob ein 8-wöchiges Prähabilitationsprogramm in Kombination mit standardisierter postoperativer Rehabilitation die funktionelle Erholung, Schmerzkontrolle und strukturelle Heilung nach vorderer Kreuzbandrekonstruktion (ACLR) verbessert. Nach 12 Monaten zeigte die Prähabilitationsgruppe signifikant bessere Ergebnisse: Der IKDC-Score verbesserte sich um 11,3 Punkte (92,4 vs. 77,1), die Schmerzwerte waren niedriger (0,0 vs. 1,0) und die Asymmetrie der Oberschenkelmuskulatur war geringer (0,8 cm vs. 1,5 cm). Die Erholungszeit verkürzte sich um 2,6 Wochen (7,2 vs. 9,8 Wochen); auch die MRT-Befunde zeigten eine bessere strukturelle Heilung.",
+   "praxis": "Die Autoren schlussfolgern, dass präoperative Rehabilitation für eine bessere Erholung nach ACLR essenziell ist und die Einbindung in Standardbehandlungsprotokolle unterstützt werden sollte. Weitere Forschung soll die Effekte in breiteren Patientenpopulationen und die zugrundeliegenden biologischen Mechanismen untersuchen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/41186016/",
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Prehabilitation enhances functional and structural recovery following anterior cruciate ligament reconstruction: A randomized controlled trial.",
-   "nachholVersuche": 1
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "gon-s3",
