@@ -45,6 +45,8 @@ const BEREICHE = {
   infekt:   '(prosthesis-related infections[mh] OR surgical wound infection[mh] OR "fracture-related infection" OR (venous thromboembolism[mh] AND orthopedic procedures[mh]))'
 };
 const BEREICH_KEYS = Object.keys(BEREICHE);
+// Studienprotokolle und Analysepläne enthalten noch keine Ergebnisse -> nicht in den Feed
+const PROTOKOLL = /\b(study protocol|trial protocol|protocol for|statistical analysis plan|analysis plan|rationale and design|design and rationale|study design and methods)\b/i;
 
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -546,6 +548,7 @@ export async function main() {
   for (const a of studies) {
     const id = "pm" + a.pmid;
     if (blocked.has(id)) continue;
+    if (PROTOKOLL.test(a.title)) { log("Protokoll ohne Ergebnisse übersprungen:", a.pmid); blocked.add(id); diag.protokolle = (diag.protokolle || 0) + 1; continue; }
     const base = {
       id, typ: a.isLL ? "leitlinie" : "studie", status: `${a.st} · ${a.journal}`, datum: a.datum,
       bereich: a.bereich, titel: a.title,
@@ -568,6 +571,9 @@ export async function main() {
 
   // 2a) Nachholen: ältere Einträge, die bisher nur einen Titel haben, erneut zusammenfassen
   // alle PubMed-Einträge, die noch nicht nach den strengen Regeln (Version 2) geprüft wurden – auch solche mit alter Kurzfassung
+  // bereits aufgenommene Protokolle/Analysepläne entfernen
+  for (const i of items) if (PROTOKOLL.test(i.originaltitel || i.titel || "")) { blocked.add(i.id); diag.protokolle = (diag.protokolle || 0) + 1; }
+  items = items.filter(i => !blocked.has(i.id));
   const offen = items.filter(i => i.quelleTyp === "pubmed" && /^pm\d+$/.test(i.id) && (i.pruefung || 0) < 2 && (i.nachholVersuche || 0) < 3);
   const frei = (!API_KEY && LOCAL_OK) ? Math.max(0, MAX_AI_LOCAL - aiCount) : (API_KEY ? 150 : 0);
   if (HAS_AI() && frei > 0 && offen.length && minutes() < BUDGET_MIN) {
