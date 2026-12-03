@@ -1,92 +1,57 @@
 {
  "version": 1,
- "generated": "2026-12-02T10:12:26.125Z",
+ "generated": "2026-12-03T05:33:40.337Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "diagnose": {
-  "lauf": "2026-12-02T09:56:29.022Z",
+  "lauf": "2026-12-03T05:31:41.255Z",
   "ki": "Claude",
-  "versucht": 126,
-  "kurzOk": 108,
-  "irrelevant": 1,
-  "nachgeholt": 108,
+  "versucht": 12,
+  "kurzOk": 11,
+  "irrelevant": 0,
+  "nachgeholt": 0,
   "gruende": {
-   "Zahl nicht in der Quelle": 42,
-   "Gegenprüfung: nicht belegt": 490,
-   "zu lang": 49,
-   "nichts eindeutig belegt – nur Titel": 17,
-   "Empfehlung, die nicht in der Quelle steht": 3
+   "zu lang": 10,
+   "Gegenprüfung: nicht belegt": 55,
+   "Zahl nicht in der Quelle": 10,
+   "nichts eindeutig belegt – nur Titel": 1
   },
   "beispiele": [
    {
-    "pmid": "42863360",
+    "pmid": "42777823",
     "nichtBelegt": [
-     "Diese systematische Übersichtsarbeit mit Metaanalyse fasst Daten zu zentralen unerwünschten Ergebnissen nach der Behandlung komplexer offener Frakturen der unteren Extremität zusammen, darunter der vollständige Lappenverlust, Infektionen und Amputationen.",
-     "Die Autoren stellen zusammenfassende Kennzahlen zu den wichtigsten unerwünschten Ergebnissen nach komplexer offener Unterschenkel- bzw.",
-     "Unterextremitätenfraktur und Weichteilrekonstruktion bereit."
-    ]
-   },
-   {
-    "pmid": "42784849",
-    "nichtBelegt": [
-     "Es handelt sich um eine randomisierte kontrollierte Studie mit 34 Teilnehmerinnen (SF-3DAE n = 17, SFE n = 17). (Zahl nicht in der Quelle: 34)",
-     "Untersucht wurde, ob ein kombiniertes Training aus dreidimensionalen Sprunggelenksübungen und Short-Foot-Übungen (SF-3DAE) gegenüber Short-Foot-Übungen allein (SFE) den Navicular-Drop, die Propriozeption des Sprunggelenks und die dynamische Balance bei Karateathletinnen mit Plattfuß verbessert.",
-     "In beiden Gruppen gab es Verbesserungen, die Gruppe mit SF-3DAE verbesserte sich aber signifikant stärker bei Navicular-Drop (P = 0,001), Propriozeption (P < 0,001) und dynamischer Balance (P < 0,001)."
-    ]
-   },
-   {
-    "pmid": "42777425",
-    "nichtBelegt": [
-     "Da das Design nicht darauf ausgelegt war, die eigenständigen Effekte von MMA und MBSR zu trennen, müssen diese Befunde in multizentrischen Studien bestätigt werden. (Empfehlung, die nicht in der Quelle steht)"
-    ]
-   },
-   {
-    "pmid": "42777489",
-    "nichtBelegt": [
-     "Die Studie untersuchte bei Personen nach vorderer Kreuzbandrekonstruktion (ACLR), wie genau, wie dauerhaft und in welcher Dosis ein Gangbiofeedback-Training die erste Vertikalkraft-Spitze (vGRF) beeinflusst.",
-     "Es handelt sich um eine RCT mit 13 Teilnehmenden, die 18 Biofeedback-Sitzungen über 6 Wochen absolvierten.",
-     "Am betroffenen Bein lag die erste vGRF-Spitze bei den Retentionstests ab Sitzung 3 signifikant über dem Ausgangswert, und diese Verbesserungen blieben bis Sitzung 18 erhalten."
-    ]
-   },
-   {
-    "pmid": "42804936",
-    "nichtBelegt": [
-     "Ziel war es, das funktionelle und radiologische Ergebnis einer Osteosynthese mit winkelstabilen Platten bei dreiteiligen und vierteiligen proximalen Humerusfrakturen mit dem Ergebnis einer nicht-operativen Behandlung bei älteren Patienten zu vergleichen.",
-     "In die prospektive randomisierte Studie wurden 52 Patienten im Alter von 65 Jahren oder älter eingeschlossen.",
-     "Sechs Monate nach der Operation hatte die konservative Gruppe einen signifikant höheren DASH-Score als die operativ behandelte Gruppe."
-    ]
-   },
-   {
-    "pmid": "42712049",
-    "nichtBelegt": [
-     "Die Studie untersuchte, ob interprofessionelle kollaborative Praxis-Interventionen bei älteren Erwachsenen mit Hüftfrakturen die Alltagsaktivitäten und die Lebensqualität verbessern, die Krankenhausverweildauer verkürzen und die Sterblichkeit senken.",
-     "Die Alltagsaktivitäten verbesserten sich nach 6 Monaten um 4,86 Punkte und nach 12 Monaten um 3,92 Punkte im Barthel-Index.",
-     "Die gesundheitsbezogene Lebensqualität verbesserte sich geringfügig (Hedges' G = 0,194), dies war jedoch in der Sensitivitätsanalyse nicht robust; die Evidenz zur Sterblichkeit war unklar."
-    ]
-   },
-   {
-    "pmid": "42607449",
-    "nichtBelegt": [
-     "Dafür werteten sie eine systematische Übersichtsarbeit und Metaanalyse aus, in die 65 Studien mit 8392 Knie-TEPs (8113 Patienten) eingingen. (Zahl nicht in der Quelle: 65)",
-     "Eine größere externe Rotation der Femurkomponente sowie eine höhere externe Rotation der Tibiakomponente waren mit besseren Ergebnissen verbunden, ebenso eine geringere Mismatch-Rotation.",
-     "Die kombinierte Rotation zeigte keine signifikanten Effekte auf die Ergebnisse."
-    ]
-   },
-   {
-    "pmid": "42612386",
-    "nichtBelegt": [
-     "Eingeschlossen wurden randomisierte kontrollierte Studien und prospektive Kohortenstudien der letzten 15 Jahre mit gesunden Läufern und einer Umstellungszeit von mindestens vier Wochen.",
-     "Insgesamt wurden 12 Studien qualitativ und 7 Studien in der Metaanalyse mit insgesamt 313 Teilnehmern ausgewertet.",
-     "Der Umstieg auf minimalistisches Schuhwerk war mit einem moderaten Anstieg des Verletzungsrisikos verbunden (Effektgröße 3,529; 95%-KI: 2,41 bis 4,646), bei geringer Heterogenität."
+     "Zwischen ACLR mit LMPRT-Reparatur und isolierter ACLR gab es keine statistisch signifikanten Unterschiede bei IKDC-Score, Lysholm-Score, Tegner-Score oder der arthrometrisch gemessenen vorderen tibialen Translation.",
+     "Auch bei den Knee-Injury-and-Osteoarthritis-Outcome-Score-Subskalen zeigten sich keine signifikanten Unterschiede.",
+     "Die ACLR mit gleichzeitiger LMPRT-Reparatur zeigte günstige kurzfristige Ergebnisse."
     ]
    }
   ],
-  "protokolle": 2,
-  "zweiterVersuch": 103,
-  "nurFazit": 47
+  "zweiterVersuch": 12,
+  "nurFazit": 8
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43122942",
+   "typ": "studie",
+   "status": "RCT · Complement Med Res",
+   "datum": "2026-12",
+   "bereich": [
+    "alter",
+    "endo",
+    "knie"
+   ],
+   "titel": "Wirkung von Elektroakupunktur in Kombination mit Dexmedetomidin auf die postoperative kognitive Dysfunktion bei Patienten mit Hüft- und Knieendoprothetik",
+   "quelle": "Xu et al., Complement Med Res 2026 · PMID 43122942",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Kombinationsgruppe der Elektroakupunktur-Gruppe bei der Reduktion der POCD-Inzidenz nach Hüft- oder Knieendoprothetik bei älteren Patienten überlegen erscheint, ohne dass daraus eine allgemeine Wirksamkeit dieser Kombinationstherapie abgeleitet werden darf. Die Senkung der Serumbiomarker deutet auf eine mögliche Rolle bei der Modulation der Neuroinflammation hin. Weitere multizentrische Studien sind erforderlich, um die Befunde zu bestätigen und die Mechanismen genauer zu klären.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43122942/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Electroacupuncture Combined with Dexmedetomidine on Postoperative Cognitive Dysfunction in Hip and Knee Arthroplasty Patients.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43114953",
    "typ": "studie",
@@ -262,6 +227,83 @@
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43122229",
+   "typ": "studie",
+   "status": "RCT · Clin Interv Aging",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Wirkung einer perioperativen Elektroakupunktur auf die postoperative Entzündungsreaktion und kurzfristige Ergebnisse bei älteren Patienten mit Hüftfraktur: Eine randomisierte Scheinkontrollstudie",
+   "quelle": "He et al., Clin Interv Aging 2026 · PMID 43122229",
+   "kurz": "Untersucht wird, ob perioperative Elektroakupunktur die postoperative Entzündungsreaktion bei Erwachsenen ab 80 Jahren mit Hüftfrakturoperation beeinflusst. Die Studie ist eine einzentrige, randomisierte, scheinkontrollierte Studie mit 66 Teilnehmenden (je 33 pro Gruppe). Der primäre Endpunkt, das C-reaktive Protein am postoperativen Tag 2, lag in der Scheinkontrollgruppe bei 63,28 mg/L (SD 29,19) und in der Elektroakupunkturgruppe bei 63,65 mg/L (SD 31,75); die mittlere Differenz betrug 0,37 mg/L (95%-KI -21,44 bis 22,19; P=0,972). Die Analysen mit Adjustierung für die Ausgangswerte ergaben dasselbe Gesamtergebnis.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43122229/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Perioperative Electroacupuncture on Postoperative Inflammation and Short-Term Outcomes in Older Patients with Hip Fracture: A Randomized Sham-Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42988735",
+   "typ": "studie",
+   "status": "RCT · Orthop Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "endo",
+    "alter"
+   ],
+   "titel": "Langzeitwirksamkeit der eingeschränkt quantitativen superioren Platzierungstechnik bei der Totalendoprothese des Hüftgelenks bei schwerer Hüftdysplasie: Nachuntersuchung nach 8 bis 10 Jahren einer prospektiven randomisierten kontrollierten Studie",
+   "quelle": "Li et al., Orthop Surg 2026 · PMID 42988735",
+   "kurz": "Fazit der Autoren: Eine eingeschränkt quantitativ superiore Platzierung der Pfanne bis maximal 15 mm oberhalb der echten anatomischen Mitte war mit einem höheren langfristigen Harris Hip Score verbunden, ohne signifikanten Unterschied bei prothesenbezogenen Komplikationen und ohne dokumentierte Revisionen bei den 36 Hüften mit vollständiger Nachuntersuchung. Sie könnte eine mögliche rekonstruktive Option für Patienten mit Hüftdysplasie darstellen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42988735/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Long-Term Efficacy of Restricted Quantitative Superior Placement Technique in Total Hip Arthroplasty for Severe Developmental Dysplasia of the Hip: An 8- to 10-Year Follow-Up of a Prospective Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43033720",
+   "typ": "studie",
+   "status": "Meta-Analyse · J ISAKOS",
+   "datum": "2026-11",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Quadrizeps- und Hamstring-Sehnenautografts zeigen ähnliche klinische Ergebnisse, aber unterschiedliche Muster der Kraftwiederherstellung nach primärer vorderer Kreuzbandrekonstruktion: eine Metaanalyse.",
+   "quelle": "Mosleh et al., J ISAKOS 2026 · PMID 43033720",
+   "kurz": "Fazit der Autoren: QT und HT führen nach primärer vorderer Kreuzbandrekonstruktion zu ähnlichen patientenberichteten, stabilitätsbezogenen, sportbezogenen und Sicherheitsergebnissen, zeigen aber transplantatspezifisch unterschiedliche Muster der Kraftwiederherstellung. Die Befunde sprechen für eine individualisierte Transplantatwahl und nicht für eine durchgängige klinische Überlegenheit eines der beiden Transplantate.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43033720/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Quadriceps and hamstring tendon autografts show similar clinical outcomes but distinct strength-recovery profiles after primary anterior cruciate ligament reconstruction: A meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43025169",
+   "typ": "studie",
+   "status": "Meta-Analyse · J ISAKOS",
+   "datum": "2026-11",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Klinische Ergebnisse der Revisions-Kreuzbandplastik mit und ohne laterale extraartikuläre Stabilisierung (LEAP): Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Wang et al., J ISAKOS 2026 · PMID 43025169",
+   "kurz": "Fazit der Autoren: Die LEAP-Augmentation war mit einem geringeren beobachteten Versagens- bzw. Re-Rupturrisiko und größerer postoperativer Stabilität assoziiert. Die Autoren betonen, dass überwiegend nicht-randomisierte Evidenz und die sehr geringe Sicherheit der kombinierten Schätzungen kausale Schlussfolgerungen und Empfehlungen für Subgruppen einschränken.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43025169/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinical outcomes of revision anterior cruciate ligament reconstruction with and without a lateral extra-articular procedure: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43112080",
@@ -616,6 +658,102 @@
    "pruefung": 2
   },
   {
+   "id": "pm42908376",
+   "typ": "studie",
+   "status": "Meta-Analyse · Orthop Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Robotergestützte versus manuelle unikompartimentelle Knieendoprothetik: Ein systematischer Review und eine Metaanalyse",
+   "quelle": "Kanakala et al., Orthop Surg 2026 · PMID 42908376",
+   "kurz": "Fazit der Autoren: rUKA kann im Vergleich zu mUKA hinsichtlich radiografischer Präzision, Komplikationen, Revisionen und funktioneller Ergebnisse von Vorteil sein. Die hohe Heterogenität der Studiendesigns und das Fehlen UKA-spezifischer minimal klinisch relevanter Unterschiedsschwellen schränken die Relevanz eines möglichen Vorteils von rUKA derzeit jedoch ein. Weitere große, multizentrische und methodisch robuste Studien sind nötig, um Langzeitergebnisse zu bestätigen und die Rolle von rUKA in der klinischen Praxis genauer zu definieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42908376/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Robotic Assisted Versus Manual Unicompartmental Knee Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42833924",
+   "typ": "studie",
+   "status": "RCT · Surgeon",
+   "datum": "2026-10",
+   "bereich": [
+    "knie",
+    "trauma"
+   ],
+   "titel": "Peroneus-longus- versus Hamstring-Sehnen-Autografts bei der arthroskopischen vorderen Kreuzbandplastik: Eine randomisierte kontrollierte Studie.",
+   "quelle": "Soliudeen Adebayo et al., Surgeon 2026 · PMID 42833924",
+   "kurz": "Verglichen werden Peroneus-longus-Sehnen-Autografts und Hamstring-Sehnen-Autografts bei der arthroskopischen Rekonstruktion des vorderen Kreuzbandes. Die Studie wurde als randomisierte kontrollierte Studie an einem orthopädischen Zentrum der Maximalversorgung durchgeführt. Die Entnahme der Peroneus-longus-Sehne war deutlich schneller als die der Hamstring-Sehnen (7,13 ± 2,30 vs. 24,37 ± 4,85 min; p < 0,05). Die Peroneus-longus-Transplantate waren signifikant länger und dicker (p < 0,05). Die Lysholm-Scores verbesserten sich in beiden Gruppen deutlich, zwischen den Gruppen zeigte sich nach 12 Monaten kein signifikanter Unterschied (p = 0,53).",
+   "praxis": "Die Autoren schlussfolgern, dass das Peroneus-longus-Transplantat schnellere Entnahme, größere Transplantatmaße und geringere Entnahmestellen-Morbidität bei vergleichbaren frühen funktionellen Ergebnissen wie das Hamstring-Transplantat bietet. Sie bezeichnen Peroneus longus als verlässliche alternative Transplantatoption für die arthroskopische vordere Kreuzbandplastik.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42833924/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Peroneus longus versus hamstring tendon autografts in arthroscopic anterior cruciate ligament reconstruction: A randomised controlled study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42832231",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arthroscopy",
+   "datum": "2026-10",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Orthobiologische Augmentation bei der Kreuzbandplastik (ACLR) führt nicht zu besseren klinischen oder radiologischen Ergebnissen: Eine systematische Übersichtsarbeit und Metaanalyse randomisiert kontrollierter Studien",
+   "quelle": "Driscoll et al., Arthroscopy 2026 · PMID 42832231",
+   "kurz": "Die Studie untersucht, ob eine orthobiologische Augmentation bei der vorderen Kreuzbandplastik (ACLR) die klinischen oder radiologischen Ergebnisse verbessert. Eingeschlossen wurden randomisiert kontrollierte Studien (RCTs) mit 543 Patienten. Die Augmentation mit Platelet-rich plasma zeigte keinen signifikanten Unterschied bei den Lysholm-Scores. Ähnliche Ergebnisse fanden sich bei der Augmentation mit bone marrow aspirate concentrate; eine verringerte Knochentunnelerweiterung ließ sich nicht nachweisen. Komplikationen durch die Orthobiologika wurden nicht berichtet.",
+   "praxis": "Die orthobiologische Augmentation bei ACLR zeigt ähnliche patientenberichtete Ergebnisse und Knochentunnelheilung wie die ACLR allein, wobei diese Ergebnisse durch Heterogenität eingeschränkt sind. Die Übersichtsarbeit legt eine begrenzte Wirksamkeit der orthobiologischen Augmentation bei ACLR nahe.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42832231/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Orthobiologic Augmentation for Anterior Cruciate Ligament Reconstruction Is Not Associated With Improved Clinical or Radiographic Outcomes: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42777823",
+   "typ": "studie",
+   "status": "Meta-Analyse · J ISAKOS",
+   "datum": "2026-10",
+   "bereich": [
+    "knie",
+    "trauma"
+   ],
+   "titel": "Klinische Ergebnisse der primären vorderen Kreuzband-Rekonstruktion mit gleichzeitiger Reparatur eines Risses der hinteren Wurzel des lateralen Meniskus im Vergleich zur isolierten vorderen Kreuzband-Rekonstruktion: ein systematischer Review und eine Meta-Analyse.",
+   "quelle": "Ade-Conde et al., J ISAKOS 2026 · PMID 42777823",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42777823/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinical outcomes of primary anterior cruciate ligament reconstruction with concomitant lateral meniscal posterior root tear repair versus isolated anterior cruciate ligament reconstruction: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42850980",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arthroscopy",
+   "datum": "2026-10",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Biologische Graft-Augmentation ist im Vergleich zur arthroskopischen Rotatorenmanschetten-Reparatur ohne Augmentation mit niedrigeren Re-Ruptur-Raten und größerer Sehnendicke verbunden: Systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Amin et al., Arthroscopy 2026 · PMID 42850980",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die biologische Graft-Augmentation bei der arthroskopischen oder arthroskopisch-äquivalenten Rotatorenmanschetten-Reparatur mit niedrigeren Re-Ruptur-Raten und größerer Sehnendicke verbunden ist. Die Verbesserung der klinischen Ergebnisse war über die berichteten patientenbezogenen Messinstrumente weniger konsistent, und bei der Interpretation sollte die Heterogenität bei Graft-Typ und Ergebnisberichterstattung berücksichtigt werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42850980/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Biologic Graft Augmentation Is Associated With Lower Retear Rates and Greater Tendon Thickness Compared With Arthroscopic Rotator Cuff Repair Without Augmentation: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43119497",
    "typ": "studie",
    "status": "RCT · Appl Nurs Res",
@@ -888,6 +1026,46 @@
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42762953",
+   "typ": "studie",
+   "status": "RCT · J ISAKOS",
+   "datum": "2026-09",
+   "bereich": [
+    "knie",
+    "trauma"
+   ],
+   "titel": "Lebensqualität und Entwicklung einer Osteoarthritis 10 Jahre nach Kreuzbandrekonstruktion: Eine große randomisierte kontrollierte Studie zum Vergleich von Patellasehnen-, Hamstring-Sehnen- und Doppelbündel-Transplantaten",
+   "quelle": "Mohtadi et al., J ISAKOS 2026 · PMID 42762953",
+   "kurz": "Fazit der Autoren: Die Kreuzbandrekonstruktion verbessert die Lebensqualität konsistent, und die meisten Patienten bleiben nach 10 Jahren sehr aktiv. Traumatische Re-Verletzungen traten häufiger bei Hamstring- und Doppelbündel-Rekonstruktionen auf, laterale radiologische Veränderungen häufiger bei Patellasehnen-Rekonstruktionen. Alle Effektgrößen, die diese Zusammenhänge zeigen, waren klein.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42762953/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Quality-of-life outcomes and osteoarthritis development at 10 years after anterior cruciate ligament reconstruction: A large randomized clinical trial comparing patellar tendon, hamstring tendon, and double-bundle grafts.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42748421",
+   "typ": "studie",
+   "status": "RCT · N Engl J Med",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "infekt"
+   ],
+   "titel": "Kurze oder lange Antibiotikatherapie in der Orthopädie",
+   "quelle": "McNally et al., N Engl J Med 2026 · PMID 42748421",
+   "kurz": "Fazit der Autoren: Bei Patienten nach orthopädischer Operation mit lokalen Antibiotika war ein kurzer Verlauf systemischer Antibiotika im Hinblick auf ein sicheres Behandlungsversagen bis 12 Monate nicht unterlegen gegenüber einem langen Verlauf.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42748421/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Short or Long Antibiotic Regimens in Orthopedics.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42815577",
