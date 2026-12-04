@@ -1,33 +1,17 @@
 {
  "version": 1,
- "generated": "2026-12-03T05:33:40.337Z",
+ "generated": "2026-12-04T04:34:54.259Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "diagnose": {
-  "lauf": "2026-12-03T05:31:41.255Z",
+  "lauf": "2026-12-04T04:34:54.250Z",
   "ki": "Claude",
-  "versucht": 12,
-  "kurzOk": 11,
+  "versucht": 0,
+  "kurzOk": 0,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {
-   "zu lang": 10,
-   "Gegenprüfung: nicht belegt": 55,
-   "Zahl nicht in der Quelle": 10,
-   "nichts eindeutig belegt – nur Titel": 1
-  },
-  "beispiele": [
-   {
-    "pmid": "42777823",
-    "nichtBelegt": [
-     "Zwischen ACLR mit LMPRT-Reparatur und isolierter ACLR gab es keine statistisch signifikanten Unterschiede bei IKDC-Score, Lysholm-Score, Tegner-Score oder der arthrometrisch gemessenen vorderen tibialen Translation.",
-     "Auch bei den Knee-Injury-and-Osteoarthritis-Outcome-Score-Subskalen zeigten sich keine signifikanten Unterschiede.",
-     "Die ACLR mit gleichzeitiger LMPRT-Reparatur zeigte günstige kurzfristige Ergebnisse."
-    ]
-   }
-  ],
-  "zweiterVersuch": 12,
-  "nurFazit": 8
+  "gruende": {},
+  "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
