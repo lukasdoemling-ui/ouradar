@@ -21,14 +21,15 @@ let LOCAL_OK = false;
 const HAS_AI = () => !!(API_KEY || LOCAL_OK || GEMINI_KEY);
 const MODEL_SUMMARY = process.env.OURADAR_MODEL_SUMMARY || "claude-haiku-5-5";
 const MODEL_SEARCH = process.env.OURADAR_MODEL_SEARCH || "claude-sonnet-5-5";
-const MAX_NEW_PER_RUN = 25;
+const MAX_NEW_PER_RUN = 40;
 const START = Date.now();
 const BUDGET_MIN = Number(process.env.OURADAR_BUDGET_MIN || 70);   // danach keine KI-Zusammenfassungen mehr in diesem Lauf
 const MAX_AI_LOCAL = Number(process.env.OURADAR_MAX_AI || 15);       // freies Modell: höchstens so viele Zusammenfassungen pro Lauf
 const SUMMARY_TYPES = /^(RCT|Meta-Analyse|Syst\. Review|Leitlinie)$/i; // nur hochwertige Studientypen werden zusammengefasst
 const minutes = () => (Date.now() - START) / 60000;      // Kostenbremse: höchstens so viele neue Studien pro Lauf
 const MAX_ITEMS = 400;           // so viele Einträge bleiben im Feed
-const DAYS_BACK = 21;            // Suchfenster PubMed
+const DAYS_BACK = 10;            // Suchfenster: neu in PubMed aufgenommen oder neu verschlagwortet (Tage)
+const MAX_ALTER = 365;           // nur Arbeiten, die höchstens so alt sind (Tage, nach Erscheinungsdatum)
 const AWMF_EVERY_DAYS = 7;       // AWMF-Suche nur wöchentlich
 const EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
 
@@ -108,8 +109,11 @@ export function parsePubmedXml(xml) {
 async function pubmedNew(knownIds) {
   const found = new Map(); // pmid -> bereich[]
   for (const key of BEREICH_KEYS) {
-    const term = `${BEREICHE[key]}${HIGH_EV} AND ("${dateStr(DAYS_BACK)}"[dp] : "3000"[dp])`;
-    const url = `${EUTILS}esearch.fcgi?db=pubmed&retmode=json&sort=pub_date&retmax=12&tool=ouradar&term=${encodeURIComponent(term)}`;
+    // Wichtig: nach Aufnahme-Datum (edat) bzw. Verschlagwortungs-Datum (mhda) suchen, nicht nach Erscheinungsdatum –
+    // viele Arbeiten landen erst Wochen nach dem Erscheinen in PubMed oder bekommen ihre Schlagwörter erst später.
+    const fenster = `("${dateStr(DAYS_BACK)}"[edat] : "3000"[edat] OR "${dateStr(DAYS_BACK)}"[mhda] : "3000"[mhda])`;
+    const term = `${BEREICHE[key]}${HIGH_EV} AND ${fenster} AND ("${dateStr(MAX_ALTER)}"[dp] : "3000"[dp])`;
+    const url = `${EUTILS}esearch.fcgi?db=pubmed&retmode=json&retmax=40&tool=ouradar&term=${encodeURIComponent(term)}`;
     try {
       const ids = JSON.parse(await getText(url)).esearchresult?.idlist || [];
       for (const id of ids) {
@@ -371,6 +375,10 @@ export function parseAwmfList(html, soc) {
 async function awmfRegister(feed, known, blocked) {
   const prev = feed.awmfStand || {};          // Registernummer -> zuletzt gesehener Stand
   const firstRun = !feed.awmfStand;
+  // Einmaliges Nachladen: alle gültigen Leitlinien mit Stand aus den letzten 5 Jahren übernehmen (ohne KI)
+  const backfill = !feed.awmfBackfill5;
+  const cutoff5 = new Date(Date.now() - 5 * 365 * 864e5).toISOString().slice(0, 10);
+  let socOk = 0;
   const next = { ...prev };
   const added = [];
   const cutoff = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
@@ -381,28 +389,31 @@ async function awmfRegister(feed, known, blocked) {
       const html = await getText(url);
       list = parseAwmfList(html, soc);
       log(`AWMF ${soc}: ${list.length} Leitlinien gelesen`);
+      if (list.length) socOk++;
       if (!list.length) log("AWMF-Seite ohne erkennbare Liste. Anfang der Seite:", html.replace(/\s+/g, " ").slice(0, 400));
     } catch (e) { log("AWMF", soc, "nicht erreichbar:", e.message); continue; }
     for (const l of list) {
       const changed = prev[l.nr] !== l.stand;
       next[l.nr] = l.stand;
-      if (!changed) continue;
-      if (firstRun && l.stand < cutoff) continue;   // beim ersten Lauf nur Leitlinien der letzten 12 Monate
+      const nachladen = backfill && l.stand >= cutoff5;
+      if (!changed && !nachladen) continue;
+      if (firstRun && l.stand < cutoff && !nachladen) continue;   // beim ersten Lauf nur Leitlinien der letzten 12 Monate
       const id = `awmf-${l.nr}-${l.stand.slice(0, 7)}`;
       if (known.has(id) || blocked.has(id)) continue;
       const neu = !prev[l.nr] && !firstRun;
+      const echtNeu = changed && !firstRun;   // nur dann ist „Neu“/„Aktualisiert“ belegt, sonst nur der Stand
       const fmt = d => d ? d.split("-").reverse().join(".") : "";
       added.push({
-        id, typ: "leitlinie", status: `${neu ? "Neu" : "Aktualisiert"} · ${l.klasse || "AWMF"}`, datum: l.stand.slice(0, 7),
+        id, typ: "leitlinie", status: `${echtNeu ? (neu ? "Neu" : "Aktualisiert") : "Stand"} · ${l.klasse || "AWMF"}`, datum: l.stand.slice(0, 7),
         bereich: AWMF_BEREICH[soc] || [], titel: (l.klasse ? l.klasse + "-Leitlinie " : "") + l.titel,
         quelle: `AWMF-Register ${l.nr}`,
-        kurz: `Im AWMF-Leitlinienregister ${neu ? "neu veröffentlicht" : "mit neuem Stand"}: ${fmt(l.stand)}${l.bis ? ", gültig bis " + fmt(l.bis) : ""}. Die Inhalte stehen in der Leitlinie selbst (Link).`,
+        kurz: `Im AWMF-Leitlinienregister ${echtNeu ? (neu ? "neu veröffentlicht" : "mit neuem Stand") : "mit Stand vom"}: ${fmt(l.stand)}${l.bis ? ", gültig bis " + fmt(l.bis) : ""}. Die Inhalte stehen in der Leitlinie selbst (Link).`,
         praxis: "", link: `https://register.awmf.org/de/leitlinien/detail/${l.nr}`, ki: false, quelleTyp: "awmf-register"
       });
     }
     await sleep(800);
   }
-  return { added, awmfStand: next };
+  return { added, awmfStand: next, backfillDone: backfill && socOk === AWMF_SOCIETIES.length };
 }
 
 // ---------- Gegenprüfung: steht jeder Satz wirklich so im Abstract? ----------
@@ -452,7 +463,9 @@ async function pruefeEntwurf(s, a, diag) {
 const zaehle = (diag, k) => { diag.gruende[k] = (diag.gruende[k] || 0) + 1; };
 
 // ---------- Zusammenfassung anwenden (Goldene Regel: nichts dazuerfinden) ----------
+let apiFehlerInFolge = 0;   // Notbremse: bei dauerhaften API-Fehlern nicht stundenlang weiterprobieren
 async function applySummary(a, base, diag) {
+  if (apiFehlerInFolge >= 5) { zaehle(diag, "übersprungen (KI-Dienst gestört)"); return "fehler"; }
   diag.versucht++;
   try {
     const s1 = await summarizeStudy(a);
@@ -465,6 +478,7 @@ async function applySummary(a, base, diag) {
       const r2 = await pruefeEntwurf(s2, a, diag);
       if (r2.kurzOk || (!r.kurzOk && r2.fazitOk)) { s = s2; r = r2; }
     }
+    apiFehlerInFolge = 0;
     if (r.fehler) return "fehler";   // Prüfung nicht möglich: nichts ändern, nächster Lauf versucht es erneut
     const src = a.title + "\n" + a.abstract;
     const pTitel = checkAgainstSource(s.titel, src);
@@ -487,6 +501,7 @@ async function applySummary(a, base, diag) {
     if (typ === "fazit") base.kurzTyp = "fazit"; else delete base.kurzTyp;
     return kurz ? "ok" : "nurTitel";
   } catch (e) {
+    apiFehlerInFolge++;
     log("Zusammenfassung fehlgeschlagen", a.pmid, e.message);
     zaehle(diag, "Fehler: " + String(e.message).slice(0, 60));
     return "fehler";
@@ -531,10 +546,12 @@ export async function main() {
 
   // 1) zuerst (schnell, ohne KI): AWMF-Register direkt (täglich, ohne KI)
   let awmfStand = feed.awmfStand || null;
+  let awmfBackfill5 = !!feed.awmfBackfill5;
   try {
     const r = await awmfRegister(feed, known, blocked);
     added.push(...r.added);
     if (Object.keys(r.awmfStand).length) awmfStand = r.awmfStand;
+    if (r.backfillDone) { awmfBackfill5 = true; log("AWMF: Leitlinien der letzten 5 Jahre nachgeladen"); }
     log(r.added.length, "neue/aktualisierte AWMF-Leitlinien");
   } catch (e) { log("AWMF-Register übersprungen:", e.message); }
 
@@ -584,7 +601,8 @@ export async function main() {
     for (const a of arts) {
       if (minutes() > BUDGET_MIN) break;
       const it = items.find(i => i.id === "pm" + a.pmid);
-      if (!it || !a.abstract) continue;
+      if (!it) continue;
+      if (!a.abstract) { Object.assign(it, { kurz: "", praxis: "", ki: false, pruefung: 2 }); delete it.praxisLabel; zaehle(diag, "kein Abstract – nur Titel"); continue; }
       it.nachholVersuche = (it.nachholVersuche || 0) + 1;
       aiCount++;
       const r = await applySummary(a, it, diag);
@@ -592,6 +610,10 @@ export async function main() {
       if (r === "ok" || r === "nurTitel") { if (r === "ok") diag.nachgeholt++; delete it.nachholVersuche; }
       log(`Nachholen ${aiCount} fertig nach ${minutes().toFixed(1)} min`);
     }
+  }
+  // Goldene Regel: Texte, die (noch) nicht nach den strengen Regeln geprüft sind, werden nicht angezeigt
+  for (const i of items) if (i.quelleTyp === "pubmed" && (i.pruefung || 0) < 2 && (i.kurz || i.praxis)) {
+    i.kurz = ""; i.praxis = ""; delete i.praxisLabel; diag.ausgeblendet = (diag.ausgeblendet || 0) + 1;
   }
   log(`Prüfung: ${diag.kurzOk}/${diag.versucht} mit Kurzfassung`, JSON.stringify(diag.gruende));
 
@@ -621,14 +643,17 @@ export async function main() {
   // ältere Einträge derselben AWMF-Leitlinie ausblenden, wenn ein neuer Stand dazukommt
   const awmfNeu = new Set(added.filter(a => a.quelleTyp === "awmf-register").map(a => a.id.replace(/-\d{4}-\d{2}$/, "")));
   const itemsOhneAlt = items.filter(i => !blocked.has(i.id)).filter(i => !(i.quelleTyp === "awmf-register" && awmfNeu.has(i.id.replace(/-\d{4}-\d{2}$/, ""))));
-  const all = [...added, ...itemsOhneAlt]
-    .sort((a, b) => (b.datum || "").localeCompare(a.datum || ""))
-    .slice(0, MAX_ITEMS);
+  const nachDatum = (a, b) => (b.datum || "").localeCompare(a.datum || "");
+  const alle = [...added, ...itemsOhneAlt];
+  const awmfLL = alle.filter(i => i.quelleTyp === "awmf-register");   // AWMF-Leitlinien bleiben immer (für den Rückblick)
+  const rest = alle.filter(i => i.quelleTyp !== "awmf-register").sort(nachDatum).slice(0, MAX_ITEMS);
+  const all = [...awmfLL, ...rest].sort(nachDatum);
   const out = {
     version: 1,
     generated: new Date().toISOString(),
     lastAwmfCheck,
     awmfStand,
+    awmfBackfill5,
     diagnose: diag,
     hinweis: "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
     items: all
