@@ -33,7 +33,7 @@ const MAX_ALTER = 365;           // nur Arbeiten, die höchstens so alt sind (Ta
 const AWMF_EVERY_DAYS = 7;       // AWMF-Suche nur wöchentlich
 const EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
 
-const HIGH_EV = ' AND (randomized controlled trial[pt] OR meta-analysis[pt] OR guideline[pt] OR practice guideline[pt])';
+const HIGH_EV = ' AND (randomized controlled trial[pt] OR meta-analysis[pt] OR guideline[pt] OR practice guideline[pt]) NOT (retracted publication[pt] OR published erratum[pt])';
 const BEREICHE = {
   trauma:   '(fracture fixation[mh] OR fractures, bone[mh] OR "fracture-related infection")',
   alter:    '(hip fractures[mh] OR "fragility fracture" OR "geriatric trauma" OR orthogeriatric*)',
@@ -108,10 +108,12 @@ export function parsePubmedXml(xml) {
 
 async function pubmedNew(knownIds) {
   const found = new Map(); // pmid -> bereich[]
+  // Sonntags: Vollständigkeits-Lauf mit größerem Fenster (45 Tage) – fängt Nachzügler, die sonst durchrutschen würden
+  const tage = new Date().getUTCDay() === 0 ? 45 : DAYS_BACK;
   for (const key of BEREICH_KEYS) {
     // Wichtig: nach Aufnahme-Datum (edat) bzw. Verschlagwortungs-Datum (mhda) suchen, nicht nach Erscheinungsdatum –
     // viele Arbeiten landen erst Wochen nach dem Erscheinen in PubMed oder bekommen ihre Schlagwörter erst später.
-    const fenster = `("${dateStr(DAYS_BACK)}"[edat] : "3000"[edat] OR "${dateStr(DAYS_BACK)}"[mhda] : "3000"[mhda])`;
+    const fenster = `("${dateStr(tage)}"[edat] : "3000"[edat] OR "${dateStr(tage)}"[mhda] : "3000"[mhda])`;
     const term = `${BEREICHE[key]}${HIGH_EV} AND ${fenster} AND ("${dateStr(MAX_ALTER)}"[dp] : "3000"[dp])`;
     const url = `${EUTILS}esearch.fcgi?db=pubmed&retmode=json&retmax=40&tool=ouradar&term=${encodeURIComponent(term)}`;
     try {
