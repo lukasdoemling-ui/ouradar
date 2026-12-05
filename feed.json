@@ -1,58 +1,18 @@
 {
  "version": 1,
- "generated": "2026-12-04T14:50:13.614Z",
+ "generated": "2026-12-05T04:21:24.968Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-04T14:46:47.012Z",
+  "lauf": "2026-12-05T04:21:24.959Z",
   "ki": "Claude",
-  "versucht": 25,
-  "kurzOk": 21,
+  "versucht": 0,
+  "kurzOk": 0,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {
-   "Zahl nicht in der Quelle": 8,
-   "Gegenprüfung: nicht belegt": 133,
-   "zu lang": 10,
-   "nichts eindeutig belegt – nur Titel": 4
-  },
-  "beispiele": [
-   {
-    "pmid": "43077535",
-    "nichtBelegt": [
-     "Es wurde untersucht, ob es beim anterioren Zugang zur Hüft-Totalendoprothese (AA-THA) einen Unterschied macht, ob die vordere Gelenkkapsel vernäht (Kapselerhalt) oder entfernt (Kapselresektion) wird.",
-     "Dazu wurden vergleichende Studien zusammengefasst; laut Abstract flossen 8 Studien mit 1.775 Hüften ein.",
-     "Die Autoren schließen, dass Kapselerhalt und Kapselresektion bei der AA-THA in Funktion, Schmerz und Bewegungsumfang vergleichbare klinische Ergebnisse liefern."
-    ]
-   },
-   {
-    "pmid": "43079379",
-    "nichtBelegt": [
-     "Untersucht wurde, ob ein sechswöchiges TRX-Schlingentraining die Bewegungsqualität, die Landemechanik und das dynamische Gleichgewicht bei männlichen Sportlern nach vorderer Kreuzbandrekonstruktion (ACLR) verbessert, verglichen mit traditioneller Rehabilitation.",
-     "Nach sechs Wochen zeigte die TRX-Gruppe in allen vier Richtungen des Y-Balance-Tests (anterior, posteromedial, posterolateral und kombiniert) signifikant größere Verbesserungen als die Vergleichsgruppe (p < 0,001).",
-     "Die Bewegungsqualität im Functional Movement Screen und die Landemechanik im Landing Error Scoring System verbesserten sich in der TRX-Gruppe ebenfalls signifikant stärker (p < 0,001)."
-    ]
-   },
-   {
-    "pmid": "43102517",
-    "nichtBelegt": [
-     "Eingeschlossen wurden 21 Studien mit 4433 Patienten. (Zahl nicht in der Quelle: 21)",
-     "Die präoperative SVA war bei ASD-Kohorten größer (MD 10,96 mm; P < 0,05), die postoperative sagittale Ausrichtung unterschied sich nicht.",
-     "Osteoporose-Diagnose und DEXA-T-Werte waren nicht assoziiert."
-    ]
-   },
-   {
-    "pmid": "43097186",
-    "nichtBelegt": [
-     "Verglichen werden paraspinaler und medianer Zugang bei Patienten mit transforaminaler lumbaler interkorporeller Fusion (TLIF).",
-     "Eingeschlossen wurden 80 Patienten mit single-segmentaler lumbaler Bandscheibenvorwölbung, die randomisiert in zwei Gruppen mit je 40 Patienten aufgeteilt wurden.",
-     "Die Operationszeit betrug in der paraspinalen Gruppe 241,20±62,85 Minuten und in der medianen Gruppe 230,55±38,10 Minuten."
-    ]
-   }
-  ],
-  "zweiterVersuch": 23,
-  "nurFazit": 10
+  "gruende": {},
+  "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
