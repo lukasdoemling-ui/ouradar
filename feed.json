@@ -1,18 +1,83 @@
 {
  "version": 1,
- "generated": "2026-12-05T04:21:24.968Z",
+ "generated": "2026-12-06T04:21:16.932Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-05T04:21:24.959Z",
+  "lauf": "2026-12-06T04:15:52.411Z",
   "ki": "Claude",
-  "versucht": 0,
-  "kurzOk": 0,
+  "versucht": 39,
+  "kurzOk": 30,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {},
-  "beispiele": []
+  "gruende": {
+   "Zahl nicht in der Quelle": 8,
+   "Gegenprüfung: nicht belegt": 150,
+   "zu lang": 15,
+   "nichts eindeutig belegt – nur Titel": 7,
+   "Gegenprüfung nicht möglich": 2
+  },
+  "beispiele": [
+   {
+    "pmid": "43009171",
+    "nichtBelegt": [
+     "Es wurde untersucht, ob eine app-basierte kognitive Verhaltenstherapie (KVT) anhaltende Schmerzen nach der operativen Versorgung einer Extremitätenfraktur verringert.",
+     "Die Studie war eine randomisierte kontrollierte Studie mit 1009 Erwachsenen aus 11 Kliniken in den USA und Kanada.",
+     "Die Wahrscheinlichkeit, nach 365 Tagen ohne Einschränkungen zu Freizeitaktivitäten zurückzukehren, lag in der Interventionsgruppe bei 29,0 % und in der Kontrollgruppe bei 22,4 % (Hazard Ratio 1,33, 95-%-KI 1,00 bis 1,77)."
+    ]
+   },
+   {
+    "pmid": "42963389",
+    "nichtBelegt": [
+     "Radiologisch erreichte weder der Fingerfallenzug noch die manuelle Reposition eine ausreichende Reposition; der mediane dorsale Kippwinkel lag nach einem Jahr bei -16 bis -18°, und keine der Methoden war überlegen.",
+     "Als Komplikationen wurden unter anderem je ein CRPS in den Gruppen, ein sekundäres Karpaltunnelsyndrom nach FTT sowie eine Hautläsion nach manueller Reposition genannt.",
+     "Die manuelle Reposition unter Hämatomblock zeigte keinen Nutzen."
+    ]
+   },
+   {
+    "pmid": "42937536",
+    "nichtBelegt": [
+     "Die Studie untersuchte, ob die automatisch aus Niedrigdosis-CT gemessene volumetrische Knochendichte (vBMD) der Brust- und Lendenwirbelsäule Wirbelfrakturen vorhersagt und mit der Sterblichkeit zusammenhängt.",
+     "Es handelt sich um eine Sekundäranalyse der CT-Gruppe der National Lung Screening Trial (RCT) mit 21 856 Teilnehmern im Alter von 55 bis 74 Jahren, die stark geraucht hatten (≥30 Packungsjahre).",
+     "Die 2-Jahres-Inzidenz von Wirbelfrakturen betrug 0,9 % bei normaler Knochendichte, 2,0 % bei niedriger Knochenmasse (adjustiertes relatives Risiko 2,07) und 5,9 % bei Osteoporose (adjustiertes relatives Risiko 3,40)."
+    ]
+   },
+   {
+    "pmid": "42622994",
+    "nichtBelegt": [
+     "Es wurde untersucht, ob der funktionelle Nutzen der integrierten Rehabilitation FIRM gegenüber der konventionellen Rehabilitation von Sarkopenie-Status und Handkraft (HGS) abhängt.",
+     "In stratifizierten Analysen zeigte sich tendenziell eine stärkere funktionelle Verbesserung unter FIRM, besonders bei Teilnehmenden mit niedriger Handkraft und in geringerem Maße bei Sarkopenie.",
+     "Die integrierte Rehabilitation könnte gegenüber der konventionellen Rehabilitation größeren funktionellen Nutzen bei älteren Menschen mit Hüftfraktur bieten, insbesondere bei Personen mit geringer Muskelkraft."
+    ]
+   },
+   {
+    "pmid": "43046211",
+    "nichtBelegt": [
+     "Die Metaanalyse untersucht, ob die personalisierte funktionelle Ausrichtung (FA) bei der Knietotalendoprothese klinisch wirksamer ist als die mechanische Ausrichtung (MA).",
+     "Eingeschlossen wurden vier randomisierte kontrollierte Studien; die Fallzahl wird im Abstract nicht genannt.",
+     "Der Forgotten Joint Score (FJS) war in der FA-Gruppe statistisch signifikant höher, der Unterschied erreichte jedoch nicht die zuvor berichteten Schwellenwerte für eine klinisch relevante Veränderung."
+    ]
+   },
+   {
+    "pmid": "42942561",
+    "nichtBelegt": [
+     "Die Autoren untersuchten, ob eine Thromboseprophylaxe mit Aspirin gegenüber Antikoagulanzien nach totalem Hüft- oder Kniegelenkersatz wirksam und sicher ist.",
+     "Eingeschlossen wurden randomisierte kontrollierte Studien mit insgesamt 21.265 Teilnehmern.",
+     "Unter Aspirin traten symptomatische tiefe Venenthrombosen (RR 1,79; 95%-KI 1,35 bis 2,38), symptomatische venöse Thromboembolien (RR 1,70; 95%-KI 1,33 bis 2,18), Lungenembolien (RR 1,89; 95%-KI 1,33 bis 2,68) und distale tiefe Venenthrombosen (RR 1,47; 95%-KI 1,06 bis 2,06) häufiger auf."
+    ]
+   },
+   {
+    "pmid": "42934605",
+    "nichtBelegt": [
+     "Es wurde untersucht, ob ein modifiziertes ERAS-Protokoll die mittelfristige Erholung der Kniemuskelkraft nach primärer Knie-TEP verbessert, und es wurden die zugehörigen klinischen Ergebnisse verglichen.",
+     "Am 5. postoperativen Tag zeigte die ERAS-Gruppe eine signifikant höhere isokinetische Muskelkraft und eine verbesserte aktive Kniebeugung (p < 0,05).",
+     "Diese frühen Unterschiede nahmen im Verlauf ab; zu 3, 6 und 12 Monaten gab es keine signifikanten Unterschiede zwischen den Gruppen."
+    ]
+   }
+  ],
+  "zweiterVersuch": 27,
+  "nurFazit": 15
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -212,6 +277,255 @@
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43052519",
+   "typ": "studie",
+   "status": "Meta-Analyse · Childs Nerv Syst",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma",
+    "kinder"
+   ],
+   "titel": "Vakuumgestützte Elevation als minimalinvasive Strategie bei Ping-Pong-Schädelfrakturen: ein systematischer Review und eine Meta-Analyse mit einem Studienarm",
+   "quelle": "Faquini et al., Childs Nerv Syst 2026 · PMID 43052519",
+   "kurz": "Die Studie untersucht Wirksamkeit und Sicherheit der vakuumgestützten Elevation zur Behandlung von Ping-Pong-Schädelfrakturen, einer seltenen Form eingedrückter Schädelfrakturen, die vor allem Neugeborene und Säuglinge betrifft. Es handelt sich um einen systematischen Review mit Single-Arm-Meta-Analyse; eingeschlossen wurden Studien mit insgesamt 81 Patienten. Eine vollständige Elevation der Fraktur wurde bei 86,52 % der Fälle erreicht (95 %-KI 71,81–94,17; I² = 25,0 %). Allgemeine Komplikationen traten bei 9,82 % der Patienten auf (95 %-KI 4,84–18,90; I² = 0 %). Etwa 10,58 % der Patienten benötigten nach der Vakuumbehandlung ein weiteres chirurgisches Vorgehen (95 %-KI 3,95–25,40; I² = 0 %).",
+   "praxis": "Die vakuumgestützte Elevation ist eine Behandlungsoption für Ping-Pong-Frakturen und zeigt ermutigende Ergebnisse hinsichtlich klinischer, radiologischer und Sicherheitsparameter. Die Autoren betonen jedoch, dass mehr und größere Studien nötig sind, um Wirksamkeit und Sicherheit zu bestätigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43052519/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Vacuum-assisted elevation as a minimally invasive strategy for ping-pong skull fractures: a systematic review and single-arm meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43040484",
+   "typ": "studie",
+   "status": "RCT · BMC Oral Health",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Patientenspezifische dreidimensionale Titanplatte versus konventionelle Zwei-Miniplatten-Fixation bei Unterkieferwinkelfrakturen: eine randomisierte klinische Studie",
+   "quelle": "Abd Elfattah et al., BMC Oral Health 2026 · PMID 43040484",
+   "kurz": "Fazit der Autoren: Die Fixation mit einer patientenspezifischen dreidimensionalen Titanplatte war mit kürzerer Operationszeit sowie geringeren frühen postoperativen Schmerzen und Schwellungen verbunden. In den übrigen untersuchten klinischen und radiologischen Parametern wurden im Nachbeobachtungszeitraum von vier Monaten keine statistisch signifikanten Gruppenunterschiede festgestellt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43040484/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Patient-specific three-dimensional titanium plate versus conventional two-miniplate fixation for mandibular angle fractures: a randomized clinical trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43019571",
+   "typ": "studie",
+   "status": "Meta-Analyse · JBJS Rev",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Prognostische Faktoren für eine Reoperation nach Osteosynthese von distalen Femurfrakturen: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Algodi et al., JBJS Rev 2026 · PMID 43019571",
+   "kurz": "Fazit der Autoren: Offene Fraktur, höherer BMI, Diabetes und Edelstahl als Implantatmaterial waren die am konsistentesten belegten prognostischen Faktoren für eine Reoperation, jeweils mit mäßiger Sicherheit. Das Implantatmaterial ist der einzige dieser Faktoren, den der Chirurg direkt beeinflussen kann; die übrigen Faktoren könnten Ansatzpunkte für eine Doppelimplantat-Augmentation sein, sofern dies in prognostischen Studien innerhalb von Doppelimplantat-Kohorten bestätigt wird. Die technischen Konstruktparameter zeigten nur begrenzte unabhängige Zusammenhänge mit einer Reoperation. Die Autoren vermuten dahinter einen Deckeneffekt durch allgemein akzeptable chirurgische Qualität, wobei ihre Wirkung vom klinischen Kontext abhängt, etwa von der Frakturschwere oder dem Patientenrisiko; daraus folgt nach Angabe der Autoren nicht, dass diese Parameter tatsächlich unwichtig sind. Künftige Forschung sollte prospektive Kohorten mit harmonisierten Variablendefinitionen, prognostische Analysen innerhalb von Doppelimplantat-Kohorten und die Erfassung aller Reoperationen aus allen Ursachen priorisieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43019571/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prognostic Factors for Reoperation After Distal Femur Fracture Fixation: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43009171",
+   "typ": "studie",
+   "status": "RCT · CMAJ",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Kognitive Verhaltenstherapie zur Optimierung der Erholung nach operativ versorgten Frakturen (COPE): eine randomisierte kontrollierte Studie",
+   "quelle": "Busse et al., CMAJ 2026 · PMID 43009171",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43009171/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cognitive Behavioural Therapy to Optimize Post-Operative Fracture Recovery (COPE): a randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43004003",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arch Orthop Trauma Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Operative versus nicht-operative Behandlung von Olekranonfrakturen bei älteren Erwachsenen: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Lima et al., Arch Orthop Trauma Surg 2026 · PMID 43004003",
+   "kurz": "Fazit der Autoren: Bei älteren Erwachsenen mit dislozierten Olekranonfrakturen war die operative Behandlung mit einem reduzierten Risiko für radiologische Pseudarthrosen, aber mit einem höheren Risiko für Komplikationen und Re-Operationen verbunden als die nicht-operative Behandlung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43004003/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Operative versus nonoperative management of olecranon fractures in older adults: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43070854",
+   "typ": "studie",
+   "status": "RCT · J Orthop Surg (Hong Kong)",
+   "datum": "2026-11",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Hämodynamische Effekte einer modifizierten Trendelenburg-Lagerung (Beinhochlagerung) während der Tourniquet-Lösung bei Knietotalendoprothese: Eine randomisierte kontrollierte Studie.",
+   "quelle": "Sadati et al., J Orthop Surg (Hong Kong) 2026 · PMID 43070854",
+   "kurz": "Die Studie prüfte, ob zwei modifizierte Trendelenburg-Lagerungen die hämodynamische Instabilität nach dem Lösen der Blutsperre (Tourniquet) bei Knietotalendoprothese besser abschwächen als die übliche Rückenlagerung. In die doppelblinde randomisierte kontrollierte Studie wurden 123 Patienten mit primärer einseitiger Knie-TEP eingeschlossen und auf 20° Trendelenburg, 45° Trendelenburg oder Rückenlagerung verteilt. In allen Gruppen sanken nach dem Lösen der Blutsperre SBP und MAP, und die Herzfrequenz stieg. Nach Adjustierung für die Werte vor dem Lösen war der MAP eine Minute nach dem Lösen in beiden Trendelenburg-Gruppen signifikant höher als in der Rückenlagerungsgruppe (mittlere Differenz 20°: 6,68 mmHg; 45°: 6,55 mmHg); zwischen 20° und 45° gab es keinen signifikanten Unterschied. Die adjustierte Herzfrequenz unterschied sich zwischen den Gruppen nicht.",
+   "praxis": "Nach Adjustierung für die Werte vor dem Lösen der Blutsperre schwächten beide modifizierten Trendelenburg-Lagerungen den frühen Abfall von SBP, DBP und MAP im Vergleich zur Rückenlagerung ab. Die modifizierte Trendelenburg-Lagerung könnte eine nicht-medikamentöse Strategie bei relativ gesunden Patienten sein, die sich einer Knie-TEP unter Spinalanästhesie unterziehen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43070854/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Hemodynamic effects of modified Trendelenburg positioning (leg-elevation) during tourniquet release in total knee arthroplasty: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43069407",
+   "typ": "studie",
+   "status": "RCT · J Robot Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Cruciate-retaining versus condylar-stabilized reconstruction strategies in robotic-arm assisted total knee arthroplasty: a prospective, double-blinded, randomized controlled trial.",
+   "quelle": "Vecham et al., J Robot Surg 2026 · PMID 43069407",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43069407/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm43024311",
+   "typ": "studie",
+   "status": "Meta-Analyse · Medicine (Baltimore)",
+   "datum": "2026-11",
+   "bereich": [
+    "endo",
+    "trauma"
+   ],
+   "titel": "Pericapsulärer Nervengruppenblock (PENG) mit Blockade des Nervus cutaneus femoris lateralis (LFCN) im Vergleich zum Block des Fascia-iliaca-Kompartiments (FICB) bei Hüftoperationen: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Wang et al., Medicine (Baltimore) 2026 · PMID 43024311",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass der PENG + LFCN-Block eine bessere frühe Schmerzlinderung bieten und die Motorik der unteren Extremität besser erhalten kann als der FICB nach Hüftoperationen. Die Evidenz ist jedoch durch wenige Studien, kleine Stichproben und erhebliche Heterogenität eingeschränkt. Größere, ausreichend powerte Studien seien notwendig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024311/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Pericapsular nerve group (PENG) block with lateral femoral cutaneous nerve (LFCN) block versus fascia iliaca compartment block (FICB) for hip surgery: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43018404",
+   "typ": "studie",
+   "status": "RCT · Acta Orthop",
+   "datum": "2026-11",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Eine randomisierte Studie zur Migration des Spectron EF und des zementierten Charnley-Flanged-40-Femurschafts: Sekundäranalyse einer randomisierten kontrollierten Studie mittels Radiostereometrischer Analyse (RSA) mit 10 Jahren Nachbeobachtung",
+   "quelle": "Johannessen et al., Acta Orthop 2026 · PMID 43018404",
+   "kurz": "Ziel war der Vergleich der 10-Jahres-Migration des proximal aufgerauten Spectron-EF-Schafts mit dem Charnley-Flanged-40-Schaft bei zementierter Hüft-TEP. Außerdem wurden der Einfluss des Polyethylentyps auf die Migration des Spectron EF und klinische Ergebnisse untersucht; die Studie umfasste 150 Patienten. Nach 10 Jahren zeigte der Charnley-Schaft mehr Retroversion (3,2° vs. 1,5° beim Spectron EF, Differenz 1,7°). Der Spectron-EF-Schaft zeigte mehr Subsidenz (0,72 mm vs. 0,32 mm, Differenz 0,41 mm). Spectron-EF-Schäfte mit XLPE-Pfannenlinern hatten 0,44 mm mehr Subsidenz als solche mit CPE. Der Harris Hip Score verbesserte sich in beiden Gruppen auf 86, ohne statistisch signifikanten Unterschied.",
+   "praxis": "Nach 10 Jahren zeigte der Spectron-EF-Schaft weniger Retroversion, aber mehr Subsidenz als der Charnley-Schaft, bei ansonsten ähnlicher Migration und ähnlichen klinischen Ergebnissen. Mit dem Spectron EF zeigten Schäfte, die mit XLPE artikulierten, mehr Subsidenz als solche mit CPE.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43018404/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A randomized study on migration of the Spectron EF and the Charnley flanged 40 cemented femoral stems: secondary analysis of a randomized controlled trial using radiostereometric analysis (RSA) with 10 years' follow-up.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42989037",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Pin-bedingte Komplikationen bei robotergestützter Knie-Totalendoprothetik: ein systematisches Review und eine Metaanalyse von 15.874 Kniegelenken",
+   "quelle": "Ade-Conde et al., J Robot Surg 2026 · PMID 42989037",
+   "kurz": "Untersucht wurden Häufigkeit, Merkmale und Behandlung von Pin-bedingten Komplikationen nach robotergestützter primärer Knie-Totalendoprothetik (RA-TKA). Es handelt sich um ein systematisches Review und eine Metaanalyse. Die gepoolte Rate Pin-bedingter Komplikationen betrug 0,47 % (95 %-KI 0,25–0,90 %), die rohe Rate 0,89 % (142/15.874). Wundkomplikationen (n = 93, 0,59 %) und Frakturen (n = 24, 0,15 %) waren am häufigsten; 74,2 % der Wundkomplikationen traten an extra-inzisionalen tibialen Stellen auf. Eine Metaanalyse von vier Studien fand keinen signifikanten Unterschied zwischen intra-inzisionaler Pinplatzierung (RR 0,25, 95 %-KI 0,03–2,06; P = 0,20; I² = 70 %).",
+   "praxis": "Wundkomplikationen wurden am häufigsten an extra-inzisionalen tibialen Stellen berichtet, doch die vergleichende Evidenz zeigte keinen signifikanten Unterschied zwischen den Platzierungsstrategien. Weitere vergleichende Studien und standardisierte Berichterstattung seien nötig, um die Pinsicherheit zu optimieren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42989037/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Pin-related complications in robotic-assisted total knee arthroplasty: a systematic review and meta-analysis of 15,874 knees.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42980682",
+   "typ": "studie",
+   "status": "RCT · J Orthop Traumatol",
+   "datum": "2026-11",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Roboterassistierter Totalkniegelenkersatz zeigt bessere frühe funktionelle Ergebnisse im Vergleich zum konventionellen Totalkniegelenkersatz: eine quasi-randomisierte kontrollierte Studie.",
+   "quelle": "Migliorini et al., J Orthop Traumatol 2026 · PMID 42980682",
+   "kurz": "Fazit der Autoren: Der roboterassistierte Totalkniegelenkersatz war mit besseren funktionellen und patientenberichteten Ergebnissen nach einem Jahr verbunden. Der beobachtete Nutzen ist laut den Autoren wahrscheinlich nicht allein auf die Präzision des Roboters zurückzuführen, sondern spiegelt den strukturierten, personalisierten intraoperativen Ablauf wider, den die Roboterassistenz ermöglicht.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42980682/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Robotic-assisted total knee arthroplasty demonstrates superior early functional outcomes compared with conventional total knee arthroplasty: a quasi-randomised controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42968634",
+   "typ": "studie",
+   "status": "RCT · Anaesthesiol Intensive Ther",
+   "datum": "2026-11",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "PENG-Block (Pericapsular Nerve Group) im Vergleich zur chirurgischen Infiltration mit Lokalanästhetikum bei direkter anteriorer totaler Hüftendoprothetik unter Vollnarkose: eine randomisierte Pilotstudie.",
+   "quelle": "Collange et al., Anaesthesiol Intensive Ther 2026 · PMID 42968634",
+   "kurz": "Fazit der Autoren: Bei Patienten mit direkter anteriorer totaler Hüftendoprothetik hat der PENG-Block, eingesetzt als Teil eines multimodalen Analgesiekonzepts, den intravenösen Morphinverbrauch im Aufwachraum im Vergleich zur chirurgischen Lokalinfiltration nicht gesenkt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42968634/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Pericapsular nerve group (PENG) block vs. surgical articular infiltration for direct anterior total hip arthroplasty under general anaesthesia: a randomized pilot trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42966367",
+   "typ": "studie",
+   "status": "Meta-Analyse · Bone Joint J",
+   "datum": "2026-11",
+   "bereich": [
+    "endo",
+    "trauma"
+   ],
+   "titel": "Vergleich der Wirksamkeit und Sicherheit direkter oraler Antikoagulanzien mit niedermolekularem Heparin zur Thromboembolie-Prophylaxe nach totaler Hüftendoprothese: systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Mohammad et al., Bone Joint J 2026 · PMID 42966367",
+   "kurz": "Die Studie vergleicht bei elektiver totaler Hüftendoprothetik niedermolekulares Heparin (LMWH) und direkte orale Antikoagulanzien (DOAC) zur Vorbeugung venöser Thromboembolien. Die Autoren werteten randomisierte kontrollierte Studien aus MEDLINE, Embase und CENTRAL bis 13. Dezember 2025 aus. In 22 randomisierten Studien mit 28.112 Teilnehmenden war das VTE-Risiko in der DOAC-Gruppe niedriger als in der LMWH-Gruppe (OR 0,62; 95 %-KI 0,47 bis 0,82; p = 0,002), vor allem durch weniger tiefe Venenthrombosen (OR 0,60; 95 %-KI 0,42 bis 0,86; p = 0,008). Das Blutungsrisiko war insgesamt in der DOAC-Gruppe höher (OR 1,19; 95 %-KI 1,03 bis 1,38; p = 0,023), bei alleiniger Betrachtung der im Vereinigten Königreich zugelassenen Wirkstoffe und Dosierungen jedoch nicht (OR 1,06; 95 %-KI 0,95 bis 1,18; p = 0,279). Reoperations- und Sterblichkeitsrisiko unterschieden sich nicht zwischen den Gruppen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42966367/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A comparison of the efficacy and safety of direct oral anticoagulants with low molecular weight heparin for venous thromboembolism prophylaxis after total hip arthroplasty : a systematic review and meta-analysis.",
+   "pruefung": 2
   },
   {
    "id": "pm43112129",
@@ -814,6 +1128,241 @@
    "pruefung": 2
   },
   {
+   "id": "pm43015634",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Kontinuierlicher ultraschallgesteuerter Rhomboid-Intercostal-Subserratus-Plane-Block versus thorakaler paravertebraler Block zur Analgesie und respiratorischen Erholung bei Patienten mit multiplen Rippenfrakturen: eine einzentrische randomisierte Studie.",
+   "quelle": "Ahmed El-Tohamy et al., BMC Anesthesiol 2026 · PMID 43015634",
+   "kurz": "Fazit der Autoren: Der kontinuierliche ultraschallgesteuerte RISS-Block bot bei stabilen, spontan atmenden Patienten mit einseitigen multiplen Rippenfrakturen eine Analgesie und eine Erholung der Lungenfunktion nach 24 Stunden, die dem TPVB ähnlich war. RISS bot zudem eine bessere Nadelsichtbarkeit. Eingriffsbedingte Komplikationen traten nur in der TPVB-Gruppe auf, die Studie war jedoch nicht darauf ausgelegt, die vergleichende Sicherheit zu belegen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43015634/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Continuous ultrasound-guided rhomboid intercostal-subserratus plane block versus thoracic paravertebral block for analgesia and respiratory recovery in patients with multiple rib fractures: a single-center randomized trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42978610",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Endocrinol (Lausanne)",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Wirkung verschiedener Osteoporosemedikamente auf das Risiko erneuter Frakturen, die Knochendichte und die funktionelle Erholung nach operativ versorgter Hüftfragilitätsfraktur: systematische Übersichtsarbeit und Netzwerk-Metaanalyse",
+   "quelle": "Tian et al., Front Endocrinol (Lausanne) 2026 · PMID 42978610",
+   "kurz": "Fazit der Autoren: Die Medikamente zeigten ergebnis- und zeitspezifische Wirkmuster, eine konsistente Überlegenheit ließ sich aber nicht belegen. Angesichts der begrenzten und überwiegend niedrig sicheren Evidenz sind die Befunde als kontextuelle Hinweise auf Wirksamkeit zu verstehen und nicht als Behandlungsempfehlungen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42978610/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of different anti-osteoporosis medications on re-fracture risk, bone mineral density, and functional recovery following hip fragility fracture surgery: a systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42963389",
+   "typ": "studie",
+   "status": "RCT · Arch Orthop Trauma Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Geschlossene Reposition bei distalen Radiusfrakturen: manuelle Manipulation vs. Fingerfallenzug – eine prospektive randomisierte kontrollierte klinische Studie",
+   "quelle": "Benedikt et al., Arch Orthop Trauma Surg 2026 · PMID 42963389",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42963389/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Closed reduction in distal radius fractures: manual manipulation vs. finger trap traction-a prospective randomized controlled clinical trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42944804",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Orthop Surg Traumatol",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Geschlossene perkutane Reposition versus Mini-Open-Sinus-tarsi-Zugang zur Fixation dislozierter intraartikulärer Kalkaneusfrakturen: ein systematischer Review und eine Metaanalyse",
+   "quelle": "de Sa et al., Eur J Orthop Surg Traumatol 2026 · PMID 42944804",
+   "kurz": "Es wurde verglichen, welcher von zwei Operationszugängen bei dislozierten intraartikulären Kalkaneusfrakturen besser ist: die geschlossene perkutane Reposition (PR) oder der Mini-Open-Sinus-tarsi-Zugang (STA). Die Autoren werteten eine systematische Literaturrecherche mit acht geeigneten Studien aus, die 837 Patienten umfassten. PR zeigte ein um 53 % geringeres Gesamtkomplikationsrisiko als STA (RR 0,47; 95%-KI 0,27-0,83; p = 0,009), einschließlich Wundkomplikationen. Die AOFAS-Scores waren minimal zugunsten von PR (MD 0,82 Punkte; p = 0,034), wobei die klinische Relevanz dieses Unterschieds laut Autoren fraglich ist. Radiologische Parameter waren vergleichbar, die Kalkaneusbreite blieb mit PR jedoch breiter; PR war zudem mit kürzeren Zeiten bis zur Operation, kürzeren Krankenhausaufenthalten und kürzeren Operationszeiten assoziiert, bei hoher Heterogenität der gepoolten Ergebnisse.",
+   "praxis": "PR zeigt bei der Fixation weniger komplexer dislozierter intraartikulärer Kalkaneusfrakturen niedrigere Komplikationsraten bei vergleichbaren funktionellen und radiologischen Ergebnissen als STA und kann für diese Frakturformen laut den Autoren eine akzeptable Fixationsstrategie gegenüber STA sein.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42944804/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Closed percutaneous reduction versus mini-open sinus tarsi approach for fixation of displaced intra-articular calcaneal fractures: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42937536",
+   "typ": "studie",
+   "status": "RCT · Radiology",
+   "datum": "2026-10",
+   "bereich": [
+    "ws",
+    "alter",
+    "trauma"
+   ],
+   "titel": "Automatisierte opportunistische Knochendichtemessung bei Niedrigdosis-CT-Lungenkrebsscreening: Inzidente Wirbelfrakturen und Mortalität",
+   "quelle": "Löffler et al., Radiology 2026 · PMID 42937536",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42937536/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Automated Opportunistic Bone Mineral Density Assessment at Low-Dose CT Lung Cancer Screening: Incident Vertebral Fractures and Mortality.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42849244",
+   "typ": "studie",
+   "status": "RCT · Injury",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Radiologische Beurteilung der Mittelhandknochenverkürzung nach konservativer und operativer Behandlung spiraliger und schräger Mittelhandschaftfrakturen",
+   "quelle": "Stalberg Ostwald et al., Injury 2026 · PMID 42849244",
+   "kurz": "Fazit der Autoren: Nach konservativer Behandlung verschobener spiraliger oder schräger Mittelhandschaftfrakturen ist eine Verkürzung des Mittelhandknochens zu erwarten. Die Messmethode SH-Abs liefert reproduzierbare Ergebnisse und könnte Vergleiche zwischen Studien erleichtern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42849244/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Radiographic assessment of metacarpal shortening after nonoperative and operative treatment of spiral and oblique metacarpal shaft fractures.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42934566",
+   "typ": "studie",
+   "status": "RCT · BMC Geriatr",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Einfluss von Mangelernährung und proteinangereicherter oraler Ernährung auf die frühe Erholung nach Fragilitätsfrakturen bei älteren Erwachsenen: die NuTra-Studie.",
+   "quelle": "Vogel et al., BMC Geriatr 2026 · PMID 42934566",
+   "kurz": "Untersucht wurde, ob eine proteinangereicherte Kost während des akuten Krankenhausaufenthalts bei älteren Patienten mit Fragilitätsfrakturen und Ernährungsrisiko die Erholung beeinflusst. Es handelt sich um eine randomisierte kontrollierte Studie an einem Zentrum mit 218 Patienten ab 70 Jahren. 100 Patienten (45,9 %) hatten ein Ernährungsrisiko und wurden randomisiert (A: n = 46 mit proteinangereicherter Kost; B: n = 54 mit Standardkost). 118 Patienten (54,1 %) ohne Ernährungsrisiko dienten als Referenzgruppe C. Medizinische Komplikationen traten bei 45,0 % der Patienten auf, ohne signifikante Unterschiede zwischen den Gruppen. Patienten mit Ernährungsrisiko benötigten häufiger eine institutionelle Versorgung als die Referenzgruppe. In der multivariablen Analyse war nur ein höherer altersadjustierter CCI unabhängig mit dem Entlassungsort assoziiert, nicht die Ernährungsintervention.",
+   "praxis": "Ein Ernährungsrisiko war in dieser Kohorte eng mit Gebrechlichkeit und Multimorbidität verbunden. Eine proteinangereicherte Kost während des akuten Krankenhausaufenthalts führte jedoch nicht zu messbaren kurzfristigen Vorteilen bei Komplikationen, funktioneller Mobilität, Verweildauer oder Entlassungsort. Das Ernährungsrisiko sollte im Kontext der allgemeinen Vulnerabilität betrachtet werden, und die Ernährungsversorgung muss womöglich in längerfristige Rehabilitationsstrategien über die akute stationäre Phase hinaus eingebettet werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42934566/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of malnutrition and protein-enriched oral nutrition on early recovery after fragility fractures in older adults: the NuTra trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42958196",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-10",
+   "bereich": [
+    "endo",
+    "knie"
+   ],
+   "titel": "Übungsbasierte Rehabilitationsinterventionen bei Kinesiophobie nach Totalendoprothese des Knies: systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Wen et al., BMC Musculoskelet Disord 2026 · PMID 42958196",
+   "kurz": "Es wurde untersucht, ob übungsbasierte Rehabilitation die Kinesiophobie (Angst vor Bewegung) nach Knie-Totalendoprothese stärker verringert als die übliche postoperative Rehabilitation. Die Metaanalyse umfasste 11 randomisierte kontrollierte Studien mit insgesamt 1.096 Teilnehmenden. Übungsbasierte Rehabilitation ging mit einer Verringerung der Kinesiophobie einher (SMD = -1,22; 95%-KI [-1,72; -0,72]; I² = 93%; geringe Sicherheit der Evidenz) sowie mit einer Verbesserung der Kniefunktion (SMD = 1,19; 95%-KI [0,67; 1,71]; I² = 93%; geringe Sicherheit der Evidenz). Für Schmerzen war die Schätzung nicht interpretierbar und nicht robust: Nach Ausschluss der einen akuten Studie im Krankenhaus schloss das Konfidenzintervall die Null ein (SMD = -1,09; 95%-KI [-2,28; 0,09]).",
+   "praxis": "Die Evidenz geringer Sicherheit deutet darauf hin, dass übungsbasierte Rehabilitation mit einer Verringerung der Kinesiophobie bis 4 Wochen und einer interpretierbaren Verbesserung der Kniefunktion nach 12 Wochen nach Knie-TEP einhergehen kann. Die Schätzungen für ≤ 4 Wochen und ≥ 24 Wochen (funktionelle Untergruppen) waren wegen extremer Heterogenität nicht interpretierbar, und das frühe Schmerzsignal war möglich, aber nicht robust. Die Effektgrößen sind wegen erheblicher Heterogenität, eines Verzerrungsrisikos und der Empfindlichkeit gegenüber einzelnen Ausreißerstudien mit Vorsicht zu interpretieren. Gut konzipierte, multizentrische RCTs mit strenger Verblindung und standardisierten Protokollen werden dringend benötigt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42958196/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Exercise-based rehabilitation interventions for kinesiophobia after total knee arthroplasty: a systematic review and meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42944926",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Orthop Surg Traumatol",
+   "datum": "2026-10",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Wirksamkeit und Sicherheit von topischer versus intravenöser Tranexamsäure bei primärem Totalknieersatz: ein systematischer Review und eine Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Yazar et al., Eur J Orthop Surg Traumatol 2026 · PMID 42944926",
+   "kurz": "Fazit der Autoren: Bei primärem Totalknieersatz wurde kein eindeutiger Unterschied zwischen topischer und intravenöser Tranexamsäure hinsichtlich Blutersparnis, Drainagevolumen und Transfusionsraten festgestellt, wobei erhebliche Unsicherheit besteht, insbesondere bei Sicherheits- und thromboembolischen Ergebnissen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42944926/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy and safety of topical versus intravenous tranexamic acid in primary total knee arthroplasty: a systematic review and meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42942561",
+   "typ": "studie",
+   "status": "Meta-Analyse · Medicina (Kaunas)",
+   "datum": "2026-10",
+   "bereich": [
+    "endo",
+    "knie",
+    "trauma"
+   ],
+   "titel": "Thromboprophylaxe mit Aspirin im Vergleich zu Antikoagulanzien nach Hüft- oder Knieendoprothese: Eine aktualisierte systematische Übersicht und Meta-Analyse randomisierter kontrollierter Studien",
+   "quelle": "Al Chalabi et al., Medicina (Kaunas) 2026 · PMID 42942561",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42942561/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Aspirin-Based Thromboprophylaxis Versus Anticoagulant Regimens After Total Hip or Knee Arthroplasty: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42934605",
+   "typ": "studie",
+   "status": "RCT · BMC Musculoskelet Disord",
+   "datum": "2026-10",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Klinische Ergebnisse und isokinetische Leistungsfähigkeit im mittelfristigen Verlauf nach primärer Knie-Totalendoprothese im Rahmen eines modifizierten ERAS-Protokolls: eine einfach verblindete randomisierte kontrollierte Studie.",
+   "quelle": "Schiegl et al., BMC Musculoskelet Disord 2026 · PMID 42934605",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42934605/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Mid-term clinical outcomes and isokinetic performance after primary total knee arthroplasty within a modified ERAS protocol: a single-blinded randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42930559",
+   "typ": "studie",
+   "status": "Meta-Analyse · Med Sci (Basel)",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma",
+    "endo"
+   ],
+   "titel": "Kopferhaltende Implantation von porösem Tantal bei Osteonekrose des Femurkopfes: Eine systematische Übersichtsarbeit und Metaanalyse zu Konversion zur Totalendoprothese, radiologischer Progression und Versagensmustern",
+   "quelle": "Poboży et al., Med Sci (Basel) 2026 · PMID 42930559",
+   "kurz": "Fazit der Autoren: Ungefähr jede fünfte Hüfte wird arthroplastisch versorgt, und radiologische Verschlechterungen sind häufiger. Die Streuung hängt möglicherweise davon ab, ob ein Substrat für die Reparatur bereitgestellt wurde, nicht von Region oder Implantat. Diese Assoziation ist nach Angaben der Autoren fragil und wird nur als Hypothese angeboten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42930559/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Femoral Head-Preserving Porous Tantalum Implantation for Osteonecrosis of the Femoral Head: A Systematic Review and Meta-Analysis of Conversion to Total Hip Arthroplasty, Radiographic Progression, and Modes of Failure.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43091336",
    "typ": "studie",
    "status": "Meta-Analyse · Med Sci (Basel)",
@@ -1241,6 +1790,65 @@
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42842952",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Clin Densitom",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Diskordanz der T-Scores von Lendenwirbelsäule und Hüfte bei atypischer Femurfraktur: Eine explorative systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Lim et al., J Clin Densitom 2026 · PMID 42842952",
+   "kurz": "Es wurde untersucht, ob eine Diskordanz der T-Scores von Lendenwirbelsäule und Hüfte, gemessen mittels Dual-Energy-X-ray-Absorptiometrie, bei Patienten mit atypischer Femurfraktur häufiger vorkommt als bei Kontrollen. Eingeschlossen wurden drei retrospektive Fall-Kontroll-Studien aus Korea mit insgesamt 160 Fällen mit atypischer Femurfraktur und 513 Kontrollen. Eine Diskordanz trat bei 64,4 % (103/160) der Fälle und bei 33,1 % (170/513) der Kontrollen auf. Die gepoolte Odds Ratio betrug 4,16 (95 %-KI 2,30 bis 7,52; I² 56,9 %). Das Muster mit niedrigem Lendenwirbelsäulen-T-Score zeigte eine stärkere Anreicherung bei Fällen (Odds Ratio 7,76; 95 %-KI 1,70 bis 35,51; I² 86,8 %). Die GRADE-Sicherheit der Evidenz wurde als sehr niedrig eingestuft.",
+   "praxis": "Über drei koreanische Studien mit nicht gleichwertigen Diskordanzdefinitionen und heterogenen Vergleichsgruppen hinweg war die Diskordanz der T-Scores von Lendenwirbelsäule und Hüfte bei Fällen mit atypischer Femurfraktur häufiger. Diese explorative, hypothesengenerierende Assoziation sollte nicht als diagnostischer Schwellenwert oder als Vorhersage auf individueller Ebene interpretiert werden. Da die atypische Femurfraktur selten ist und die Fall-Kontroll-Stichprobe nicht die Populationsprävalenz widerspiegelt, lassen sich aus den Odds Ratios keine validen positiven oder negativen prädiktiven Werte ableiten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42842952/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Lumbar spine-hip T-score discordance in atypical femoral fracture: An exploratory systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42790179",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Surg Res",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Prädiktoren für pulmonale Komplikationen nach Rippenfrakturen: Systematische Übersichtsarbeit und Metaanalysen",
+   "quelle": "Turyakira et al., J Surg Res 2026 · PMID 42790179",
+   "kurz": "Ziel war es, multivariabel adjustierte Prädiktoren für pulmonale Komplikationen nach Rippenfrakturen zu identifizieren und zu quantifizieren. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalysen; die Fallzahl umfasst 12 eingeschlossene Studien mit insgesamt 72.380 Patienten aus neun Ländern. Displatzierte Rippenfrakturen waren mit dem höchsten Risiko assoziiert (gepoolte adjustierte OR 3,32; 95%-KI 1,78 bis 6,19). Eine explorative Schätzung zur Frakturlast ergab etwa das Doppelte (OR 2,10; 95%-KI 1,20 bis 3,67), wobei die Schwellenwerte zwischen den Studien unterschiedlich definiert waren. Männliches Geschlecht war ebenfalls unabhängig assoziiert (OR 2,02; 95%-KI 1,17 bis 3,48). Narrativ genannt wurden weitere Risikofaktoren wie Alter ≥65 Jahre und COPD.",
+   "praxis": "Displatzierte Rippenfrakturen, männliches Geschlecht und eine höhere Frakturlast waren in den adjustierten gepoolten Analysen mit pulmonalen Komplikationen assoziiert. Die Schätzung zur Frakturlast sollte als explorativ betrachtet werden, da Schwellenwerte und Outcome-Definitionen zwischen den Studien variierten. Alter und chronische Lungenerkrankungen helfen, ein Hochrisikoprofil näher zu beschreiben. Die Befunde können Entscheidungen zu Triage, Analgesie, Monitoring und operativer Stabilisierung informieren, prospektive Studien mit standardisierten Outcome-Definitionen und validierten Vorhersagemodellen sind jedoch noch nötig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42790179/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Predictors of Pulmonary Complications After Rib Fractures: Systematic Review and Meta-Analyses.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43009893",
+   "typ": "studie",
+   "status": "RCT · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Frühe klinische Ergebnisse und Lernkurvenstudie der roboterassistierten präzisen Osteotomie bei der Totalendoprothese des Kniegelenks im Kontext von Enhanced Recovery After Surgery",
+   "quelle": "Wang et al., BMC Musculoskelet Disord 2026 · PMID 43009893",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die HURWA-roboterassistierte TKA mit einer Lernkurven-Fixierung bei etwa 22 Patienten eine gute Rekonstruktion der unteren Extremitätsachse und eine präzise Implantation der Prothese ermöglicht und dass sie ein sicheres und wirksames Operationsverfahren zur Behandlung der Kniearthrose ist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43009893/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Early clinical outcomes and learning curve study of robot-assisted precision osteotomy in total knee arthroplasty in the context of enhanced recovery after surgery.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42803811",
@@ -1691,6 +2299,161 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42958303",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-08",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Verringert die minimalinvasive Plattenosteosynthese die Verletzung des supraklavikulären Nervs im Vergleich zur nervenschonenden offenen Plattenosteosynthese bei Schlüsselbeinfrakturen? Eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Chou et al., J Orthop Surg Res 2026 · PMID 42958303",
+   "kurz": "Die minimalinvasive Plattenosteosynthese (MIPO) wird zunehmend bei Schaftfrakturen des Schlüsselbeins eingesetzt. Untersucht wurde, ob sie gegenüber der nervenschonenden offenen Reposition und internen Fixation (ORIF) einen zusätzlichen Nutzen bringt; dazu wurden 10 Studien mit 500 Patienten (3 randomisierte kontrollierte Studien und 7 retrospektive Studien) ausgewertet. Sensibilitätsstörungen im Versorgungsgebiet des supraklavikulären Nervs traten bei MIPO seltener auf als bei der nervenschonenden ORIF (RR 0,34; 95%-KI 0,23 bis 0,50), ohne beobachtete Heterogenität. Dieses Ergebnis zeigte sich auch in den Subgruppenanalysen, einschließlich der randomisierten Studien.",
+   "praxis": "MIPO ist mit einer geringeren Häufigkeit von Sensibilitätsstörungen im Versorgungsgebiet des supraklavikulären Nervs verbunden als die nervenschonende ORIF. Dieser Vorteil scheint über verschiedene chirurgische Techniken hinweg konsistent zu sein.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42958303/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Does minimally invasive plating reduce supraclavicular nerve injury compared with nerve-preserving open plating in clavicle fractures? A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42622994",
+   "typ": "studie",
+   "status": "RCT · Eur Geriatr Med",
+   "datum": "2026-08",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Integrierte Rehabilitation und ambulante Erholung bei älteren Erwachsenen mit Hüftfraktur in Abhängigkeit von Muskelkraft und Sarkopenie-Status: eine Sekundäranalyse einer randomisierten kontrollierten Studie",
+   "quelle": "Lim et al., Eur Geriatr Med 2026 · PMID 42622994",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42622994/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Integrated rehabilitation and ambulatory recovery in older adults with hip fracture according to muscle strength and sarcopenia status: a secondary analysis of a randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42545251",
+   "typ": "studie",
+   "status": "RCT · Minerva Med",
+   "datum": "2026-08",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Eine randomisierte, doppelblinde, kontrollierte Phase-III-Studie zur Untersuchung von Wirksamkeit und Sicherheit einer festen Kombination aus intramuskulärem Diclofenac 75 mg + Thiocolchicosid 4 mg im Vergleich zu Diclofenac 75 mg als Monotherapie und Placebo bei der Behandlung akuter Kreuzschmerzen.",
+   "quelle": "Costantino et al., Minerva Med 2026 · PMID 42545251",
+   "kurz": "Fazit der Autoren: Die intramuskuläre Fixkombination aus Diclofenac und Thiocolchicosid war signifikant wirksamer als Diclofenac allein und Placebo bei der Schmerzlinderung und der Verbesserung der Beweglichkeit bei Patienten mit akuten, mäßig bis stark ausgeprägten Kreuzschmerzen und wurde gut vertragen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42545251/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A phase III, randomized, double blind, controlled trial to evaluate the efficacy and safety of a fixed combination of intramuscular diclofenac 75 mg + thiocolchicoside 4 mg, compared to diclofenac 75 mg monotherapy and placebo, in the treatment of acute low back pain.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43046211",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-08",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Funktionelle Ausrichtung versus mechanische Ausrichtung bei der Knietotalendoprothese: eine Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Gao et al., BMC Musculoskelet Disord 2026 · PMID 43046211",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43046211/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Functional alignment versus mechanical alignment in total knee arthroplasty: a meta-analysis of randomized controlled trials.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43015703",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-08",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Wirksamkeit und Sicherheit einer kombinierten intravenösen und topischen Tranexamsäure-Gabe bei primärer Hüftendoprothetik: eine Meta-Analyse und systematische Übersicht randomisierter kontrollierter Studien",
+   "quelle": "Liu et al., BMC Musculoskelet Disord 2026 · PMID 43015703",
+   "kurz": "Fazit der Autoren: Die kombinierte intravenöse und topische Gabe von TXA ist bei primärer Hüftendoprothetik wirksam und reduziert Blutverlust und Transfusionsbedarf im Vergleich zu jeder der beiden Gaben allein. Der mögliche Einfluss der topischen Dosis (unter 2 g vs. 2 g oder mehr) ist eine explorative Beobachtung, die in künftigen Studien zum Dosisvergleich bestätigt werden muss. In den verfügbaren RCTs wurde kein erhöhtes thromboembolisches Signal festgestellt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43015703/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy and safety of combined intravenous and topical tranexamic acid in primary total hip arthroplasty: a meta‑analysis and systematic review of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43004260",
+   "typ": "studie",
+   "status": "RCT · BMC Geriatr",
+   "datum": "2026-08",
+   "bereich": [
+    "alter",
+    "knie"
+   ],
+   "titel": "Auswirkungen einer opioidfreien intraoperativen Anästhesie im Vergleich zu einer opioidbasierten Anästhesie auf die postoperative Immunfunktion bei älteren Patienten mit totalem Kniegelenkersatz: eine einzentrische, prospektive, randomisierte kontrollierte Studie.",
+   "quelle": "Ni et al., BMC Geriatr 2026 · PMID 43004260",
+   "kurz": "Fazit der Autoren: Bei älteren Patienten mit einseitigem totalem Kniegelenkersatz war die intraoperative, esketaminbasierte opioidfreie Anästhesie mit einem geringeren Rückgang der NK-Zell-Anteile, einer besseren frühen Analgesie und einer verbesserten kurzfristigen Schlafqualität verbunden als die opioidbasierte Anästhesie. Die Ergebnisse beschränken sich auf den Vergleich der intraoperativen Strategien und lassen sich nicht auf ein gesamtes perioperatives opioidfreies Management übertragen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43004260/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of opioid-free intraoperative anesthesia versus opioid-based anesthesia on postoperative immune function in elderly patients undergoing total knee arthroplasty: a single-center, prospective, randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42989371",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-08",
+   "bereich": [
+    "infekt",
+    "endo"
+   ],
+   "titel": "Reinfektionsraten nach Débridement, Antibiotika und Implantaterhalt (DAIR), einzeitiger und zweizeitiger Revision bei fungaler periprothetischer Gelenkinfektion nach Hüft- und Knieendoprothetik: Metaanalyse und systematische Übersichtsarbeit",
+   "quelle": "Liu et al., J Orthop Surg Res 2026 · PMID 42989371",
+   "kurz": "Verglichen werden Reinfektionsraten nach DAIR, einzeitiger Revision und zweizeitiger Revision bei fungaler periprothetischer Gelenkinfektion nach Hüft- oder Knieendoprothese. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse. Die gepoolten Reinfektionsraten betrugen nach DAIR 93 % (95 %-KI: 80 %-100 %), nach einzeitiger Revision 28 % (95 %-KI: 12 %-48 %) und nach zweizeitiger Revision 25 % (95 %-KI: 13 %-39 %). Zwischen Hüft- und Knieinfektionen zeigte sich in den Subgruppenanalysen kein signifikanter Unterschied.",
+   "praxis": "DAIR war als alleinige Strategie zum Implantaterhalt mit einer hohen Reinfektionsrate verbunden. Die Evidenz für die einzeitige Revision bleibt begrenzt, und die aktuellen Daten reichen nicht aus, um deren Gleichwertigkeit oder Überlegenheit gegenüber der zweizeitigen Revision zu belegen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42989371/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Reinfection rates after debridement, antibiotics, and implant retention, one-stage and two-stage revision for fungal periprosthetic joint infection following total hip and knee arthroplasty: a meta-analysis and systematic review.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42977959",
+   "typ": "studie",
+   "status": "RCT · BMC Musculoskelet Disord",
+   "datum": "2026-08",
+   "bereich": [
+    "endo",
+    "alter"
+   ],
+   "titel": "Wirksamkeit von Übungstherapie mit Echtzeit-Feedback bei Patienten nach Totalendoprothese des Hüftgelenks: eine randomisierte kontrollierte Cluster-Pilotstudie",
+   "quelle": "Widhalm et al., BMC Musculoskelet Disord 2026 · PMID 42977959",
+   "kurz": "Verglichen wurde die häusliche Übung mit Echtzeit-Feedback gegenüber der üblichen schriftlichen Anleitung bei Patienten nach einseitiger Hüft-Totalendoprothese. Es handelte sich um eine randomisierte kontrollierte Cluster-Pilotstudie mit zwei parallelen Gruppen. Von 22 eingeschlossenen Patienten (Alter 52 bis 73 Jahre, Mittelwert 62,9) schlossen 21 die Intervention ab, 19 wurden nach sechs Monaten untersucht. Für die primären Endpunkte (frontale Knie-, Becken- und Rumpfbeweglichkeit beim ebenen Gehen) sowie für Harris Hip Score, SF-12 und IPAQ-Kurzform fanden sich keine statistisch signifikanten Unterschiede. Beide Gruppen verbesserten sich in Gehgeschwindigkeit, Kadenz, Schrittlänge, isometrischer Kniebeugekraft der operierten Seite, SF-12-Körperdomäne und Harris Hip Score.",
+   "praxis": "Übung zu Hause mit Echtzeit-Feedback nach Hüft-TEP unterschied sich in der Verbesserung von Funktion und Lebensqualität nicht von den üblicherweise verwendeten schriftlichen Anleitungen. Patienten in der Feedback-Gruppe berichteten jedoch über größere Motivation und Selbstvertrauen bei der Übungsausführung, was sich nicht in der erfassten Anzahl der Übungseinheiten zu Hause widerspiegelte.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42977959/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of real-time feedback exercise therapy in patients following total hip arthroplasty: a pilot cluster-randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43106620",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Musculoskelet Disord",
@@ -1961,6 +2724,62 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Higher anticholinergic burden is associated with increased medium- and long-term mortality following hip fracture: A systematic review and meta-analysis.",
    "pruefung": 2
+  },
+  {
+   "id": "pm42947221",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-07",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Arthroscopic versus open reduction and internal fixation for tibial plateau fractures: a meta-analysis.",
+   "quelle": "Lai et al., J Orthop Surg Res 2026 · PMID 42947221",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42947221/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm42907799",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-07",
+   "bereich": [
+    "alter",
+    "trauma"
+   ],
+   "titel": "Assoziation des rs3736228-Polymorphismus im LRP5-Gen mit Knochenbrüchen und Osteoporose: ein systematischer Review und eine aktualisierte Metaanalyse",
+   "quelle": "Zhang et al., BMC Musculoskelet Disord 2026 · PMID 42907799",
+   "kurz": "Die Autoren untersuchten, ob der LRP5-Polymorphismus rs3736228 mit Osteoporose und Frakturrisiko zusammenhängt, und prüften dabei Untergruppen nach Geschlecht, Menopausenstatus und Ethnie. Es handelt sich um einen systematischen Review mit Metaanalyse nach PRISMA-Leitlinien, in der Ffallzahl wurden 14 Studien mit 16 Vergleichen, 1.549 Patienten und 3.345 Kontrollpersonen eingeschlossen. Insgesamt war der Polymorphismus mit einem erhöhten Risiko für Osteoporose und Frakturen assoziiert, im allelischen Modell mit OR=1,17 (95%-KI 1,04-1,31). In Untergruppen war die Assoziation bei Männern im allelischen Modell (OR=1,59) und bei Frauen im homozygoten Modell (OR=1,50) erhöht. In einer hospitalbasierten Untergruppe fanden sich keine signifikanten Assoziationen.",
+   "praxis": "Die Autoren schließen, dass der LRP5-Polymorphismus rs3736228 signifikant mit Osteoporose- und Frakturrisiko assoziiert ist, übereinstimmend mit GWAS-Befunden. Die Assoziationen erschienen bei Männern und prämenopausalen Frauen weniger robust; diese Untergruppenbefunde sollen wegen begrenzter Fallzahlen mit Vorsicht interpretiert werden. Weitere große, prospektive Studien seien nötig, um die untergruppenspezifischen Schätzwerte zu validieren und ihren Nutzen für die klinische Risikostratifizierung zu prüfen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42907799/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of rs3736228 polymorphism in LRP5 gene with bone fracture and osteoporosis: a systematic review and updated meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42535286",
+   "typ": "studie",
+   "status": "RCT · J Am Geriatr Soc",
+   "datum": "2026-07",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Verteilungsbreite der Erythrozyten (RDW) ist mit funktionellen Ergebnissen nach einer Operation wegen Hüftfraktur assoziiert",
+   "quelle": "Kositsawat et al., J Am Geriatr Soc 2026 · PMID 42535286",
+   "kurz": "Untersucht wurde, ob die Verteilungsbreite der Erythrozyten (RDW) als Biomarker die muskuloskelettalen Ergebnisse nach einer Hüftfraktur-Operation vorhersagt. Die Auswertung betrifft 105 Frauen ab 65 Jahren aus der randomisierten Studie STEP-HI, in der supervidiertes Training mit oder ohne topisches Testosteron-Gel verglichen wurde. Nur in der Gruppe mit Training und Testosteron zeigte sich eine inverse Assoziation zwischen RDW und der SPPB-Leistung zu Baseline, nach 3 und nach 6 Monaten. Zusätzlich bestand eine inverse Assoziation zwischen RDW und der 1-RM-Beinpresskraft nach 3 und nach 6 Monaten.",
+   "praxis": "Die Autoren schließen, dass eine niedrigere RDW mit einem größeren funktionellen Nutzen aus der Kombination von supervidiertem Training und Testosteronbehandlung nach einer Hüftfraktur-Operation verbunden sein kann. Die Ergebnisse stützen das Konzept der Precision Gerontology, das auf eine gezieltere Berücksichtigung der interindividuellen Heterogenität setzt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42535286/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Red Blood Cell Distribution Width Is Associated With Functional Outcomes Following Surgery for Hip Fracture.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42398386",
