@@ -1,86 +1,47 @@
 {
  "version": 1,
- "generated": "2026-12-06T04:21:16.932Z",
+ "generated": "2026-12-07T04:35:01.466Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-06T04:15:52.411Z",
+  "lauf": "2026-12-07T04:34:21.898Z",
   "ki": "Claude",
-  "versucht": 39,
-  "kurzOk": 30,
+  "versucht": 5,
+  "kurzOk": 5,
   "irrelevant": 0,
-  "nachgeholt": 0,
+  "nachgeholt": 2,
   "gruende": {
-   "Zahl nicht in der Quelle": 8,
-   "Gegenprüfung: nicht belegt": 150,
-   "zu lang": 15,
-   "nichts eindeutig belegt – nur Titel": 7,
-   "Gegenprüfung nicht möglich": 2
+   "Gegenprüfung: nicht belegt": 23,
+   "Empfehlung, die nicht in der Quelle steht": 2,
+   "Zahl nicht in der Quelle": 2,
+   "zu lang": 1
   },
-  "beispiele": [
-   {
-    "pmid": "43009171",
-    "nichtBelegt": [
-     "Es wurde untersucht, ob eine app-basierte kognitive Verhaltenstherapie (KVT) anhaltende Schmerzen nach der operativen Versorgung einer Extremitätenfraktur verringert.",
-     "Die Studie war eine randomisierte kontrollierte Studie mit 1009 Erwachsenen aus 11 Kliniken in den USA und Kanada.",
-     "Die Wahrscheinlichkeit, nach 365 Tagen ohne Einschränkungen zu Freizeitaktivitäten zurückzukehren, lag in der Interventionsgruppe bei 29,0 % und in der Kontrollgruppe bei 22,4 % (Hazard Ratio 1,33, 95-%-KI 1,00 bis 1,77)."
-    ]
-   },
-   {
-    "pmid": "42963389",
-    "nichtBelegt": [
-     "Radiologisch erreichte weder der Fingerfallenzug noch die manuelle Reposition eine ausreichende Reposition; der mediane dorsale Kippwinkel lag nach einem Jahr bei -16 bis -18°, und keine der Methoden war überlegen.",
-     "Als Komplikationen wurden unter anderem je ein CRPS in den Gruppen, ein sekundäres Karpaltunnelsyndrom nach FTT sowie eine Hautläsion nach manueller Reposition genannt.",
-     "Die manuelle Reposition unter Hämatomblock zeigte keinen Nutzen."
-    ]
-   },
-   {
-    "pmid": "42937536",
-    "nichtBelegt": [
-     "Die Studie untersuchte, ob die automatisch aus Niedrigdosis-CT gemessene volumetrische Knochendichte (vBMD) der Brust- und Lendenwirbelsäule Wirbelfrakturen vorhersagt und mit der Sterblichkeit zusammenhängt.",
-     "Es handelt sich um eine Sekundäranalyse der CT-Gruppe der National Lung Screening Trial (RCT) mit 21 856 Teilnehmern im Alter von 55 bis 74 Jahren, die stark geraucht hatten (≥30 Packungsjahre).",
-     "Die 2-Jahres-Inzidenz von Wirbelfrakturen betrug 0,9 % bei normaler Knochendichte, 2,0 % bei niedriger Knochenmasse (adjustiertes relatives Risiko 2,07) und 5,9 % bei Osteoporose (adjustiertes relatives Risiko 3,40)."
-    ]
-   },
-   {
-    "pmid": "42622994",
-    "nichtBelegt": [
-     "Es wurde untersucht, ob der funktionelle Nutzen der integrierten Rehabilitation FIRM gegenüber der konventionellen Rehabilitation von Sarkopenie-Status und Handkraft (HGS) abhängt.",
-     "In stratifizierten Analysen zeigte sich tendenziell eine stärkere funktionelle Verbesserung unter FIRM, besonders bei Teilnehmenden mit niedriger Handkraft und in geringerem Maße bei Sarkopenie.",
-     "Die integrierte Rehabilitation könnte gegenüber der konventionellen Rehabilitation größeren funktionellen Nutzen bei älteren Menschen mit Hüftfraktur bieten, insbesondere bei Personen mit geringer Muskelkraft."
-    ]
-   },
-   {
-    "pmid": "43046211",
-    "nichtBelegt": [
-     "Die Metaanalyse untersucht, ob die personalisierte funktionelle Ausrichtung (FA) bei der Knietotalendoprothese klinisch wirksamer ist als die mechanische Ausrichtung (MA).",
-     "Eingeschlossen wurden vier randomisierte kontrollierte Studien; die Fallzahl wird im Abstract nicht genannt.",
-     "Der Forgotten Joint Score (FJS) war in der FA-Gruppe statistisch signifikant höher, der Unterschied erreichte jedoch nicht die zuvor berichteten Schwellenwerte für eine klinisch relevante Veränderung."
-    ]
-   },
-   {
-    "pmid": "42942561",
-    "nichtBelegt": [
-     "Die Autoren untersuchten, ob eine Thromboseprophylaxe mit Aspirin gegenüber Antikoagulanzien nach totalem Hüft- oder Kniegelenkersatz wirksam und sicher ist.",
-     "Eingeschlossen wurden randomisierte kontrollierte Studien mit insgesamt 21.265 Teilnehmern.",
-     "Unter Aspirin traten symptomatische tiefe Venenthrombosen (RR 1,79; 95%-KI 1,35 bis 2,38), symptomatische venöse Thromboembolien (RR 1,70; 95%-KI 1,33 bis 2,18), Lungenembolien (RR 1,89; 95%-KI 1,33 bis 2,68) und distale tiefe Venenthrombosen (RR 1,47; 95%-KI 1,06 bis 2,06) häufiger auf."
-    ]
-   },
-   {
-    "pmid": "42934605",
-    "nichtBelegt": [
-     "Es wurde untersucht, ob ein modifiziertes ERAS-Protokoll die mittelfristige Erholung der Kniemuskelkraft nach primärer Knie-TEP verbessert, und es wurden die zugehörigen klinischen Ergebnisse verglichen.",
-     "Am 5. postoperativen Tag zeigte die ERAS-Gruppe eine signifikant höhere isokinetische Muskelkraft und eine verbesserte aktive Kniebeugung (p < 0,05).",
-     "Diese frühen Unterschiede nahmen im Verlauf ab; zu 3, 6 und 12 Monaten gab es keine signifikanten Unterschiede zwischen den Gruppen."
-    ]
-   }
-  ],
-  "zweiterVersuch": 27,
-  "nurFazit": 15
+  "beispiele": [],
+  "zweiterVersuch": 5,
+  "nurFazit": 4
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43142325",
+   "typ": "leitlinie",
+   "status": "Leitlinie · J Am Coll Radiol",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "ACR Appropriateness Criteria® Verzögerte Frakturheilung",
+   "quelle": "Expert Panel on Musculoskeletal Imaging et al., J Am Coll Radiol 2026 · PMID 43142325",
+   "kurz": "Fazit der Autoren: Für eine genaue Diagnose sollte eine Kombination aus zeitbasierten, klinischen und bildgebenden Kriterien verwendet werden. Die Autoren nennen dabei ausdrücklich, dass bei fehlender oder unklarer Literatur Expertenmeinungen die wichtigste verfügbare Evidenzquelle sein können.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43142325/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "ACR Appropriateness Criteria® Delayed Fracture Healing.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43122942",
    "typ": "studie",
@@ -400,15 +361,19 @@
    "status": "RCT · J Robot Surg",
    "datum": "2026-11",
    "bereich": [
+    "knie",
     "endo"
    ],
-   "titel": "Cruciate-retaining versus condylar-stabilized reconstruction strategies in robotic-arm assisted total knee arthroplasty: a prospective, double-blinded, randomized controlled trial.",
+   "titel": "Erhalt versus Opferung des hinteren Kreuzbands bei robotergestützter Knie-Totalendoprothese: eine prospektive, doppelt verblindete, randomisierte kontrollierte Studie (Titel sinngemäß: Kreuzband-erhaltende versus kondylär-stabilisierte Rekonstruktionsstrategien bei robotergestützter Knie-TEP)",
    "quelle": "Vecham et al., J Robot Surg 2026 · PMID 43069407",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: Der Erhalt des hinteren Kreuzbands führte zu kleinen, zahlenmäßig höheren Werten nach 12 Monaten, ohne dass im primären ITT-Modell ein klarer KSS-Unterschied erkennbar war; die KSS-Aussage war empfindlich gegenüber zusätzlicher Kovariatenbereinigung. Gleichwertigkeit, gleichwertige Sicherheit und Ergebnisse bei abgeschwächtem hinterem Kreuzband wurden nicht nachgewiesen.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43069407/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cruciate-retaining versus condylar-stabilized reconstruction strategies in robotic-arm assisted total knee arthroplasty: a prospective, double-blinded, randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43024311",
@@ -1792,6 +1757,26 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42749954",
+   "typ": "studie",
+   "status": "Meta-Analyse · Emerg Radiol",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "kinder"
+   ],
+   "titel": "Diagnostische Genauigkeit von Deep-Learning-Modellen zur Erkennung von Frakturen des Handgelenks und des distalen Unterarms bei Kindern: Eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Sharifi Razavi et al., Emerg Radiol 2026 · PMID 42749954",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Deep-Learning-Modelle eine hohe diagnostische Leistung zur Erkennung von Frakturen des Handgelenks und distalen Unterarms bei Kindern zeigen, mit besonderem Potenzial als Entscheidungshilfe zum Ausschluss einer Fraktur. Die diagnostische Leistung variierte nach Bildgebungsverfahren und Modelltyp: Ultraschall-basierte Modelle zeigten eine höhere Spezifität, kommerziell verfügbare Modelle eine höhere Sensitivität. Wegen begrenzter Evidenz, methodischer Heterogenität und unzureichender externer Validierung sei vor einer breiten klinischen Anwendung der Bedarf an prospektiven multizentrischen Studien hoch.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42749954/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Diagnostic accuracy of deep learning models for detecting wrist and distal forearm fractures in pediatric patients: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42842952",
    "typ": "studie",
    "status": "Meta-Analyse · J Clin Densitom",
@@ -2731,15 +2716,18 @@
    "status": "Meta-Analyse · J Orthop Surg Res",
    "datum": "2026-07",
    "bereich": [
-    "trauma"
+    "trauma",
+    "knie"
    ],
-   "titel": "Arthroscopic versus open reduction and internal fixation for tibial plateau fractures: a meta-analysis.",
+   "titel": "Arthroskopische versus offene Reposition und interne Fixation bei Tibiaplateaufrakturen: eine Metaanalyse",
    "quelle": "Lai et al., J Orthop Surg Res 2026 · PMID 42947221",
-   "kurz": "",
+   "kurz": "Verglichen werden Wirksamkeit und Sicherheit der arthroskopisch unterstützten Reposition mit perkutaner interner Fixation (ARIF) und der offenen Reposition mit interner Fixation (ORIF) bei Tibiaplateaufrakturen vom Typ Schatzker I-III. Eingeschlossen wurden randomisierte kontrollierte Studien, die beide Verfahren verglichen. ARIF war mit deutlich besseren Funktionsergebnissen (excellent-good) verbunden (OR = 3,14; 95%-KI: 2,02-4,88; p < 0,001). Zudem traten perioperative Komplikationen deutlich seltener auf als unter ORIF (OR = 0,27; 95%-KI: 0,18-0,40; p < 0,001).",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42947221/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Arthroscopic versus open reduction and internal fixation for tibial plateau fractures: a meta-analysis.",
+   "pruefung": 2
   },
   {
    "id": "pm42907799",
@@ -3107,6 +3095,25 @@
    "pruefung": 2,
    "originaltitel": "Biologically enhanced anterior cruciate ligament reconstruction: Platelet-rich plasma or bone marrow aspirate concentrate does not lead to better clinical or radiological outcomes-A randomized controlled trial of 175 cases with 2 years of follow-up.",
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42349518",
+   "typ": "studie",
+   "status": "RCT · Int J Sports Med",
+   "datum": "2026-06",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Neuromuskuläre Elektrostimulation nach Rekonstruktion des vorderen Kreuzbandes",
+   "quelle": "Kong et al., Int J Sports Med 2026 · PMID 42349518",
+   "kurz": "Fazit der Autoren: Die neuromuskuläre Elektrostimulation war mit günstigen Tendenzen bei mehreren funktionellen und klinischen Outcomes verbunden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42349518/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Neuromuscular Electrical Stimulation after Anterior Cruciate Ligament Reconstruction.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42233579",
