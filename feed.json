@@ -1,28 +1,105 @@
 {
  "version": 1,
- "generated": "2026-12-07T04:35:01.466Z",
+ "generated": "2026-12-08T04:26:38.557Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-07T04:34:21.898Z",
+  "lauf": "2026-12-08T04:25:21.652Z",
   "ki": "Claude",
-  "versucht": 5,
-  "kurzOk": 5,
-  "irrelevant": 0,
-  "nachgeholt": 2,
+  "versucht": 10,
+  "kurzOk": 6,
+  "irrelevant": 2,
+  "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 23,
-   "Empfehlung, die nicht in der Quelle steht": 2,
-   "Zahl nicht in der Quelle": 2,
-   "zu lang": 1
+   "Gegenprüfung: nicht belegt": 35,
+   "zu lang": 8,
+   "nichts eindeutig belegt – nur Titel": 2,
+   "Zahl nicht in der Quelle": 1
   },
-  "beispiele": [],
-  "zweiterVersuch": 5,
-  "nurFazit": 4
+  "beispiele": [
+   {
+    "pmid": "43129988",
+    "nichtBelegt": [
+     "Die Beobachtungsgruppe zeigte signifikant bessere Werte bei Verbandwechselfrequenz, Zeit bis zur Granulationsgewebebildung, Wundheilungszeit, Krankenhausaufenthalt und Frakturheilungszeit.",
+     "Die Autoren schlussfolgern, dass die Kombination aus Hydrogel-Verband und NPWT die Wundheilungsrate bei offenen Frakturen mit Weichteildefekt deutlich verbessert und das Infektionsrisiko senkt, und sehen darin einen erheblichen klinischen Nutzen."
+    ]
+   },
+   {
+    "pmid": "42644619",
+    "nichtBelegt": [
+     "Verglichen werden die chirurgischen, patientenberichteten und Sicherheitsergebnisse von minimalinvasiver hinterer zervikaler Foraminotomie (MIS-PCF) und vorderer zervikaler Diskektomie und Fusion (ACDF) bei zervikaler Radikulopathie.",
+     "Die Meta-Analyse fasst Daten aus 12 Studien mit insgesamt 3.185 Patienten zusammen.",
+     "MIS-PCF war mit einer signifikant kürzeren Operationszeit (MD = -14,72 min, P < 0,001), einer kürzeren Krankenhausverweildauer (MD = -0,99 Tage, P < 0,001) und niedrigeren Krankenhauskosten (MD = -9.131,93 $, P < 0,001) verbunden."
+    ]
+   }
+  ],
+  "zweiterVersuch": 7,
+  "nurFazit": 4,
+  "protokolle": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43144584",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Age Ageing",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Best Practice bei der prä- und postoperativen Delir-Erfassung bei Patienten mit akuter Hüftfraktur: Positionspapier des Fragility Fracture Network",
+   "quelle": "Penfold et al., Age Ageing 2026 · PMID 43144584",
+   "kurz": "Fazit der Autoren: Das Positionspapier gibt Empfehlungen für Behandelnde, Gesundheitspolitik und Forschung, um Qualität und Konsistenz der Delir-Erfassung zu verbessern. Es unterscheidet allgemeine perioperative Delir-Leitlinien, Registerdaten und hüftfrakturspezifische Standards und betont die Überwachung von Erfassungsquote und Anteil positiver Befunde.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43144584/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Best practice in preoperative and postoperative delirium assessment in patients with acute hip fracture: position paper from the Fragility Fracture Network.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43129988",
+   "typ": "studie",
+   "status": "RCT · J Wound Care",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma",
+    "infekt"
+   ],
+   "titel": "Wirkung eines Hydrogel-Verbands in Kombination mit Unterdruck-Wundtherapie auf Heilungsrate und Infektionsrisiko bei Patienten mit offenen Frakturen und Weichteildefekten",
+   "quelle": "Shi et al., J Wound Care 2026 · PMID 43129988",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43129988/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of hydrogel dressing combined with negative pressure wound therapy on healing rate and infection risk in patients with open fractures and soft tissue defects.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43142453",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Orthop Surg Traumatol",
+   "datum": "2026-12",
+   "bereich": [
+    "alter",
+    "endo",
+    "knie"
+   ],
+   "titel": "Patienten im Alter von 40 Jahren oder älter haben ein höheres Risiko einer Konversion zur totalen Hüftendoprothese nach Arthroskopie bei femoroazetabulärem Impingement: eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Migliorini et al., Eur J Orthop Surg Traumatol 2026 · PMID 43142453",
+   "kurz": "Die Studie verglich die Ergebnisse der Hüftarthroskopie bei femoroazetabulärem Impingement (FAI) zwischen verschiedenen Altersgruppen. Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse, in die 18 Studien mit 2897 Patienten eingingen. Im Vergleich zu jüngeren Erwachsenen hatten Erwachsene ab 40 Jahren niedrigere Werte bei mHHS, NAHS und HOS-ADL sowie höhere Odds für eine Konversion zur THA (OR 2,7; p = 0,04). Revisionsarthroskopie, VAS und HOS-SSS unterschieden sich nicht. Im Vergleich zu Adoleszenten bestand eine höhere Odds für eine Konversion zur THA (OR 6,5; p = 0,03), ohne Unterschied bei mHHS oder Revisionsarthroskopie.",
+   "praxis": "Erwachsene ab 40 Jahren zeigten etwas niedrigere funktionelle Scores und ein höheres Risiko einer Konversion zur THA nach Hüftarthroskopie bei FAI, bei ähnlichen Raten an Revisionsarthroskopien. Das Risiko einer Konversion zur THA sollte bei der Beratung älterer Patienten berücksichtigt werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43142453/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Patients aged 40 years or older have a greater risk of conversion to total hip arthroplasty after arthroscopy for femoroacetabular impingement: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
   {
    "id": "pm43142325",
    "typ": "leitlinie",
@@ -238,6 +315,26 @@
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43110702",
+   "typ": "studie",
+   "status": "RCT · J Biomech",
+   "datum": "2026-11",
+   "bereich": [
+    "fuss",
+    "endo"
+   ],
+   "titel": "Biomechanische Effekte einer aus der Abstoßposition abgeleiteten 3D-gedruckten Orthese auf die Gelenkbelastung der unteren Extremität bei normalgewichtigen und übergewichtigen Frauen mit flexiblem Plattfuß",
+   "quelle": "Wei et al., J Biomech 2027 · PMID 43110702",
+   "kurz": "Fazit der Autoren: Die Einbeziehung der Fußgeometrie aus der Abstoßposition in das 3D-gedruckte Orthesendesign erzielte eine vergleichbare biomechanische Entlastung und subjektiven Komfort wie das konventionelle Sitzdesign; beide waren der Kontrollbedingung überlegen. Posturabhängige 3D-gedruckte Orthesen könnten die Gelenkbelastung der unteren Extremität und das Risiko einer Gelenkdegeneration bei übergewichtigen/adipösen Frauen mit flexiblem Plattfuß verringern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43110702/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Biomechanical effects of a propulsion-posture-derived 3D-printed orthosis on lower limb joint loading in normal-weight and overweight females with flexible flatfoot.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43052519",
@@ -1093,6 +1190,25 @@
    "pruefung": 2
   },
   {
+   "id": "pm42931765",
+   "typ": "studie",
+   "status": "RCT · JAMA Intern Med",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Präoperatives intranasales Oxytocin und wahrscheinliche akute Belastungsstörung nach Operation einer Traumafraktur: Eine randomisierte klinische Studie",
+   "quelle": "Huang et al., JAMA Intern Med 2026 · PMID 42931765",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass präoperatives intranasales Oxytocin mit einer geringeren kumulativen Inzidenz einer wahrscheinlichen ASD nach Traumafraktur-Operationen assoziiert ist. Intranasales Oxytocin könnte eine machbare perioperative Präventionsstrategie darstellen; die explorativen mechanistischen Erkenntnisse und das Langzeit-Sicherheitsprofil bedürfen jedoch weiterer Untersuchungen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42931765/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Preoperative Intranasal Oxytocin and Probable Acute Stress Disorder After Traumatic Fracture Surgery: A Randomized Clinical Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43015634",
    "typ": "studie",
    "status": "RCT · BMC Anesthesiol",
@@ -1757,6 +1873,27 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42684321",
+   "typ": "studie",
+   "status": "Meta-Analyse · Phys Sportsmed",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "knie",
+    "fuss"
+   ],
+   "titel": "Vergleichende Rückkehr in den Spielbetrieb und Leistungsergebnisse nach Verletzungen der unteren Extremität im europäischen Profifußball: systematische Übersicht und Metaanalyse",
+   "quelle": "Mbengue et al., Phys Sportsmed 2026 · PMID 42684321",
+   "kurz": "Untersucht werden Rückkehrrate und Rückkehrzeit in den Spielbetrieb sowie die Leistung nach Verletzungen der unteren Extremität bei europäischen Profifußballspielern. Es handelt sich um eine systematische Übersicht und Metaanalyse (Evidenzlevel 4) mit Recherche in PubMed und Embase. Kreuzbandrisse hatten eine Rückkehrrate von 80 % bis 95 % und eine Rückkehrzeit von 215 bis 267 Tagen, mit anhaltenden Leistungseinbußen. Achillessehnenrupturen hatten eine Rückkehrrate von 70 % bis 78 % und eine Rückkehrzeit von 119 bis 161 Tagen, mit deutlichen kurzfristigen Leistungseinbußen. Adduktoren- und Hamstringverletzungen hatten die kürzeste Rückkehrzeit (etwa 15 bis 24 Tage) und kaum langfristige Leistungseinbußen. Gepoolte Rückkehrrate: 90,3 % (95 %-KI 81,2 % bis 95,2 %) für Kreuzbandrisse und 76,6 % (95 %-KI 69,2 % bis 82,7 %) für Achillessehnenrupturen.",
+   "praxis": "Kreuzbandrisse und Achillessehnenrupturen haben unter den Verletzungen der unteren Extremität im europäischen Profifußball die größten Auswirkungen auf Rückkehr und Leistung, Muskelverletzungen gehen mit schnellerer Erholung und geringerem anhaltendem Leistungsverlust einher. Da alle eingeschlossenen Studien observationell waren, handelt es sich um Assoziationen und nicht um kausale Zusammenhänge. Die Befunde können Klinikern und Teams bei der Prognose und bei Entscheidungen zur Rückkehr in den Spielbetrieb helfen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42684321/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative return to play and performance outcomes following lower extremity injuries in European professional soccer: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42749954",
    "typ": "studie",
    "status": "Meta-Analyse · Emerg Radiol",
@@ -2282,6 +2419,44 @@
    "originaltitel": "Joint-Specific Effects of Previous Arthroscopic Surgery on the Risk of Infection Following Knee, Hip, and Shoulder Arthroplasty: A Meta-Analysis Based on Observational Studies.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42606828",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Am Acad Orthop Surg",
+   "datum": "2026-08",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Vergleich von patellofemoralen Ergebnissen und Beweglichkeit zwischen uneingeschränkter kinematischer und mechanischer Ausrichtung bei der primären Knieendoprothetik: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Siddiqi et al., J Am Acad Orthop Surg 2026 · PMID 42606828",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die uneingeschränkte KA-Knieendoprothese die postoperative Beugung verbessert, die Streckung leicht verbessert und Weichteilfreisetzungen deutlich reduziert, ohne frühe patellofemorale Komplikationen, Manipulationen in Narkose oder Revisionsoperationen im Vergleich zur MA-Knieendoprothese zu erhöhen. Längerfristige randomisierte Studien seien notwendig, um die patellofemoralen Risikoschätzungen zu präzisieren und die Überlebensrate zu beurteilen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42606828/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of Patellofemoral and Motion Outcomes Between Unrestricted Kinematic and Mechanical Alignment in Primary Total Knee Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42644619",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Am Acad Orthop Surg",
+   "datum": "2026-08",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Vordere zervikale Diskektomie und Fusion versus minimalinvasive hintere zervikale Foraminotomie zur Behandlung der zervikalen Radikulopathie: Eine Meta-Analyse",
+   "quelle": "Boutros et al., J Am Acad Orthop Surg 2026 · PMID 42644619",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42644619/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Anterior Cervical Diskectomy and Fusion versus Minimally Invasive Posterior Cervical Foraminotomy for the Treatment of Cervical Radiculopathy: A Meta-Analysis.",
+   "pruefung": 2
   },
   {
    "id": "pm42958303",
