@@ -1,45 +1,93 @@
 {
  "version": 1,
- "generated": "2026-12-08T04:26:38.557Z",
+ "generated": "2026-12-09T04:49:28.211Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-08T04:25:21.652Z",
+  "lauf": "2026-12-09T04:48:40.750Z",
   "ki": "Claude",
-  "versucht": 10,
-  "kurzOk": 6,
-  "irrelevant": 2,
+  "versucht": 7,
+  "kurzOk": 5,
+  "irrelevant": 1,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 35,
-   "zu lang": 8,
-   "nichts eindeutig belegt – nur Titel": 2,
-   "Zahl nicht in der Quelle": 1
+   "Gegenprüfung: nicht belegt": 21,
+   "Zahl nicht in der Quelle": 1,
+   "nichts eindeutig belegt – nur Titel": 1
   },
   "beispiele": [
    {
-    "pmid": "43129988",
+    "pmid": "43149956",
     "nichtBelegt": [
-     "Die Beobachtungsgruppe zeigte signifikant bessere Werte bei Verbandwechselfrequenz, Zeit bis zur Granulationsgewebebildung, Wundheilungszeit, Krankenhausaufenthalt und Frakturheilungszeit.",
-     "Die Autoren schlussfolgern, dass die Kombination aus Hydrogel-Verband und NPWT die Wundheilungsrate bei offenen Frakturen mit Weichteildefekt deutlich verbessert und das Infektionsrisiko senkt, und sehen darin einen erheblichen klinischen Nutzen."
-    ]
-   },
-   {
-    "pmid": "42644619",
-    "nichtBelegt": [
-     "Verglichen werden die chirurgischen, patientenberichteten und Sicherheitsergebnisse von minimalinvasiver hinterer zervikaler Foraminotomie (MIS-PCF) und vorderer zervikaler Diskektomie und Fusion (ACDF) bei zervikaler Radikulopathie.",
-     "Die Meta-Analyse fasst Daten aus 12 Studien mit insgesamt 3.185 Patienten zusammen.",
-     "MIS-PCF war mit einer signifikant kürzeren Operationszeit (MD = -14,72 min, P < 0,001), einer kürzeren Krankenhausverweildauer (MD = -0,99 Tage, P < 0,001) und niedrigeren Krankenhauskosten (MD = -9.131,93 $, P < 0,001) verbunden."
+     "Bei den meisten Verletzungen zeigte sich kein signifikanter Unterschied in der maximalen Pronation oder Pronationsgeschwindigkeit zwischen verletzten und nicht verletzten Sportlern.",
+     "Bei medialem tibialem Stress zeigten sich eine verzögerte Zeit bis zur maximalen Pronation (MD = 3,93 ms, p = 0,004) und eine verlängerte Pronationsdauer (MD = 24,74 ms, p < 0,00001).",
+     "Bei tibialen Stressfrakturen fand sich eine höhere maximale Pronation (MD = 2,70, p = 0,0004), dieser Befund beruht jedoch nur auf zwei Studien."
     ]
    }
   ],
-  "zweiterVersuch": 7,
-  "nurFazit": 4,
-  "protokolle": 1
+  "zweiterVersuch": 4,
+  "nurFazit": 2
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43147283",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Trauma Emerg Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Weltweite Variation der berichteten AOFAS-Ankle-Hindfoot-Scores nach operativer Behandlung intraartikulärer Kalkaneusfrakturen: ein systematischer Review und eine Meta-Analyse",
+   "quelle": "Yap et al., Eur J Trauma Emerg Surg 2026 · PMID 43147283",
+   "kurz": "Es wurde untersucht, wie sich die postoperativen AOFAS-Scores nach operativer Behandlung intraartikulärer Kalkaneusfrakturen geografisch unterscheiden. Dazu wurde ein systematischer Review mit Meta-Analyse durchgeführt, der Studien aus den Jahren 1994 bis 2026 einschloss. Insgesamt wurden 306 Studien (385 Studiengruppen; 326 in die Meta-Analyse eingeschlossen) ausgewertet. Der gepoolte AOFAS-Score lag bei 83,0 (95% KI 82,2-83,8). Es gab signifikante Unterschiede zwischen den Kontinenten (p < 0,001), mit den höchsten Werten in Asien (85,9; 95% KI 85,1-86,6) und dem niedrigsten Punktschätzer in Südamerika (70,2; 95% KI 61,9-78,6; k = 3 Studiengruppen). Im Vergleich zum erweiterten lateralen Zugang waren der Sinus-tarsi- und der perkutane Zugang mit höheren AOFAS-Scores assoziiert.",
+   "praxis": "Die berichteten AOFAS-Scores variieren deutlich zwischen den geografischen Regionen und spiegeln möglicherweise Unterschiede bei methodischen, chirurgischen und kulturellen Faktoren wider. Regionales Benchmarking und validierte PROMs sind laut den Autoren für einen verlässlichen internationalen Vergleich unerlässlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147283/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Worldwide variation in reported AOFAS Ankle-Hindfoot scores following operative treatment of intra-articular calcaneal fractures: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43149956",
+   "typ": "studie",
+   "status": "Meta-Analyse · Biomed Res Int",
+   "datum": "2026-12",
+   "bereich": [
+    "fuss"
+   ],
+   "titel": "Steht die Fußpronation mit sportbedingten Verletzungen der unteren Extremität in Zusammenhang? Ein systematischer Review und eine explorative Meta-Analyse.",
+   "quelle": "Abdollahzade et al., Biomed Res Int 2026 · PMID 43149956",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149956/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Is Foot Pronation Associated With Lower Limb Sport-Related Injuries? A Systematic Review and Exploratory Meta-Analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43148141",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg (Hong Kong)",
+   "datum": "2026-12",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Perioperative Kortikosteroide nach anteriorer zervikaler Diskektomie und Fusion: Eine konstruktspezifische systematische Übersichtsarbeit und Meta-Analyse.",
+   "quelle": "He et al., J Orthop Surg (Hong Kong) 2026 · PMID 43148141",
+   "kurz": "Fazit der Autoren: Frühe Schluckschmerzen sollten gesondert bewertet werden. Künftige Studien sollten Schluckfunktion, Fusion und Atemwegsereignisse direkt messen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148141/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Perioperative corticosteroids after anterior cervical discectomy and fusion: A construct-specific systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43144584",
    "typ": "leitlinie",
@@ -1190,6 +1238,47 @@
    "pruefung": 2
   },
   {
+   "id": "pm42906675",
+   "typ": "studie",
+   "status": "Meta-Analyse · Bone",
+   "datum": "2026-10",
+   "bereich": [
+    "ws",
+    "alter"
+   ],
+   "titel": "Jenseits der Antifrakturwirkung: Osteoanabole versus antiresorptive Therapie bei chronischen Schmerzen nach osteoporotischen Wirbelkörperfrakturen. Eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Massei et al., Bone 2027 · PMID 42906675",
+   "kurz": "Die Studie untersucht, ob osteoanabole Medikamente den Schmerz nach osteoporotischen Wirbelkörperfrakturen besser kontrollieren als antiresorptive Medikamente, bei mittel- bis langfristiger Behandlung (3-6 bzw. 12-24 Monate). Eingeschlossen wurden sechs randomisierte kontrollierte Studien (2345 Patienten) und neun nicht randomisierte Interventionsstudien (1684 Patienten). Getrennte Metaanalysen der randomisierten Studien bzw. der nicht randomisierten Studien zeigten keinen statistisch signifikanten Unterschied in der Schmerzkontrolle zwischen osteoanabolen und antiresorptiven Medikamenten. Die kombinierte explorative Metaanalyse sprach zugunsten der osteoanabolen Therapie, allerdings bei sehr hoher Heterogenität und ohne Robustheit in den Sensitivitätsanalysen.",
+   "praxis": "Die Autoren betrachten den kombinierten Befund zugunsten der osteoanabolen Therapie nur als hypothesengenerierend. Zukünftige Studien sollen die Mechanismen des persistierenden Schmerzes nach osteoporotischen Wirbelkörperfrakturen klären.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42906675/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Beyond antifracture efficacy: Osteoanabolic versus antiresorptive therapy for chronic pain after osteoporotic vertebral fractures. A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42880535",
+   "typ": "studie",
+   "status": "RCT · Bone",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma",
+    "fuss",
+    "kinder"
+   ],
+   "titel": "Photobiomodulationstherapie versus Schein-Behandlung bei Knochenstressverletzungen von Schienbein und Mittelfußknochen bei Militärauszubildenden: Eine randomisierte kontrollierte Studie.",
+   "quelle": "Rhon et al., Bone 2027 · PMID 42880535",
+   "kurz": "Verglichen wurde die Wirksamkeit einer aktiven gegenüber einer Schein-Photobiomodulationstherapie (PBMT) bei Militärauszubildenden mit Knochenstressverletzungen der unteren Extremität, gemessen an der Zeit bis zum Abschluss der Ausbildung und an der Knochenheilung. Die Studie war randomisiert und kontrolliert; 103 Teilnehmende wurden randomisiert, 97 gingen in die Endauswertung ein. Zwischen den Gruppen gab es keinen signifikanten Unterschied bei der Zeit bis zum Ausbildungsabschluss (Hazard Ratio 0,95; 95%-KI 0,61 bis 1,48; p = 0,83), beim pünktlichen Abschluss (Risk Ratio 0,91; 95%-KI 0,54 bis 1,52; p = 0,71) oder bei der Knochenheilung im MRT (Risk Ratio 0,89; 95%-KI 0,68 bis 1,16; p = 0,54). Auch Schmerz und Funktion nach 4 Monaten unterschieden sich nicht signifikant. Nur 37,1 % der Teilnehmenden schlossen die Ausbildung pünktlich ab.",
+   "praxis": "Zeit bis zum Abschluss, Knochenheilung, Schmerzintensität und körperliche Funktion unterschieden sich bei den Auszubildenden mit Knochenstressverletzungen zwischen PBMT und Schein-Behandlung nicht signifikant. Angesichts des erheblichen Ressourcenaufwands sollten diese Ergebnisse bei der Frage nach einem routinemäßigen Einsatz der PBMT zur Behandlung solcher Verletzungen in diesem Umfeld berücksichtigt werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42880535/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Photobiomodulation therapy versus sham for tibial and metatarsal bone stress injuries in military trainees: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42931765",
    "typ": "studie",
    "status": "RCT · JAMA Intern Med",
@@ -1871,6 +1960,28 @@
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43150151",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Ital J Pediatr",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "alter",
+    "endo",
+    "kinder"
+   ],
+   "titel": "Diagnostik und Management von Frakturen aufgrund von Knochenfragilität bei Kindern und Jugendlichen: Good-Clinical-Practice-Empfehlungen der Italienischen Gesellschaft für Pädiatrische Endokrinologie und Diabetologie (ISPED)",
+   "quelle": "de Sanctis et al., Ital J Pediatr 2026 · PMID 43150151",
+   "kurz": "Fazit der Autoren: Die Empfehlungen sollen Klinikern einen strukturierten, evidenzbasierten Ansatz für die frühe Identifikation, diagnostische Abklärung und Behandlung pädiatrischer Patienten mit Knochenfragilität bieten, standardisierte Versorgung fördern und die Variabilität in der klinischen Praxis verringern. Das Abstract nennt keine weiteren Einschränkungen durch die Autoren; es weist lediglich auf den Mangel an Leitlinien und die begrenzte Verfügbarkeit hochwertiger pädiatrischer Evidenz hin.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43150151/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Diagnosis and management of bone fragility fractures in children and adolescents: Good Clinical Practice Recommendations of the Italian Society of Pediatric Endocrinology and Diabetology (ISPED).",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42684321",
