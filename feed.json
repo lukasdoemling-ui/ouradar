@@ -1,36 +1,96 @@
 {
  "version": 1,
- "generated": "2026-12-09T04:49:28.211Z",
+ "generated": "2026-12-10T05:04:47.642Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-09T04:48:40.750Z",
+  "lauf": "2026-12-10T05:01:55.557Z",
   "ki": "Claude",
-  "versucht": 7,
-  "kurzOk": 5,
-  "irrelevant": 1,
+  "versucht": 18,
+  "kurzOk": 17,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 21,
-   "Zahl nicht in der Quelle": 1,
+   "Gegenprüfung: nicht belegt": 59,
+   "zu lang": 11,
+   "Zahl nicht in der Quelle": 5,
    "nichts eindeutig belegt – nur Titel": 1
   },
   "beispiele": [
    {
-    "pmid": "43149956",
+    "pmid": "42762828",
     "nichtBelegt": [
-     "Bei den meisten Verletzungen zeigte sich kein signifikanter Unterschied in der maximalen Pronation oder Pronationsgeschwindigkeit zwischen verletzten und nicht verletzten Sportlern.",
-     "Bei medialem tibialem Stress zeigten sich eine verzögerte Zeit bis zur maximalen Pronation (MD = 3,93 ms, p = 0,004) und eine verlängerte Pronationsdauer (MD = 24,74 ms, p < 0,00001).",
-     "Bei tibialen Stressfrakturen fand sich eine höhere maximale Pronation (MD = 2,70, p = 0,0004), dieser Befund beruht jedoch nur auf zwei Studien."
+     "Die Studie untersuchte, wie häufig Wundinfektionen nach einer TPLO beim Hund auftreten und welche Faktoren sie begünstigen.",
+     "Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse, die 119 eingeschlossene Veröffentlichungen umfasst (93 retrospektive und 26 prospektive Studien).",
+     "Die meisten Publikationen (69 % der retrospektiven und 73 % der prospektiven) berichteten bei Verfahren mit permanenten Implantaten keine Nachbeobachtungszeit von einem Jahr."
     ]
    }
   ],
-  "zweiterVersuch": 4,
-  "nurFazit": 2
+  "zweiterVersuch": 13,
+  "nurFazit": 10
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43152925",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Orthop Surg Traumatol",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Vergleich radiologischer und funktioneller Ergebnisse zwischen anatomischer, infra-pektinealer, doppelter und konventioneller Plattenosteosynthese bei Azetabulumfrakturen: ein systematischer Review und eine Netzwerk-Metaanalyse.",
+   "quelle": "Ridwan et al., Eur J Orthop Surg Traumatol 2026 · PMID 43152925",
+   "kurz": "Fazit der Autoren: Anatomische QLP-Platten und doppelte Plattenosteosynthese reduzieren die Komplikationsraten und verkürzen die Operationsdauer im Vergleich zur konventionellen Plattenosteosynthese, bei vergleichbarer anatomischer Gelenkreposition bei Azetabulumfrakturen mit Beteiligung der Quadrilateralplatte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43152925/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of radiological and functional outcomes among anatomical, infra-pectineal, double, and conventional plating modalities for acetabular fractures: a systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43155254",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Mechanische Ausrichtung versus funktionelle Ausrichtung bei Patienten mit robotergestützter Knie-Totalendoprothese: eine GRADE-gestützte und Trial-Sequential-Analyse systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Manzoor et al., J Robot Surg 2026 · PMID 43155254",
+   "kurz": "Es wird untersucht, ob die funktionelle Ausrichtung (FA) im Vergleich zur mechanischen Ausrichtung (MA) bei robotergestützter Knie-Totalendoprothese bessere Ergebnisse liefert. Eingeschlossen wurden randomisierte kontrollierte Studien; fünf erfüllten die Kriterien, vier flossen in die quantitative Synthese ein. FA war mit einer höheren Wahrscheinlichkeit verbunden, eine Kniebalance ohne zusätzliche Weichteilfreisetzung zu erreichen (RR 0,47; 95%-KI 0,39-0,56; I² = 2,5%). Weichteilfreisetzungen traten unter MA häufiger auf (RR 2,87; 95%-KI 1,76-4,69; I² = 63,6%). FA verbesserte außerdem den Forgotten Joint Score-12 (MD 8,47 Punkte; 95%-KI 4,83-12,12; I² = 0%) und den KOOS-Gesamtwert (MD 2,93; 95%-KI 0,37-5,49).",
+   "praxis": "Die Autoren schreiben, dass FA mit einer verbesserten Kniebalance und ausgewählten patientenberichteten Ergebnissen verbunden war. Die Evidenz bleibt jedoch begrenzt durch die geringe Zahl an Studien, methodische Einschränkungen und Heterogenität. Größere, ausreichend powerte randomisierte Studien mit standardisierten Ausrichtungsdefinitionen, längerem Follow-up und Beurteilung der Implantatüberlebensrate sind nötig, um diese Befunde zu bestätigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155254/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Mechanical alignment versus functional alignment in patients undergoing robotic-assisted total knee arthroplasty: a GRADE-assisted and trial sequential analysis systematic review and meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43158914",
+   "typ": "studie",
+   "status": "Meta-Analyse · Neurosurg Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "ws",
+    "endo"
+   ],
+   "titel": "Fließfähige Gelatine-Hämostasematrizes mit oder ohne Thrombin in der Wirbelsäulenchirurgie: systematische Übersichtsarbeit und Metaanalyse randomisierter Studien mit GRADE-Bewertung",
+   "quelle": "Rashid et al., Neurosurg Rev 2026 · PMID 43158914",
+   "kurz": "Fazit der Autoren: Die Evidenz niedriger Sicherheit deutet darauf hin, dass fließfähige Gelatine-Matrizes die frühe Blutstillung moderat verbessern und die Operation um einige Minuten verkürzen können, verglichen mit Blutstillung ohne Thrombin. Diese Schätzungen sind jedoch fragil, stammten fast ausschließlich von mit Kochsalzlösung rekonstituiertem Surgiflo und beruhten auf zwei Studien eines Zentrums; der Unterschied bei der Operationszeit ist für die meisten Eingriffe vermutlich klinisch zu klein, um relevant zu sein. Die Drainagemenge kann relativ moderat niedriger sein, die Effekte auf Blutverlust und Transfusion sind unsicher, und gegenüber anderen thrombinhaltigen Mitteln zeigte sich kein Unterschied, wobei Äquivalenz nicht geprüft wurde. Die Evidenz unterstützt keine routinemäßige Anwendung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158914/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Flowable gelatin hemostatic matrices with or without thrombin in spinal surgery: a GRADE-assessed systematic review and meta-analysis of randomized trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43147283",
    "typ": "studie",
@@ -1238,6 +1298,25 @@
    "pruefung": 2
   },
   {
+   "id": "pm42956696",
+   "typ": "studie",
+   "status": "Meta-Analyse · Geriatr Nurs",
+   "datum": "2026-10",
+   "bereich": [
+    "knie",
+    "alter"
+   ],
+   "titel": "Akupunktur zur Behandlung postoperativer Schmerzen und zur funktionellen Erholung nach totaler Knieendoprothese bei älteren Erwachsenen: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Kou et al., Geriatr Nurs 2026 · PMID 42956696",
+   "kurz": "Untersucht wurden Wirksamkeit und Sicherheit von Akupunktur bei postoperativen Schmerzen und funktioneller Erholung nach totaler Knieendoprothese (TKA) bei älteren Erwachsenen. Dafür wurden randomisierte kontrollierte Studien (RCTs) systematisch gesucht und metaanalytisch ausgewertet. Akupunktur und Elektroakupunktur waren mit weniger postoperativen Schmerzen (VAS: SMD = -1,08; 95%-KI -1,27 bis -0,89; Z = 11,09; p < 0,00001) und besseren funktionellen Ergebnissen (HSS: SMD = 1,39; 95%-KI 1,02 bis 1,75; Z = 7,48; p < 0,00001) verbunden. In den eingeschlossenen Studien wurden keine schwerwiegenden unerwünschten Ereignisse berichtet.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42956696/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Acupuncture for postoperative pain management and functional recovery after total knee arthroplasty in older adults: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42906675",
    "typ": "studie",
    "status": "Meta-Analyse · Bone",
@@ -1960,6 +2039,122 @@
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43155565",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cancer",
+   "datum": "2026-09",
+   "bereich": [
+    "alter"
+   ],
+   "titel": "Bewertung des Frakturrisikos bei Männern mit Prostatakrebs unter Therapien mit Androgenrezeptor-Signalweg-Inhibitoren: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Zhu et al., BMC Cancer 2026 · PMID 43155565",
+   "kurz": "Fazit der Autoren: ARPI-haltige Therapien waren mit höheren in den Studien beobachteten kumulativen Risiken für berichtete frakturbezogene unerwünschte Ereignisse aller Grade und Grad ≥ 3 verbunden als die jeweiligen randomisierten Kontrollen. Unterschiede zwischen einzelnen Wirkstoffen sind wegen indirekter Vergleiche, heterogener Frakturdefinitionen und begrenzter Daten in einigen Untergruppen vorsichtig zu interpretieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155565/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Evaluation of bone fracture risk among men with prostate cancer treated with androgen receptor pathway inhibitor-containing therapies: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43155805",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-09",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Robotergestützte versus konventionelle Knieendoprothetik: Ein aktualisierter systematischer Review und eine Metaanalyse randomisierter kontrollierter Studien mit Bewertung der Evidenzqualität",
+   "quelle": "Mosleh et al., J Orthop Surg Res 2026 · PMID 43155805",
+   "kurz": "Fazit der Autoren: RTKA verbessert ausgewählte radiologische Ausrichtungsergebnisse und senkt die Rate an Ausrichtungsausreißern im Vergleich zu CTKA, doch diese technischen Vorteile haben sich nicht durchgängig in eine breite klinische Überlegenheit übersetzt. RTKA sollte daher als Werkzeug zur Verbesserung der chirurgischen Präzision betrachtet werden, wobei die Anwendung individuell abzuwägen ist (patientenspezifische Anforderungen, Chirurgenerfahrung, Roboterplattform und institutionelle Ressourcen).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155805/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Robotic-assisted versus conventional total knee arthroplasty: an updated systematic review and meta-analysis of randomized controlled trials with grade assessment.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43155706",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-09",
+   "bereich": [
+    "infekt",
+    "knie",
+    "endo"
+   ],
+   "titel": "Calciumsulfat-Kügelchen bei der Behandlung periprothetischer Kniegelenkinfektionen: eine systematische Übersichtsarbeit und einarmige Metaanalyse",
+   "quelle": "McGarry et al., J Orthop Surg Res 2026 · PMID 43155706",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die gepoolten Raten fehlgeschlagener Infektionsbeseitigung berichtet wurden, ohne direkten Vergleich zwischen DAIR und zweizeitiger Revision, und dass Wundsekretion die häufigste Komplikation war. Sie betonen jedoch, dass die Ergebnisse wegen der geringen Qualität und Heterogenität der eingeschlossenen Studien mit Vorsicht zu interpretieren sind, und halten weitere prospektive Studien für erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155706/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Calcium sulphate beads in the management of periprosthetic knee joint infection: a systematic review and single-arm meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43155585",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Langzeitergebnisse der Oberflächenersatz-Totalendoprothese des Hüftgelenks bei jungen, aktiven Patienten: eine aktualisierte systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Valderrabano et al., BMC Musculoskelet Disord 2026 · PMID 43155585",
+   "kurz": "Fazit der Autoren: Bei sorgfältig ausgewählten jungen, aktiven Patienten, die in erfahrenen Zentren behandelt werden, bietet R-THA – insbesondere das BHR – eine dauerhafte mittel- bis langfristige Überlebensrate und gute Funktionsergebnisse. Die Ergebnisse spiegeln überwiegend das BHR und nicht den Oberflächenersatz als Gruppe wider. Große Registerdaten zeigen, dass ausgewählte moderne konventionelle Totalendoprothesen mit crosslinked Polyethylen oder Keramik-Keramik-Gleitpaarungen in derselben Zielgruppe bessere Gesamtrevisionsergebnisse erzielen als das BHR. R-THA sollte nach ausgewogener Beratung als eine von mehreren sinnvollen Optionen angeboten und in erfahrenen Zentren durchgeführt werden. Neue Keramik-Keramik-Systeme sind vielversprechend, benötigen aber langfristige Bestätigungsdaten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155585/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Long-term outcomes of resurfacing total hip arthroplasty in young active patients: an updated systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42773920",
+   "typ": "studie",
+   "status": "Meta-Analyse · Spine (Phila Pa 1976)",
+   "datum": "2026-09",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "ACDF versus PCDF versus Laminoplastik bei multisegmentaler zervikaler Myelopathie: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Jasti et al., Spine (Phila Pa 1976) 2027 · PMID 42773920",
+   "kurz": "Fazit der Autoren: ACDF, PCDF und Laminoplastik zeigten eine ähnliche neurologische Erholung bei multisegmentaler CSM. Verfahrensspezifische Unterschiede bei zervikalem Bewegungsumfang, Krankenhausaufenthalt und Komplikationsprofil unterstützen eine Verfahrenswahl, die sich an der präoperativen Halswirbelsäulenstellung und patientenspezifischen Anliegen orientiert.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42773920/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "ACDF Versus PCDF Versus Laminoplasty for Multilevel Cervical Myelopathy : A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42762828",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Am Vet Med Assoc",
+   "datum": "2026-09",
+   "bereich": [
+    "knie",
+    "infekt"
+   ],
+   "titel": "Infektionen der Operationswunde bei der Tibiaplateau-Nivellierungsosteotomie (TPLO) beim Hund: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Hansen et al., J Am Vet Med Assoc 2027 · PMID 42762828",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42762828/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Surgical site infections in canine tibial plateau leveling osteotomy: a systematic review and meta-analysis.",
+   "pruefung": 2
   },
   {
    "id": "pm43150151",
@@ -2997,6 +3192,26 @@
    "pruefung": 2
   },
   {
+   "id": "pm42531491",
+   "typ": "studie",
+   "status": "RCT · Spine (Phila Pa 1976)",
+   "datum": "2026-07",
+   "bereich": [
+    "ws",
+    "infekt"
+   ],
+   "titel": "Wirkung von intraoperativ eingebrachtem Vancomycin-Pulver auf das Erregerspektrum und die antimikrobielle Empfindlichkeit postoperativer Infektionen bei elektiver lumbaler Fusion",
+   "quelle": "Panzenboeck et al., Spine (Phila Pa 1976) 2027 · PMID 42531491",
+   "kurz": "Untersucht wurde, ob Vancomycin-Pulver in der Wunde das Spektrum der Erreger von Wundinfektionen (SSI) und die Verteilung grampositiver und gramnegativer Erreger verändert, Resistenzen gegen Vancomycin oder Methicillin fördert oder die Rate von Infektionen außerhalb der Wunde beeinflusst. Es handelt sich um eine sekundäre mikrobiologische Analyse einer randomisierten kontrollierten Studie mit 292 analysierten Patienten (Kontrolle n=152; Vancomycin n=140) nach elektiver dorsaler lumbaler Interbody-Fusion. In beiden Gruppen dominierten grampositive Erreger (7 von 8 [88%] vs. 3 von 3 [100%]), ohne Hinweis auf eine Verschiebung zu gramnegativen Erregern. Die Vancomycin-Empfindlichkeit blieb in 9 von 9 Isolaten (100%) erhalten; es traten keine VRE, VRSA oder MRSA auf. Infektionen außerhalb der Wunde waren zwischen den Gruppen vergleichbar (8 von 152 [5,3%] vs. 6 von 140 [4,3%]; P=0,788).",
+   "praxis": "Vancomycin-Pulver in der Wunde veränderte das überwiegend grampositive Erregerspektrum der Wundinfektionen nicht, selektierte nicht für Vancomycin- oder Methicillin-resistente Erreger und hatte keinen systemischen Effekt auf Infektionen außerhalb der Wunde. Die Autoren leiten daraus ab, dass diese randomisierten Daten empirische Therapieschemata stützen, die bei Verdacht auf eine Wundinfektion nach lumbaler Fusion eine grampositive Abdeckung beibehalten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42531491/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Intrawound Vancomycin Powder on the Pathogen Spectrum and Antimicrobial Susceptibility of Postoperative Infections in Elective Lumbar Fusion.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42947221",
    "typ": "studie",
    "status": "Meta-Analyse · J Orthop Surg Res",
@@ -3596,6 +3811,107 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42114046",
+   "typ": "studie",
+   "status": "RCT · J Pediatr Orthop",
+   "datum": "2026-05",
+   "bereich": [
+    "kinder",
+    "knie",
+    "trauma"
+   ],
+   "titel": "Intramedulläre Nagelung versus Plattenfixation bei der femoralen Derotationsosteotomie im Jugendalter: Eine randomisierte kontrollierte Studie",
+   "quelle": "Grønseth et al., J Pediatr Orthop 2027 · PMID 42114046",
+   "kurz": "Fazit der Autoren: Die intramedulläre Nagelung erreicht eine Korrekturgenauigkeit, die mit der Plattenfixation vergleichbar ist, mit zuverlässiger Heilung und ähnlichen funktionellen Ergebnissen. Wegen ihres minimalinvasiven Charakters und der sofortigen postoperativen Vollbelastung stellt sie laut den Autoren eine wirksame Alternative für Jugendliche bei der femoralen Derotationsosteotomie dar.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42114046/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Intramedullary Nailing Versus Plate Fixation for Femoral Derotational Osteotomy in Adolescents: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42084198",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Pediatr Orthop",
+   "datum": "2026-05",
+   "bereich": [
+    "trauma",
+    "kinder"
+   ],
+   "titel": "Ergebnisse konservativer versus operativer Behandlung von Beckenund Hüftabrissfrakturen im Jugendalter: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Molina et al., J Pediatr Orthop 2027 · PMID 42084198",
+   "kurz": "Fazit der Autoren: Beide Behandlungsformen führen bei den meisten jugendlichen Beckenabrissfrakturen zu günstigen Ergebnissen. Die Dislokation beeinflusst die chirurgische Entscheidung häufig, doch die aktuelle Evidenz legt keinen validierten Schwellenwert fest, ab dem sich die Ergebnisse zuverlässig unterscheiden. Bevor Dislokation als verlässliche OP-Indikation gelten kann, sind qualitativ hochwertigere Daten nötig, die bei klar definierten Schwellenwerten überlegene Ergebnisse zeigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42084198/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Outcomes of Conservative Versus Surgical Treatment of Adolescent Pelvic and Hip Avulsion Fractures: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42080325",
+   "typ": "studie",
+   "status": "RCT · J Pediatr Orthop",
+   "datum": "2026-05",
+   "bereich": [
+    "trauma",
+    "kinder"
+   ],
+   "titel": "Submuskuläre biologische Plattenosteosynthese versus flexible Marknagelung mit externer Fixation zur Behandlung instabiler kindlicher Oberschenkelfrakturen",
+   "quelle": "Elkholy et al., J Pediatr Orthop 2027 · PMID 42080325",
+   "kurz": "Verglichen wurden klinische und radiologische Ergebnisse von submuskulärer biologischer Plattenosteosynthese (SBP) und flexibler intramedullärer Marknagelung mit zusätzlicher externer Fixation (FIMN/EF) bei Kindern mit instabilen Oberschenkelschaftfrakturen. Es handelte sich um eine prospektive, randomisierte Studie mit 32 Kindern im Alter von 5 bis 14 Jahren. Die SBP-Gruppe hatte eine kürzere Operationszeit (Mittelwert 73,1 vs. 88,8 min, P =0,002) und eine geringere Durchleuchtungszeit (Mittelwert 51,9 vs. 74,1 s, P <0,001). Die Zeit bis zur radiologischen Konsolidierung war zwischen den Gruppen vergleichbar (P >0,05). Die Kniebeugung bei der letzten Nachuntersuchung war in der SBP-Gruppe größer (Mittelwert 108,1 vs. 100,6 Grad, P =0,015). Komplikationsraten und Beinlängendifferenzen (≤10 mm) unterschieden sich nicht signifikant.",
+   "praxis": "Sowohl SBP als auch FIMN/EF erscheinen als wirksame Behandlungsoptionen für ausgewählte instabile kindliche Oberschenkelschaftfrakturen. SBP bietet kürzere Operationszeiten, geringere Strahlenbelastung und eine bessere frühe Kniebeweglichkeit, während FIMN/EF die einfachere Implantatentfernung ermöglicht. Die Auswahl der Technik sollte sich nach Patientenfaktoren, Frakturmuster, Erfahrung des Chirurgen und Präferenz der Familie richten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42080325/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Submuscular Biological Plating Versus Flexible Nailing With External Fixation for Treating Unstable Pediatric Femoral Fractures.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42176751",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Arthroplasty",
+   "datum": "2026-05",
+   "bereich": [
+    "endo",
+    "infekt"
+   ],
+   "titel": "Die Wirksamkeit von Cefazolin-Alternativen zur Prävention periprothetischer Gelenkinfektionen nach primärer Hüft- und Knieendoprothetik: Eine systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Kanumuri et al., J Arthroplasty 2027 · PMID 42176751",
+   "kurz": "Die Studie untersucht, ob sich die Rate postoperativer periprothetischer Gelenkinfektionen (PJI) zwischen Patienten unterscheidet, die mit Cefazolin prophylaktisch behandelt wurden, und solchen mit nicht-Cefazolin-Prophylaxe. Zusätzlich wurden Cefazolin und Cephalosporine höherer Generation verglichen. Es handelt sich um eine Meta-Analyse, in die 18 Studien mit insgesamt 2.303.501 Patienten eingingen. Patienten, die mit Cefazolin behandelt wurden, entwickelten im Vergleich zu Patienten mit Vancomycin mit/ohne Clindamycin um 45 % seltener eine PJI (P = 0,004). Im Vergleich zu nicht-Cephalosporin-Antibiotika lag das Risiko um 34 % niedriger (P = 0,004). Zwischen Cefazolin und Cephalosporinen höherer Generation zeigten sich keine signifikanten Unterschiede. Die Heterogenität zwischen den Studien war hoch (I² = 88 %, Tau 0,20).",
+   "praxis": "Im Vergleich zu allen nicht-Cephalosporin-Antibiotika und speziell zu Vancomycin mit/ohne Clindamycin war Cefazolin mit einer signifikant niedrigeren PJI-Rate nach Endoprothetik assoziiert. Zwischen Cefazolin und Cephalosporinen höherer Generation wurden keine signifikanten Unterschiede beobachtet. Die Autoren halten weitere Forschung für notwendig, um die ideale antibiotische Prophylaxe bei Endoprothetik zu klären, insbesondere angesichts unterschiedlicher Gabezeitpunkte und Gründe für die Antibiotikaauswahl.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42176751/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Efficacy of Cefazolin Alternatives for Periprosthetic Joint Infection Prevention After Primary Total Hip and Knee Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42092468",
+   "typ": "studie",
+   "status": "RCT · J Arthroplasty",
+   "datum": "2026-05",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Nanotechnologie-basiertes Gerät reduziert Schmerzen und unmittelbaren Opioidbedarf und ermöglicht eine frühere Entlassung aus dem Krankenhaus nach Totalendoprothese des Kniegelenks: Eine randomisierte, placebokontrollierte Studie",
+   "quelle": "Klatt et al., J Arthroplasty 2027 · PMID 42092468",
+   "kurz": "Die Studie untersuchte, ob ein nanotechnologiebasiertes Gerät (NBD) nach Knieendoprothese Schmerzen und Opioidverbrauch senken kann. Eingeschlossen wurden 156 Patienten, davon 79 in der aktiven NBD-Gruppe und 77 in der Sham-NBD-Gruppe. Die aktive NBD-Gruppe hatte einen um 26 % geringeren Opioidverbrauch in den ersten 24 Stunden vor der Entlassung (25,6 mg gegenüber 34,4 mg; P = 0,015). Die Krankenhausverweildauer war um 19 % kürzer (20,8 gegenüber 25,7 Stunden; P = 0,006). Zudem zeigten sich in der aktiven Gruppe eine Schmerzreduktion in Ruhe von 14 % in Woche 1 sowie geringere Raten an Übelkeit und Erbrechen (30 % weniger) und Rescue-Antiemetika (41 % weniger) im Vergleich zur Sham-Gruppe.",
+   "praxis": "Die Autoren schließen, dass die Anwendung von NBD signifikant mit einer sofortigen Reduktion des postoperativen Opioidverbrauchs, von Übelkeit und Erbrechen, des Bedarfs an Rescue-Antiemetika und der Krankenhausverweildauer verbunden ist. Sie betonen jedoch, dass weitere große multizentrische prospektive Studien nötig sind, um den klinischen und wirtschaftlichen Nutzen von NBD nach TEP des Knies zu bestätigen und zu skalieren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42092468/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Nanotechnology-Based Device Reduces Pain and Immediate Opioid Requirements and Facilitates Earlier Discharge From the Hospital Following Total Knee Arthroplasty: A Randomized Placebo-Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42159185",
    "typ": "studie",
    "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
@@ -3828,6 +4144,46 @@
    "pruefung": 2,
    "originaltitel": "Intraoperative single-dose methadone significantly affects postoperative morphine consumption in older patients with a hip fracture: the MetaHip randomized controlled trial.",
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42069021",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Arthroplasty",
+   "datum": "2026-04",
+   "bereich": [
+    "endo",
+    "infekt"
+   ],
+   "titel": "Cefazolin allein versus Vancomycin plus Cefazolin zur intravenösen Prophylaxe bei Hüft- und Knieendoprothetik: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Yang et al., J Arthroplasty 2027 · PMID 42069021",
+   "kurz": "Die Studie vergleicht Cefazolin allein mit der Kombination aus Vancomycin und Cefazolin als intravenöse Antibiotikaprophylaxe bei Patienten mit totalem Gelenkersatz. Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse mit acht eingeschlossenen Studien und 1.041.058 Patienten. Die Kombinationsprophylaxe war mit einem höheren Risiko für Operationswundinfektionen verbunden (OR = 1,39; 95%-KI = 1,23 bis 1,58). Sie war mit einem niedrigeren Risiko für periprothetische Gelenkinfektionen verbunden (OR = 0,64; 95%-KI = 0,46 bis 0,91). Beim akuten Nierenversagen gab es keinen signifikanten Unterschied (OR = 1,30; 95%-KI = 0,76 bis 2,20), wobei die Studien zur Nierenfunktion erheblich heterogen waren.",
+   "praxis": "Die routinemäßige Zugabe von Vancomycin zu Cefazolin senkt die Gesamtrate an Operationswundinfektionen nicht und kann oberflächliche Infektionen sogar erhöhen. Sie kann jedoch das Risiko periprothetischer Infektionen senken, ohne das Nierenversagensrisiko signifikant zu erhöhen. Die Autoren sprechen sich daher für eine selektive, risikoadaptierte Prophylaxestrategie statt einer universellen Doppelantibiotikatherapie aus.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42069021/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cefazolin Alone versus Vancomycin Plus Cefazolin for Intravenous Prophylaxis in Hip and Knee Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm41951064",
+   "typ": "studie",
+   "status": "RCT · J Arthroplasty",
+   "datum": "2026-04",
+   "bereich": [
+    "endo",
+    "alter"
+   ],
+   "titel": "Perioperative Gabe von Mirogabalin zur postoperativen Schmerztherapie nach Totalendoprothese des Hüftgelenks: eine randomisierte kontrollierte Studie",
+   "quelle": "Takeda et al., J Arthroplasty 2027 · PMID 41951064",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die perioperative Gabe von Mirogabalin weder den Opioidverbrauch noch die postoperativen Schmerzen nach THA reduziert und mit einer erhöhten Rate an ZNS-bezogenen Nebenwirkungen verbunden war. Diese Befunde sprechen nach Ansicht der Autoren nicht für den routinemäßigen Einsatz von Mirogabalin als Bestandteil der multimodalen Analgesie bei primärer THA.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41951064/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Perioperative Administration of Mirogabalin for Postoperative Pain Management Following Total Hip Arthroplasty: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42012421",
