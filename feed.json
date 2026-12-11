@@ -1,34 +1,34 @@
 {
  "version": 1,
- "generated": "2026-12-10T05:04:47.642Z",
+ "generated": "2026-12-11T04:57:23.516Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-10T05:01:55.557Z",
+  "lauf": "2026-12-11T04:56:08.597Z",
   "ki": "Claude",
-  "versucht": 18,
-  "kurzOk": 17,
-  "irrelevant": 0,
+  "versucht": 10,
+  "kurzOk": 8,
+  "irrelevant": 1,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 59,
-   "zu lang": 11,
-   "Zahl nicht in der Quelle": 5,
+   "Gegenprüfung: nicht belegt": 41,
+   "zu lang": 2,
+   "Zahl nicht in der Quelle": 1,
    "nichts eindeutig belegt – nur Titel": 1
   },
   "beispiele": [
    {
-    "pmid": "42762828",
+    "pmid": "42234037",
     "nichtBelegt": [
-     "Die Studie untersuchte, wie häufig Wundinfektionen nach einer TPLO beim Hund auftreten und welche Faktoren sie begünstigen.",
-     "Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse, die 119 eingeschlossene Veröffentlichungen umfasst (93 retrospektive und 26 prospektive Studien).",
-     "Die meisten Publikationen (69 % der retrospektiven und 73 % der prospektiven) berichteten bei Verfahren mit permanenten Implantaten keine Nachbeobachtungszeit von einem Jahr."
+     "Es handelt sich um eine systematische Übersichtsarbeit mit Meta-Analyse nach PRISMA-2020-Richtlinien; eingeschlossen wurden 13 Studien mit insgesamt 886 Patienten. (Zahl nicht in der Quelle: 13)",
+     "Die Studie untersucht, ob die Zementaugmentation von Pedikelschrauben (CAPS) das Risiko von Implantatversagen nach instrumentierter Fixation bei Wirbelsäulenmetastasen verändert, und ob der Spinal Instability Neoplastic Score (SINS) dabei als Einflussfaktor wirkt.",
+     "In den CAPS-Gruppen lag die gepoolte Rate an Implantatversagen bei 4,3 % (95 %-KI 1,8-7,9 %), in den nicht augmentierten Kontrollgruppen bei 12,5 % (95 %-KI 2,9-27,5 %)."
     ]
    }
   ],
-  "zweiterVersuch": 13,
-  "nurFazit": 10
+  "zweiterVersuch": 7,
+  "nurFazit": 5
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -2041,6 +2041,104 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43155798",
+   "typ": "studie",
+   "status": "RCT · Arthritis Res Ther",
+   "datum": "2026-09",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Frühe Entwicklung von LRX712: präklinische chondroanabole Befunde und Ergebnisse einer randomisierten First-in-Human-Studie",
+   "quelle": "Meijs et al., Arthritis Res Ther 2026 · PMID 43155798",
+   "kurz": "Fazit der Autoren: Die präklinischen und klinischen Daten deuten darauf hin, dass LRX712 ein Verträglichkeits- und pharmakokinetisches Profil aufweist, das eine weitere Entwicklung stützen könnte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155798/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Early development of LRX712, preclinical chondroanabolic findings and results from a randomized first-in-human study.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43155497",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-09",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Periplexus- versus intraplexale Injektion für den interskalenären Plexus-brachialis-Block während der arthroskopischen Rotatorenmanschettenreparatur: eine randomisierte kontrollierte Studie",
+   "quelle": "In et al., BMC Anesthesiol 2026 · PMID 43155497",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass der starke Deckeneffekt und das breite Konfidenzintervall die Aussagekraft einschränken. Der post hoc verwendete, nicht vorab festgelegte Grenzwert von -30 Prozentpunkten belegt keine Nicht-Unterlegenheit.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155497/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Periplexus versus intraplexus injection for interscalene brachial plexus block during arthroscopic rotator cuff repair: a randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43161906",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-09",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Systematische Übersichtsarbeit und Meta-Analyse der Delta-Large-Channel-Endoskopie bei der Wirbelkanaldekompression",
+   "quelle": "Kim et al., J Orthop Surg Res 2026 · PMID 43161906",
+   "kurz": "Die Arbeit vergleicht die Delta-Large-Channel-Endoskopie (DCE) mit konventionellen Techniken der Dekompressionslaminotomie hinsichtlich chirurgischer und klinischer Ergebnisse. Die systematische Übersicht folgte den PRISMA-Richtlinien und schloss neun Studien mit 824 Patienten ein. Die DCE war mit einem signifikant kürzeren Krankenhausaufenthalt (MD = -1,37; CI -2,54 bis -0,20; p = 0,02) und einem geringeren intraoperativen Blutverlust (MD = -34,47; CI -65,81 bis -3,13; p = 0,03) verbunden. Der Vorteil beim Blutverlust zeigte sich vor allem im Vergleich mit nicht-endoskopischen Techniken (MD = -57,14; CI -100,65 bis -13,64; p = 0,01), nicht aber im Vergleich mit anderen endoskopischen Systemen (p = 0,28). Bei Operationsdauer, Komplikationsraten, Duraverletzungen, Schmerzscores (VAS Rücken und Bein) und ODI zeigten sich keine signifikanten Unterschiede.",
+   "praxis": "Die Autoren schließen, dass die DCE vergleichbare funktionelle Ergebnisse und Sicherheitsprofile wie alternative lumbale Dekompressionstechniken aufweist, mit möglichen perioperativen Vorteilen bei Krankenhausaufenthalt und intraoperativem Blutverlust, insbesondere im Vergleich mit nicht-endoskopischen Techniken. Hochwertige randomisierte kontrollierte Studien mit standardisierter Ergebnisberichterstattung seien nötig, um diese Befunde zu bestätigen und die Rolle der DCE in der chirurgischen Behandlung degenerativer Lumbalerkrankungen weiter zu klären.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161906/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Systematic review and meta-analysis of delta large-channel endoscopy in spinal decompression.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43161600",
+   "typ": "studie",
+   "status": "RCT · BMC Geriatr",
+   "datum": "2026-09",
+   "bereich": [
+    "alter",
+    "ws",
+    "trauma"
+   ],
+   "titel": "Lokale Infiltration versus intramuskuläres Esketamin bei prozeduralem Schmerz und postoperativen PHQ-9-Werten bei älteren Erwachsenen mit perkutaner Kyphoplastie: eine randomisierte kontrollierte Studie.",
+   "quelle": "Zhou et al., BMC Geriatr 2026 · PMID 43161600",
+   "kurz": "Fazit der Autoren: Bei älteren Erwachsenen mit perkutaner Kyphoplastie unter lokaler Anästhesie war die lokale Infiltration mit Esketamin 25 mg mit niedrigeren Schmerzwerten und niedrigeren PHQ-9-Werten am ersten postoperativen Tag verbunden als intramuskuläres Esketamin 25 mg oder die Kontrolle. Die klinische Bedeutung der PHQ-9-Unterschiede bleibt unsicher, da das Instrument einen 2-Wochen-Erinnerungszeitraum hat und in diesem perioperativen Kontext keine etablierte minimal klinisch relevante Differenz existiert.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161600/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Local infiltration versus intramuscular esketamine for procedural pain and postoperative PHQ-9 scores in older adults undergoing percutaneous kyphoplasty: a randomised controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42681580",
+   "typ": "studie",
+   "status": "RCT · Ann Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Eine randomisiert kontrollierte Studie zur Bewertung der Unterdruck-Wundtherapie (NPT) zur Reduktion von Wundkomplikationen nach großen Amputationen der unteren Extremität",
+   "quelle": "DiMuzio et al., Ann Surg 2027 · PMID 42681580",
+   "kurz": "Die Studie untersucht, ob die Unterdruck-Wundtherapie (NPT) nach großen Amputationen oberhalb oder unterhalb des Knies die Rate an Wundheilungskomplikationen senkt. Patienten wurden in einer multizentrischen Studie randomisiert entweder mit NPT oder mit einem Standardverband versorgt. Die Wundkomplikationsrate betrug 19,4 % in der NPT-Gruppe (n=134) gegenüber 24 % in der Kontrollgruppe (n=129; RR=0,80; 95%-KI: 0,51 bis 1,26; P=0,339), also kein signifikanter Unterschied. Auch bei Re-Operation, Wiederaufnahme und Krankenhausverweildauer zeigte sich kein signifikanter Unterschied. In explorativen Post-hoc-Analysen fanden sich Hinweise auf weniger Komplikationen unter NPT bei Patienten ohne Diabetes, mit terminaler Niereninsuffizienz, mit Adipositas und ohne Gewebeverlust.",
+   "praxis": "Wundkomplikationen bleiben nach großen Amputationen der unteren Extremität ein erhebliches Problem, das zu Re-Operationen, Wiederaufnahmen und längerer Krankenhausverweildauer führt. NPT senkt die Gesamtrate der Wundkomplikationen nicht signifikant. Künftige Studien sollten sich auf Hochrisiko-Untergruppen konzentrieren, die von dieser Therapie profitieren könnten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42681580/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Randomized Controlled Trial Evaluating Negative Pressure Therapy (NPT) to Reduce Wound Complications Following Major Lower Extremity Amputation.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43155565",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Cancer",
@@ -3598,6 +3696,63 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42310161",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Spine J",
+   "datum": "2026-06",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Rolle der paraspinalen Muskelverfettung bei der Vorhersage einer angrenzenden Segmenterkrankung nach lumbaler Wirbelsäulenversteifung: eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "quelle": "Nguyen et al., Eur Spine J 2026 · PMID 42310161",
+   "kurz": "Fazit der Autoren: Eine präoperative Verfettung der paraspinalen Muskulatur ist mit einem erhöhten Risiko für eine angrenzende Segmenterkrankung nach lumbaler Versteifung assoziiert. Die Autoren halten es für möglich, dass die Einbeziehung der Muskelverfettung in die präoperative Planung die Ergebnisse verbessern könnte und dass eine gezielte präoperative Muskeloptimierung eine vielversprechende Strategie sein könnte; dies ist jedoch nicht als gesichert anzusehen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42310161/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Role of paraspinal muscle fatty infiltration in predicting adjacent segment disease after lumbar spinal fusion: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42283815",
+   "typ": "studie",
+   "status": "RCT · Eur Spine J",
+   "datum": "2026-06",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Spielt der Zeitpunkt eine Rolle? Vergleich von prä- und postoperativen Erector-spinae-Plane-Blöcken bei Wirbelsäulenoperationen im Lendenbereich.",
+   "quelle": "Sarı et al., Eur Spine J 2026 · PMID 42283815",
+   "kurz": "Fazit der Autoren: Präoperative und postoperative Erector-spinae-Plane-Blöcke bieten eine vergleichbare Analgesie und ein vergleichbares Erholungsprofil. Die kleinen Unterschiede, also niedrigere Schmerzwerte nach 24 Stunden zugunsten des postoperativen Blocks und bessere Komfortwerte zugunsten des präoperativen Blocks, sind statistisch, aber nach Einschätzung der Autoren nicht klinisch bedeutsam. Ein postoperativer ESP-Block kann eine praktikable Alternative sein, wenn ein präoperatives Setzen nicht möglich ist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42283815/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Does timing matter? Comparing pre- and postoperative erector spinae plane blocks in lumbar spine surgery.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42234037",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Spine J",
+   "datum": "2026-06",
+   "bereich": [
+    "ws",
+    "infekt"
+   ],
+   "titel": "Zementaugmentation von Pedikelschrauben-Konstrukten als Einflussfaktor für das Risiko von Implantatversagen bei instrumentierten Eingriffen an der metastatisch befallenen Wirbelsäule: eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "quelle": "Li et al., Eur Spine J 2026 · PMID 42234037",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42234037/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cement augmentation of pedicle screw constructs as a modifier of hardware failure risk in instrumented metastatic spine surgery: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42349518",
    "typ": "studie",
    "status": "RCT · Int J Sports Med",
@@ -3808,6 +3963,26 @@
    "quelleTyp": "pubmed",
    "pruefung": 2,
    "originaltitel": "Supervised rehabilitation comparable to single advice session after nonoperative treatment of displaced proximal humerus fracture: a randomized controlled trial.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42141191",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Spine J",
+   "datum": "2026-05",
+   "bereich": [
+    "ws",
+    "kinder"
+   ],
+   "titel": "Optimaler distaler Fusionslevel bei Patienten mit neuromuskulärer Skoliose: eine Meta-Analyse vergleichender Studien mit 1685 Patienten über 15 Jahre",
+   "quelle": "Yong et al., Eur Spine J 2026 · PMID 42141191",
+   "kurz": "Es wird untersucht, ob die Fixierung bis zum Becken oder die Versteifung nur bis zur Lendenwirbelsäule bei der Operation einer neuromuskulären Skoliose besser ist. Die Autoren führten eine systematische Übersichtsarbeit und Meta-Analyse vergleichender Studien (PubMed und Ovid, Veröffentlichungen 2010 bis 2025) durch, eingeschlossen wurden 10 Studien mit 1685 Patienten. Zwischen beiden Gruppen gab es keine signifikanten Unterschiede bei Blutverlust, Krankenhausaufenthalt, Skoliosekorrektur, Beckenschiefstand-Korrektur, Komplikationsraten und Reoperationsraten. Die Beckenfixierung war mit einer längeren Operationszeit verbunden, erhielt die Beckenschiefstellung bei der Nachuntersuchung jedoch besser. Funktionelle Ergebnisse und Lebensqualität waren zwischen den Gruppen ähnlich, wobei die Evidenz hierzu begrenzt ist.",
+   "praxis": "Beide Verfahren erreichen eine zufriedenstellende Deformitätskorrektur bei neuromuskulärer Skoliose. Die Beckenfixierung wird bei schwerem Beckenschiefstand (> 15°-17°), abhängigem Sitzgleichgewicht oder spastischen neuromuskulären Erkrankungen empfohlen. Die Versteifung bis unterhalb des Beckens eignet sich bei flexibleren Krümmungen, ausreichender Rumpfkontrolle und einem Beckenschiefstand unter 15°. Eine individualisierte operative Planung auf Basis radiologischer und funktioneller Befunde ist für optimale Ergebnisse essenziell.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42141191/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Optimal distal fusion level in patients with neuromuscular scoliosis: a meta-analysis of comparative studies with 1685 patients over 15 years.",
+   "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
