@@ -1,34 +1,31 @@
 {
  "version": 1,
- "generated": "2026-12-11T04:57:23.516Z",
+ "generated": "2026-12-12T04:47:04.047Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-11T04:56:08.597Z",
+  "lauf": "2026-12-12T04:46:56.776Z",
   "ki": "Claude",
-  "versucht": 10,
-  "kurzOk": 8,
-  "irrelevant": 1,
+  "versucht": 1,
+  "kurzOk": 0,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 41,
-   "zu lang": 2,
-   "Zahl nicht in der Quelle": 1,
+   "Gegenprüfung: nicht belegt": 10,
    "nichts eindeutig belegt – nur Titel": 1
   },
   "beispiele": [
    {
-    "pmid": "42234037",
+    "pmid": "43167878",
     "nichtBelegt": [
-     "Es handelt sich um eine systematische Übersichtsarbeit mit Meta-Analyse nach PRISMA-2020-Richtlinien; eingeschlossen wurden 13 Studien mit insgesamt 886 Patienten. (Zahl nicht in der Quelle: 13)",
-     "Die Studie untersucht, ob die Zementaugmentation von Pedikelschrauben (CAPS) das Risiko von Implantatversagen nach instrumentierter Fixation bei Wirbelsäulenmetastasen verändert, und ob der Spinal Instability Neoplastic Score (SINS) dabei als Einflussfaktor wirkt.",
-     "In den CAPS-Gruppen lag die gepoolte Rate an Implantatversagen bei 4,3 % (95 %-KI 1,8-7,9 %), in den nicht augmentierten Kontrollgruppen bei 12,5 % (95 %-KI 2,9-27,5 %)."
+     "Untersucht wurde, wie sich kontraläsionale plantare periphere elektrische Stimulation (PES) und Magnetstimulation des hinteren parietalen Kortex (PPC-TMS), allein und kombiniert, auf Motorik, Gleichgewicht, Alltagsaktivitäten und Gangparameter bei subakuter Hemiparese nach Schlaganfall auswirken.",
+     "Gegenüber der Kontrollgruppe waren die FMA-LE-Werte in der PES-Gruppe um 1,60, in der PPC-TMS-Gruppe um 1,70 und in der kombinierten Gruppe um 6,20 Punkte höher (jeweils P < 0,05).",
+     "Es gab eine signifikante PES×PPC-TMS-Interaktion (P = 0,004); PASS, BBS und MBI verbesserten sich ebenfalls, am stärksten in der kombinierten Gruppe."
     ]
    }
   ],
-  "zweiterVersuch": 7,
-  "nurFazit": 5
+  "zweiterVersuch": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -3287,6 +3284,24 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Higher anticholinergic burden is associated with increased medium- and long-term mortality following hip fracture: A systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43167878",
+   "typ": "studie",
+   "status": "RCT · J Neuroeng Rehabil",
+   "datum": "2026-07",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Kontraläsionale plantare periphere elektrische Stimulation kombiniert mit kontraläsionaler transkranieller Magnetstimulation des hinteren parietalen Kortex fördert die motorische Erholung der unteren Extremität bei Schlaganfallpatienten mit Hemiparese: eine randomisierte, doppelblinde, faktorielle kontrollierte Studie.",
+   "quelle": "Wang et al., J Neuroeng Rehabil 2026 · PMID 43167878",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167878/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Contralesional plantar peripheral electrical stimulation combined with contralesional posterior parietal cortex repetitive transcranial magnetic stimulation promotes lower-limb motor recovery in stroke patients with hemiparesis: a randomized, double-blind, factorial controlled trial.",
    "pruefung": 2
   },
   {
