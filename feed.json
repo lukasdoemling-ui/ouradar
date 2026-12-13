@@ -1,31 +1,59 @@
 {
  "version": 1,
- "generated": "2026-12-12T04:47:04.047Z",
+ "generated": "2026-12-13T05:13:59.542Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-12T04:46:56.776Z",
+  "lauf": "2026-12-13T05:10:16.950Z",
   "ki": "Claude",
-  "versucht": 1,
-  "kurzOk": 0,
-  "irrelevant": 0,
+  "versucht": 28,
+  "kurzOk": 21,
+  "irrelevant": 3,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 10,
-   "nichts eindeutig belegt – nur Titel": 1
+   "Gegenprüfung: nicht belegt": 103,
+   "nichts eindeutig belegt – nur Titel": 4,
+   "Empfehlung, die nicht in der Quelle steht": 4,
+   "zu lang": 18,
+   "Zahl nicht in der Quelle": 6
   },
   "beispiele": [
    {
-    "pmid": "43167878",
+    "pmid": "42849524",
     "nichtBelegt": [
-     "Untersucht wurde, wie sich kontraläsionale plantare periphere elektrische Stimulation (PES) und Magnetstimulation des hinteren parietalen Kortex (PPC-TMS), allein und kombiniert, auf Motorik, Gleichgewicht, Alltagsaktivitäten und Gangparameter bei subakuter Hemiparese nach Schlaganfall auswirken.",
-     "Gegenüber der Kontrollgruppe waren die FMA-LE-Werte in der PES-Gruppe um 1,60, in der PPC-TMS-Gruppe um 1,70 und in der kombinierten Gruppe um 6,20 Punkte höher (jeweils P < 0,05).",
-     "Es gab eine signifikante PES×PPC-TMS-Interaktion (P = 0,004); PASS, BBS und MBI verbesserten sich ebenfalls, am stärksten in der kombinierten Gruppe."
+     "Untersucht wurde, ob Duloxetin bei Patienten ohne psychiatrische Vorerkrankungen, die sich einer primären, einseitigen totalen Hüftendoprothese unterziehen, Angst und Stressreaktion um die Operation herum verringert.",
+     "Es handelt sich um eine doppelblinde randomisierte kontrollierte Studie mit 100 Patienten, die entweder Duloxetin (60 mg täglich) oder Placebo erhielten.",
+     "Am zweiten postoperativen Tag hatte die Duloxetin-Gruppe signifikant niedrigere Werte in der Hamilton-Angstskala (HAMA) und der Selbstbeurteilungs-Angstskala (SAS)."
+    ]
+   },
+   {
+    "pmid": "43013120",
+    "nichtBelegt": [
+     "Ob eine routinemäßige Ultraschall-Triage tatsächlich zu weniger MRT-Überweisungen und insgesamt zu Kosteneinsparungen führt, muss laut den Autoren in prospektiven gesundheitsökonomischen Studien noch untersucht werden. (Empfehlung, die nicht in der Quelle steht)",
+     "Die Meta-Analyse untersucht die diagnostische Genauigkeit des Ultraschalls bei Verletzungen des vorderen Talofibularligaments (ATFL).",
+     "Eingeschlossen wurden 21 Studien mit insgesamt 1248 Patienten."
+    ]
+   },
+   {
+    "pmid": "42246693",
+    "nichtBelegt": [
+     "Die Studie untersucht, ob Dexamethason oder Dexmedetomidin als Zusätze zum ultraschallgesteuerten Erector-spinae-Plane-Block (ESPB) die Zeit bis zur ersten Notfall-Opioidgabe verlängern, den Opioidverbrauch in den ersten 48 Stunden senken und die postoperativen systemischen Entzündungsmarker verringern.",
+     "Es handelt sich um eine prospektive, randomisierte, dreifach verblindete kontrollierte Studie mit 90 erwachsenen Patienten nach dorsaler lumbaler Dekompression mit instrumentierter Fusion, die auf drei Gruppen verteilt wurden.",
+     "Die mittlere Zeit bis zur ersten Opioidgabe betrug 6,2 ± 0,8 Stunden mit Ropivacain allein, 12,7 ± 2,7 Stunden mit Dexamethason und 15,5 ± 2,0 Stunden mit Dexmedetomidin."
+    ]
+   },
+   {
+    "pmid": "42987382",
+    "nichtBelegt": [
+     "Die randomisierte kontrollierte Studie untersuchte, ob Clindamycin oder eine Chlorhexidin-Waschung die Rate oberflächlicher Wundinfektionen (SSI) innerhalb von 30 Tagen nach Exzision bei Patienten mit Lappen- und Transplantationsoperationen unterhalb des Knies senkt, verglichen mit einer Kontrollgruppe.",
+     "Die absolute Reduktion durch Clindamycin betrug insgesamt 32,4 % (95 %-KI 1,2 bis 63,6; P = 0,06); bei Lappenrekonstruktionen 46,2 % (95 %-KI 19,1 bis 73,3; P < 0,05).",
+     "Für Chlorhexidin betrug die absolute Reduktion 13,3 % (95 %-KI -21,4 bis 48,1; P = 0,456)."
     ]
    }
   ],
-  "zweiterVersuch": 1
+  "zweiterVersuch": 23,
+  "nurFazit": 13
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -420,6 +448,44 @@
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42974825",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Neurosurg Sci",
+   "datum": "2026-11",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Management von Aspirin bei lumbaler Fusion: ein systematischer Review und eine Meta-Analyse",
+   "quelle": "DI Cosmo et al., J Neurosurg Sci 2026 · PMID 42974825",
+   "kurz": "Es wird untersucht, ob die perioperative Gabe von Acetylsalicylsäure (ASS) bei lumbaler Fusionsoperation im Vergleich zu keiner ASS-Gabe Blutungen oder Komplikationen beeinflusst. Die Analyse basiert auf vier Beobachtungsstudien mit insgesamt 700 Patienten (316 mit ASS, 384 Kontrollen). ASS-Fortführung oder -Absetzen hatte keinen signifikanten Einfluss auf den intraoperativen Blutverlust (MD 31,29 ml; 95%-KI -2,89 bis 65,47; P=0,07), die postoperative Drainage, die Operationsdauer oder die Krankenhausverweildauer. Auch Komplikations-, Morbiditäts- und Mortalitätsraten waren zwischen den Gruppen vergleichbar; die Subgruppenanalyse nach Absetzzeitpunkt zeigte keine signifikanten Unterschiede.",
+   "praxis": "Die Autoren schlussfolgern, dass die Fortführung von niedrig dosiertem ASS während einer lumbalen Fusion keine perioperativen Blutungen, Komplikationen oder Mortalität zu erhöhen scheint. Wegen möglicher kardiovaskulärer Risiken durch Unterbrechung sollte ein Absetzen nur bei sorgfältig ausgewählten Patienten nach multidisziplinärer Beurteilung und individueller Risikoabschätzung erfolgen. Die Evidenz ist jedoch durch retrospektive Designs und kleine Fallzahlen begrenzt, weshalb weitere hochwertige prospektive Studien nötig sind, um diese Befunde zu bestätigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42974825/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Management of aspirin in lumbar fusion: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42987382",
+   "typ": "studie",
+   "status": "RCT · Aust J Gen Pract",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma",
+    "infekt"
+   ],
+   "titel": "Clindamycin und Reduktion der bakteriellen Last zur Prophylaxe von Infektionen der Operationsstelle nach Lappen- und Transplantationsoperationen unterhalb des Knies",
+   "quelle": "Rosengren et al., Aust J Gen Pract 2026 · PMID 42987382",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42987382/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clindamycin and bacterial load reduction as prophylaxis for surgical site infection after below-knee flap and graft procedures.",
+   "pruefung": 2
   },
   {
    "id": "pm43110702",
@@ -1295,6 +1361,102 @@
    "pruefung": 2
   },
   {
+   "id": "pm42849524",
+   "typ": "studie",
+   "status": "RCT · Orthop Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Wirkung von Duloxetin auf den perioperativen Angststatus und die Stressreaktion nach totaler Hüftendoprothetik: Eine randomisierte kontrollierte Studie",
+   "quelle": "Li et al., Orthop Surg 2026 · PMID 42849524",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42849524/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Duloxetine on the Perioperative Anxiety Status and Stress Response Following Total Hip Arthroplasty: A Randomized Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42972238",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Anesthesiol",
+   "datum": "2026-10",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Analgetische Wirksamkeit regionaler und lokaler Analgesieverfahren bei vorderer Kreuzbandrekonstruktion bei Erwachsenen unter Allgemeinanästhesie: systematische Übersichtsarbeit und Netzwerk-Metaanalyse",
+   "quelle": "Xu et al., BMC Anesthesiol 2026 · PMID 42972238",
+   "kurz": "Fazit der Autoren: Die möglichen analgetischen Vorteile unterschieden sich je nach Endpunkt, und zentrale Schätzungen wurden nach Ausschluss der Studien mit hohem Verzerrungsrisiko unpräziser. Funktionelle Endpunkte wurden nicht systematisch ausgewertet, und unerwünschte Ereignisse wurden nur anhand von Übelkeit und Erbrechen erfasst. Die Befunde belegen nicht die insgesamt klinische Überlegenheit einer einzelnen Strategie.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42972238/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Analgesic efficacy of regional and local analgesic techniques for anterior cruciate ligament reconstruction in adults undergoing general anesthesia: a systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42963465",
+   "typ": "studie",
+   "status": "Meta-Analyse · Neurosurg Rev",
+   "datum": "2026-10",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Harn- und sexuelle Funktionsergebnisse bei Patientinnen nach elektiver Lendenwirbelsäulenchirurgie: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Bekelman et al., Neurosurg Rev 2026 · PMID 42963465",
+   "kurz": "Die Autoren untersuchten, wie häufig nach elektiven Eingriffen an der Lendenwirbelsäule (Fusion oder Bandscheibenprothese) bei Frauen Harn- und sexuelle Funktionsstörungen auftreten. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse, die PubMed, Embase und Scopus nach PRISMA-Richtlinien durchsuchte. Bei Patientinnen nach Fusion oder Bandscheibenprothese lag die gepoolte Häufigkeit einer postoperativen Harnverhaltung bei 14% (95%-KI, 7-26). Für eine beeinträchtigte postoperative Sexualfunktion ergab sich eine explorative Schätzung von 23% (95%-KI, 12-38), die auf sechs Kohorten mit 283 Patientinnen beruht, die größtenteils mit nicht validierten Instrumenten erfasst wurden. Keiner der beiden zeitlichen Trends war statistisch signifikant.",
+   "praxis": "Bei Frauen nach elektiver Lendenwirbelsäulenfusion oder Bandscheibenprothese treten postoperative Harn- und Sexualfunktionsveränderungen auf und werden wahrscheinlich eher zu selten erkannt, als dass sie selten sind. Da die Evidenz beobachtend, heterogen und größtenteils ohne präoperative Funktionsbeurteilung ist, belegt sie keine Kausalität und stützt keine endgültigen klinischen Empfehlungen. Chirurgen können geschlechtsspezifische Beratung und Verlaufskontrollen von Harn- und Sexualfunktion erwägen. Die Schätzung zur Sexualfunktion ist explorativ; prospektive, auf Frauen fokussierte Studien mit validierten Instrumenten und präoperativen Ausgangswerten sind nötig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42963465/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Urinary and sexual functional outcomes in female patients following elective lumbar spine surgery: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42955165",
+   "typ": "studie",
+   "status": "RCT · J Robot Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Robotergestützte minimalinvasive versus konventionelle offene transforaminale lumbale Interbody-Fusion bei degenerativen Erkrankungen der Lendenwirbelsäule: eine prospektive randomisierte kontrollierte Studie",
+   "quelle": "Wang et al., J Robot Surg 2026 · PMID 42955165",
+   "kurz": "Fazit der Autoren: Die robotergestützte MIS-TLIF war mit einer früheren Erholung, höherer Schraubengenauigkeit und einer größeren postoperativen Querschnittsfläche des Musculus multifidus verbunden, aber auch mit einer längeren Operationszeit, ohne dass mittelfristige klinische oder fusionsbezogene Vorteile nachgewiesen wurden. Größere multizentrische Studien sind erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42955165/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Robot-assisted minimally invasive versus conventional open transforaminal lumbar interbody fusion for lumbar degenerative disease: a prospective randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42880586",
+   "typ": "studie",
+   "status": "RCT · Braz J Anesthesiol",
+   "datum": "2026-10",
+   "bereich": [
+    "ws",
+    "trauma"
+   ],
+   "titel": "Bewegung der Halswirbelsäule bei der Trachealintubation mit Videolaryngoskopie im Vergleich zur Macintosh-Laryngoskopie bei Erwachsenen mit Halswirbelsäulen-Operation: eine randomisierte kontrollierte Studie.",
+   "quelle": "Doan et al., Braz J Anesthesiol 2026 · PMID 42880586",
+   "kurz": "Untersucht wurde, ob die Intubation mit einem Videolaryngoskop (ClearVue) die Bewegung der Halswirbelsäule im Vergleich zur Macintosh-Laryngoskopie verringert. Die Studie war eine randomisierte kontrollierte Studie (1:1) bei Erwachsenen, die sich einer elektiven Halswirbelsäulen-Operation unterzogen. Die kumulative Bewegung C0‒C5 betrug in Gruppe V 19,71 (4,75) Grad und in Gruppe M 26,32 (8,46) Grad (Mittelwertdifferenz 6,61; 95% KI 2,91‒10,31; p < 0,001). Bei C0‒C1 betrug die Bewegung 2,68 (2,53) gegenüber 4,68 (2,42) Grad (p = 0,004). Bei erfolgreicher Intubation im ersten Versuch war die Intubationszeit in Gruppe V kürzer (21,75 ± 3,64 s gegenüber 31,71 ± 21,25 s).",
+   "praxis": "Die Videolaryngoskopie mit ClearVue reduzierte die gemessene Bewegung der oberen Halswirbelsäule und die kumulative Bewegung C0‒C5 im Vergleich zur Macintosh-Laryngoskopie. Die Befunde sind als biomechanische Surrogatergebnisse zu verstehen und nicht als Beleg für einen neurologischen Schutz.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42880586/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cervical spine motion during tracheal intubation with videolaryngoscopy versus Macintosh laryngoscopy in adults undergoing cervical spine surgery: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42956696",
    "typ": "studie",
    "status": "Meta-Analyse · Geriatr Nurs",
@@ -2034,6 +2196,65 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42721828",
+   "typ": "studie",
+   "status": "RCT · Braz J Phys Ther",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Knöchelpumpübungen bewirken keinen klinisch bedeutsamen Nutzen bei Schwellung, Schmerz, Funktion oder Beweglichkeit nach akuter Knöchelverstauchung: eine randomisiert-kontrollierte Studie.",
+   "quelle": "Nunes et al., Braz J Phys Ther 2026 · PMID 42721828",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass das Hinzufügen von Knöchelpumpübungen zur üblichen Behandlung eine statistisch signifikante, aber kleine kurzfristige Verringerung der Schwellung bewirkte, die vermutlich nicht klinisch bedeutsam ist. Bei Schmerz, Beweglichkeit und Funktion wurden keine Vorteile festgestellt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42721828/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ankle pump exercises do not produce clinically meaningful benefits in oedema, pain, functionality or mobility after acute ankle sprain: a randomised controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42696765",
+   "typ": "studie",
+   "status": "RCT · J Neurosurg Spine",
+   "datum": "2026-09",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Die Wirkung von niedrig dosiertem Ketorolac bei minimalinvasiven transforaminalen lumbalen Interkorporellen Fusionen: Abschlussanalyse einer randomisierten, doppelblinden, placebokontrollierten Studie.",
+   "quelle": "Claus et al., J Neurosurg Spine 2026 · PMID 42696765",
+   "kurz": "Fazit der Autoren: Kurzzeitig verabreichtes, niedrig dosiertes Ketorolac nach MIS TLIF mit BMP erhielt nicht-unterlegene Fusionsraten und reduzierte gleichzeitig den Opioidbedarf, die Krankenhausverweildauer und die frühen postoperativen Schmerzen deutlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42696765/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effect of low-dose ketorolac on minimally invasive transforaminal lumbar interbody fusions: final analysis of a randomized, double-blinded, placebo-controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42803133",
+   "typ": "studie",
+   "status": "Meta-Analyse · Vet Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "knie",
+    "infekt"
+   ],
+   "titel": "Infektionen der Operationsstelle nach Tibiaplateau-Nivellierungsosteotomie: Eine systematische Übersichtsarbeit mit Metaanalyse zu Prävalenz und assoziierten Risikofaktoren",
+   "quelle": "Bidjarano et al., Vet Surg 2026 · PMID 42803133",
+   "kurz": "Ziel war es, die Gesamtprävalenz von Infektionen der Operationsstelle (SSI) nach einer Tibiaplateau-Nivellierungsosteotomie (TPLO) bei Hunden zu bestimmen und assoziierte Risikofaktoren über veröffentlichte Studien hinweg zu untersuchen. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse, eingeschlossen wurden tierärztliche Patienten mit TPLO. Die Metaanalyse umfasste 30 Studien mit 8820 Hunden (9576 TPLOs). Die gepoolte SSI-Rate betrug 9,11 % (Spanne: 2,9 %-25,9 %), die Explantationsrate 4,11 % (Spanne: 0 %-33,36 %). Die Heterogenität zwischen den Studien war moderat bis hoch. In vergleichbaren Studien war die postoperative Antibiotikagabe mit geringeren Chancen für eine SSI assoziiert, das Körpergewicht zeigte kaum Zusammenhang mit dem SSI-Risiko.",
+   "praxis": "Die Autoren betonen die Notwendigkeit standardisierter Berichterstattung und von Infektionspräventionsstrategien in der klinischen Praxis. Hochwertigere Evidenz ist erforderlich; die Literatur ist überwiegend retrospektiv. Die Trends in dieser großen Population könnten jedoch genutzt werden, um Qualitätskontrollmaßnahmen in Kliniken zu starten, mit dem Ziel, die SSI-Raten nach TPLO zu senken. Die Befunde zu Antibiotika und Körpergewicht sind nur vorsichtig zu interpretieren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42803133/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Tibial plateau leveling osteotomy surgical site infections: A systematic review with meta-analysis of prevalence and associated risk factors.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
@@ -2822,6 +3043,159 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43013120",
+   "typ": "studie",
+   "status": "Meta-Analyse · Langenbecks Arch Surg",
+   "datum": "2026-08",
+   "bereich": [
+    "fuss",
+    "trauma"
+   ],
+   "titel": "Genauigkeit des Ultraschalls bei der Diagnose einer Verletzung des vorderen Talofibularligaments: eine Meta-Analyse",
+   "quelle": "Wu et al., Langenbecks Arch Surg 2026 · PMID 43013120",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013120/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Accuracy of ultrasound in diagnosing anterior talofibular ligament injury: a meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43069239",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-08",
+   "bereich": [
+    "knie",
+    "trauma"
+   ],
+   "titel": "Klinisches Ergebnis nach Kreuzbandrekonstruktion bei gleichzeitiger Verletzung des medialen Kollateralbandes: systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Dezkooh et al., J Orthop Surg Res 2026 · PMID 43069239",
+   "kurz": "Fazit der Autoren: Operative und nicht-operative MCL-Behandlung bei kombinierten ACL+MCL-Verletzungen führen zu vergleichbaren funktionellen Ergebnissen. Wegen erheblicher Heterogenität, kleiner Studienzahlen (n=2-5) und fehlender Daten nach Verletzungsgrad kann jedoch keine eindeutige Empfehlung für eine selektive Operation gegeben werden. Kombinierte Verletzungen zeigen im Vergleich zu isolierten ACL-Verletzungen schlechtere KOOS-Symptom- und KOOS-QOL-Werte. Da die Ergebnisse nicht nach MCL-Verletzungsgrad stratifiziert wurden, sollte der Vergleich zwischen operativer und nicht-operativer Behandlung nicht auf grad-spezifische Behandlungsentscheidungen übertragen werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43069239/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinical outcome in patients undergoing ACL reconstruction in the presence of concomitant MCL injury: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42972476",
+   "typ": "studie",
+   "status": "RCT · Stem Cell Res Ther",
+   "datum": "2026-08",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Mehrfache intraartikuläre Injektionen von mesenchymalen Stammzellen aus der Nabelschnur bei der Behandlung einer schweren Kniearthrose: eine randomisierte kontrollierte Studie mit dreifacher Verblindung",
+   "quelle": "Chen et al., Stem Cell Res Ther 2026 · PMID 42972476",
+   "kurz": "Fazit der Autoren: Verglichen mit SH bieten mehrfache intraartikuläre Injektionen von UC-MSCs laut den Autoren eine dauerhaftere Schmerzlinderung und eine größere funktionelle Verbesserung bei schwerer Kniearthrose, zusammen mit deutlichen Vorteilen bei Knorpelreparatur, Resorption des Knochenmarködems und Meniskusheilung. Die Therapie stelle eine innovative und wirksame Alternative zur konservativen Standardbehandlung der fortgeschrittenen Kniearthrose dar.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42972476/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Multiple intra-articular injections of umbilical cord mesenchymal stem cells in treating severe knee osteoarthritis: a triple-blind randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43046091",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-08",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Knochenmarkstimulation bei der arthroskopischen Rotatorenmanschetten-Reparatur: eine Metaanalyse",
+   "quelle": "Cerciello et al., J Orthop Surg Res 2026 · PMID 43046091",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Kombination aus ARCR und BMS mit einer signifikant niedrigeren Rerupturrate einhergeht, vor allem bei Einreihen-Reparatur, und mit besseren ASES-, CMS- und Elevationswerten am letzten Nachuntersuchungszeitpunkt. Bei Doppelreihen-Reparatur wurde kein signifikanter Unterschied bei der Rerupturrate gefunden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43046091/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Bone marrow stimulation in arthroscopic rotator cuff repair: a meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42983369",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-08",
+   "bereich": [
+    "schulter",
+    "alter"
+   ],
+   "titel": "Häufigkeit und Risikofaktoren für eine erneute Ruptur nach arthroskopischer Rotatorenmanschettenrekonstruktion bei Patienten mittleren und höheren Alters: eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Wang et al., BMC Musculoskelet Disord 2026 · PMID 42983369",
+   "kurz": "Die Studie untersuchte, wie häufig die Rotatorenmanschette nach arthroskopischer Rekonstruktion bei Patienten mittleren und höheren Alters erneut reißt, und welche Risikofaktoren damit zusammenhängen. Eingeschlossen wurden 273 Studien mit 147.042 Patienten für die Rerupturrate sowie 35 Kohorten- bzw. Fall-Kontroll-Studien mit 12.031 Patienten für die Risikofaktoren. Die gepoolte Rerupturrate lag bei 17 % (95 %-Konfidenzintervall 16 %-18 %). Ein erneuter Riss war unter anderem mit männlichem Geschlecht, Raucheranamnese, Diabetes mellitus, Hyperlipidämie, stärkerer Fettinfiltration der Rotatorenmanschettenmuskulatur und größerer Rissgröße assoziiert.",
+   "praxis": "Ein erneuter Riss nach arthroskopischer Rekonstruktion ist bei Patienten mittleren und höheren Alters häufig (17 %). Er hängt eng mit metabolischen Begleiterkrankungen (Diabetes mellitus und Hyperlipidämie), männlichem Geschlecht, Rauchstatus, Rissgröße und Grad der Fettinfiltration der Muskulatur zusammen. Eine umfassende präoperative Evaluation dieser Faktoren könnte die Risikoeinschätzung verbessern und die chirurgische Entscheidung sowie den Einsatz ergänzender Maßnahmen bei Hochrisikopatienten unterstützen, um Reruptur-Raten zu senken und das Ergebnis zu verbessern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42983369/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Incidence and risk factors for rotator cuff retear after arthroscopic rotator cuff repair in middle-aged and older patients: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42983341",
+   "typ": "studie",
+   "status": "RCT · BMC Musculoskelet Disord",
+   "datum": "2026-08",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Virtual-Reality-unterstützte Rehabilitation nach arthroskopischer Rotatorenmanschettenrekonstruktion bei kleinen bis mittelgroßen Supraspinatus-Rissen: eine prospektive, randomisierte kontrollierte Studie mit verblindeten Untersuchern",
+   "quelle": "Wu et al., BMC Musculoskelet Disord 2026 · PMID 42983341",
+   "kurz": "Fazit der Autoren: In der Complete-Case-Analyse war VR-Rehabilitation mit niedrigeren aktivitätsbezogenen Schmerzen nach 6 Wochen und 2 Monaten sowie niedrigeren TSK-17-Werten nach 3 Monaten verbunden als konventionelle Rehabilitation. Die Schmerzunterschiede lagen unter der klinischen Relevanzschwelle, und die klinische Bedeutung des TSK-17-Unterschieds bleibt unklar. Nach 6 Monaten zeigte sich kein Gruppenunterschied bei Schmerzen oder TSK-17, und die Studie belegte keine breiteren funktionellen, strukturellen oder neuromuskulären Vorteile.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42983341/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Virtual reality-assisted rehabilitation after arthroscopic rotator cuff repair for small-to-medium supraspinatus tears: a prospective assessor-blinded randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43046008",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-08",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Vergleich der lumbalen Interbody-Fusion mit PEEK-Cage, titanbeschichtetem PEEK-Cage und 3D-gedrucktem porösem Titan-Cage zur Behandlung degenerativer Lendenwirbelsäulenerkrankungen: ein systematischer Review und eine Netzwerk-Metaanalyse.",
+   "quelle": "Li et al., BMC Musculoskelet Disord 2026 · PMID 43046008",
+   "kurz": "Fazit der Autoren: Sowohl der 3D-gedruckte poröse Titan-Cage als auch der titanbeschichtete PEEK-Cage verbesserten die frühe knöcherne Fusion nach 6 Monaten. Nach 1 Jahr erhöhte der 3D-gedruckte Titan-Cage die Fusionsrate gegenüber dem titanbeschichteten PEEK-Cage. Der 3D-gedruckte Titan-Cage verringerte nach 6 Monaten das Risiko einer Cage-Subsidenz gegenüber dem unbeschichteten PEEK-Cage. Die Vergleiche zwischen 3D-gedrucktem Titan-Cage und titanbeschichtetem PEEK-Cage beruhen überwiegend auf indirekter Evidenz, da nur 2 Studien direkte Vergleichsdaten lieferten; dies kann das Vertrauen in die relativen Vorteile des 3D-gedruckten Titan-Cages gegenüber dem titanbeschichteten PEEK-Cage verringern, und die Gesamtergebnisse sind mit entsprechender Vorsicht zu interpretieren. Die Autoren betonen außerdem, dass die Analyse ausschließlich radiologische Endpunkte berücksichtigte und radiologische Überlegenheit nicht unbedingt auf eine bessere klinische Wirksamkeit hinweist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43046008/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of lumbar interbody fusion with PEEK cage, titanium-coated PEEK cage and 3D-printed porous titanium cage for the treatment of lumbar degenerative disease: a systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43000320",
+   "typ": "studie",
+   "status": "RCT · BMC Med Educ",
+   "datum": "2026-08",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Unmittelbare Leistungseffekte eines Schraubenplatzierungstrainings mit 3D-gedruckten Führungsschablonen an Lendenwirbelsäulenmodellen: eine randomisierte Lehrstudie",
+   "quelle": "Song et al., BMC Med Educ 2026 · PMID 43000320",
+   "kurz": "Untersucht wurden die unmittelbaren Leistungsergebnisse und die Lehrzufriedenheit bei einem Training zur Schraubenplatzierung mit 3D-gedruckten Führungsschablonen an Lendenwirbelsäulenmodellen. An der randomisierten Studie nahmen 40 Weiterbildungsassistenten der Orthopädie teil. Die Versuchsgruppe mit Führungsschablonen erzielte eine kürzere Platzierungszeit, weniger Fehler, höhere Genauigkeitswerte und eine höhere Erfolgsrate (jeweils P < 0,05). Bei den theoretischen Werten gab es keinen signifikanten Unterschied; bei den operativen Werten und der Lehrbewertung schnitt die Versuchsgruppe besser ab (jeweils P < 0,05).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43000320/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Immediate performance effects of 3D-printed guide plate-assisted screw placement training in lumbar spine models: a randomized educational study.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42606828",
    "typ": "studie",
    "status": "Meta-Analyse · J Am Acad Orthop Surg",
@@ -3287,6 +3661,62 @@
    "pruefung": 2
   },
   {
+   "id": "pm43052915",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-07",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Vergleich der Behandlungsergebnisse von delaminierten und nicht delaminierten Rotatorenmanschettenrissen nach arthroskopischer Naht: systematische Übersicht und Metaanalyse",
+   "quelle": "Liu et al., BMC Musculoskelet Disord 2026 · PMID 43052915",
+   "kurz": "Fazit der Autoren: Delaminierte Sehnenrisse zeigen nach En-masse-Naht eine schlechtere vollständige Heilung und höhere Wiederrissraten als nicht delaminierte Risse. Die Delamination scheint jedoch die patientenberichteten Scores und die postoperative Beweglichkeit nicht zu beeinflussen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43052915/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Outcomes comparison of delaminated and nondelaminated rotator cuff tears after arthroscopic repair: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42462059",
+   "typ": "studie",
+   "status": "RCT · J Bone Joint Surg Am",
+   "datum": "2026-07",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Platzierung dreieckiger Titanimplantate oberhalb von Beckenfixationsschrauben reduziert das Versagen der Beckenfixation bei mehrsegmentaler Wirbelsäulenfusion: Ergebnisse einer randomisiert kontrollierten Studie",
+   "quelle": "Elder et al., J Bone Joint Surg Am 2026 · PMID 42462059",
+   "kurz": "Fazit der Autoren: Die Platzierung von TTI oberhalb der S2AI-Schrauben reduzierte die Rate des Versagens der Beckenfixation bei Patienten mit mehrsegmentaler Wirbelsäulenfusion und Beckenfixation.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42462059/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Placement of Triangular Titanium Implants Suprajacent to Pelvic Fixation Screws Reduces Pelvic Fixation Failure in Multilevel Spinal Fusion: Results of a Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42398024",
+   "typ": "studie",
+   "status": "RCT · Pain Med",
+   "datum": "2026-07",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Dermabond versus Nahtfixierung zur Verankerung von Probe-Elektroden für Rückenmarkstimulatoren: eine randomisierte, innerpatienten-kontrollierte Studie.",
+   "quelle": "Hurley et al., Pain Med 2026 · PMID 42398024",
+   "kurz": "Untersucht wird, ob Dermabond (2-Octylcyanoacrylat) bei perkutanen Probe-Elektroden für Rückenmarkstimulatoren eine bessere Stabilität bietet als eine Naht, und ob die Elektrodenwanderung eher von Patientenfaktoren als von der Verankerungsmethode abhängt. Es handelt sich um eine prospektive, randomisierte, innerpatienten-kontrollierte Studie mit 48 Erwachsenen (96 Elektroden), die beidseitig thorakal implantiert wurden. Die mittlere absolute Wanderung betrug 9,15 ± 14,49 mm bei Dermabond und 10,60 ± 17,42 mm bei Naht; die paarweise Differenz war -1,46 mm (95%-KI -6,73 bis 3,81; P = ,58). Männliches Geschlecht (+8,17 mm; P = ,036) und frühere Wirbelsäulenoperationen (+7,08 mm; P = ,048) sagten eine stärkere Wanderung voraus, BMI, Alter und Fixierungsmethode nicht. Klinisch relevante Wanderung (≥ 9 mm) trat bei 27,1 % der Dermabond- und 22,9 % der Nahtelektroden auf (McNemar P = ,77).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42398024/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Dermabond versus suture fixation for spinal cord stimulator trial lead anchoring: a randomized within-patient controlled trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43167878",
    "typ": "studie",
    "status": "RCT · J Neuroeng Rehabil",
@@ -3711,6 +4141,44 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42246693",
+   "typ": "studie",
+   "status": "RCT · Clin Orthop Relat Res",
+   "datum": "2026-06",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Verbessern perineurale Dexamethason und Dexmedetomidin die Analgesie und die Entzündungsreaktion nach lumbaler Wirbelsäulenchirurgie?",
+   "quelle": "Reysner et al., Clin Orthop Relat Res 2026 · PMID 42246693",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42246693/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Do Perineural Dexamethasone and Dexmedetomidine Improve Analgesia and Inflammatory Response After Lumbar Spine Surgery?",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42347821",
+   "typ": "studie",
+   "status": "Meta-Analyse · ANZ J Surg",
+   "datum": "2026-06",
+   "bereich": [
+    "infekt",
+    "trauma"
+   ],
+   "titel": "Tiefen- und verfahrensspezifische Effekte antimikrobieller versus konventioneller Nahtmaterialien auf postoperative Wundinfektionen: Systematische Übersicht und Meta-Analyse",
+   "quelle": "Muakkassa et al., ANZ J Surg 2026 · PMID 42347821",
+   "kurz": "Fazit der Autoren: Antimikrobielles Nahtmaterial reduziert tiefe, nicht aber oberflächliche Wundinfektionen, der größte Nutzen zeigt sich in der Abdominal- und Kolorektalchirurgie. Die Autoren sprechen sich daher für einen selektiven, risikoadaptierten Einsatz antimikrobieller Nahtmaterialien aus.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42347821/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Depth and Procedure Specific Effects of Antimicrobial Versus Conventional Sutures on Surgical Site Infection: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42310161",
    "typ": "studie",
    "status": "Meta-Analyse · Eur Spine J",
@@ -3978,6 +4446,45 @@
    "quelleTyp": "pubmed",
    "pruefung": 2,
    "originaltitel": "Supervised rehabilitation comparable to single advice session after nonoperative treatment of displaced proximal humerus fracture: a randomized controlled trial.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42185633",
+   "typ": "studie",
+   "status": "RCT · Ir J Med Sci",
+   "datum": "2026-05",
+   "bereich": [
+    "fuss"
+   ],
+   "titel": "Unmittelbare Effekte von gelenk- versus weichteilorientierter manueller Therapie auf die Funktion der unteren Extremität und die Muskelmechanik bei Personen mit flexiblem Plattfuß: eine randomisierte kontrollierte Studie",
+   "quelle": "Sogut-Kazan et al., Ir J Med Sci 2026 · PMID 42185633",
+   "kurz": "Fazit der Autoren: J-MT und ST-MT bewirken unmittelbare, parameterspezifische Effekte beim flexiblen Plattfuß. J-MT verbessert die Dorsalextension, während ST-MT die mechanischen Muskeleigenschaften besser beeinflusst; dies spricht für die Auswahl gezielter Interventionen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42185633/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Immediate effects of joint- versus soft-tissue-oriented manual therapy on lower-limb function and muscle mechanics in individuals with flexible pes planus: a randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42178090",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Foot Ankle Surg",
+   "datum": "2026-05",
+   "bereich": [
+    "fuss",
+    "infekt"
+   ],
+   "titel": "Topische Antibiotika zur Prophylaxe von Operationswundinfektionen in der orthopädischen Fuß- und Sprunggelenkchirurgie: Eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Gunawan et al., J Foot Ankle Surg 2026 · PMID 42178090",
+   "kurz": "Die Studie untersucht, ob die routinemäßige Anwendung topischer Antibiotika während oder unmittelbar nach Operationen am Fuß und Sprunggelenk Wundinfektionen verhindert. Eingeschlossen wurden eine randomisierte kontrollierte Studie und drei Kohortenstudien mit insgesamt 1.404 Patienten. Alle Studien verwendeten Vancomycin-Pulver. 612 Patienten erhielten topische Antibiotika und 792 Patienten keine Antibiotika. Es zeigte sich kein Unterschied bei den Wundinfektionsraten zwischen beiden Gruppen (54 Fälle in der Behandlungsgruppe vs. 79 in der Kontrollgruppe; RR 0,95, 95%-KI 0,49 bis 1,85, p = 0,884).",
+   "praxis": "Die Autoren sehen nur schwache Evidenz für einen Nutzen der routinemäßigen Anwendung topischer Antibiotika in der Fuß- und Sprunggelenkchirurgie. Weitere ausreichend große randomisierte Studien seien notwendig, um ihren Nutzen in Hochrisikogruppen zu klären.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42178090/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Topical antibiotics for surgical site infection prophylaxis in orthopedic foot and ankle surgery: A systematic review and meta-analysis.",
+   "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
