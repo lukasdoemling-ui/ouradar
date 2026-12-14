@@ -1,62 +1,65 @@
 {
  "version": 1,
- "generated": "2026-12-13T05:13:59.542Z",
+ "generated": "2026-12-14T05:03:47.991Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-13T05:10:16.950Z",
+  "lauf": "2026-12-14T05:03:20.632Z",
   "ki": "Claude",
-  "versucht": 28,
-  "kurzOk": 21,
-  "irrelevant": 3,
+  "versucht": 4,
+  "kurzOk": 3,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 103,
-   "nichts eindeutig belegt – nur Titel": 4,
-   "Empfehlung, die nicht in der Quelle steht": 4,
-   "zu lang": 18,
-   "Zahl nicht in der Quelle": 6
+   "Gegenprüfung: nicht belegt": 13,
+   "Gegenprüfung nicht möglich": 1,
+   "Zahl nicht in der Quelle": 1
   },
-  "beispiele": [
-   {
-    "pmid": "42849524",
-    "nichtBelegt": [
-     "Untersucht wurde, ob Duloxetin bei Patienten ohne psychiatrische Vorerkrankungen, die sich einer primären, einseitigen totalen Hüftendoprothese unterziehen, Angst und Stressreaktion um die Operation herum verringert.",
-     "Es handelt sich um eine doppelblinde randomisierte kontrollierte Studie mit 100 Patienten, die entweder Duloxetin (60 mg täglich) oder Placebo erhielten.",
-     "Am zweiten postoperativen Tag hatte die Duloxetin-Gruppe signifikant niedrigere Werte in der Hamilton-Angstskala (HAMA) und der Selbstbeurteilungs-Angstskala (SAS)."
-    ]
-   },
-   {
-    "pmid": "43013120",
-    "nichtBelegt": [
-     "Ob eine routinemäßige Ultraschall-Triage tatsächlich zu weniger MRT-Überweisungen und insgesamt zu Kosteneinsparungen führt, muss laut den Autoren in prospektiven gesundheitsökonomischen Studien noch untersucht werden. (Empfehlung, die nicht in der Quelle steht)",
-     "Die Meta-Analyse untersucht die diagnostische Genauigkeit des Ultraschalls bei Verletzungen des vorderen Talofibularligaments (ATFL).",
-     "Eingeschlossen wurden 21 Studien mit insgesamt 1248 Patienten."
-    ]
-   },
-   {
-    "pmid": "42246693",
-    "nichtBelegt": [
-     "Die Studie untersucht, ob Dexamethason oder Dexmedetomidin als Zusätze zum ultraschallgesteuerten Erector-spinae-Plane-Block (ESPB) die Zeit bis zur ersten Notfall-Opioidgabe verlängern, den Opioidverbrauch in den ersten 48 Stunden senken und die postoperativen systemischen Entzündungsmarker verringern.",
-     "Es handelt sich um eine prospektive, randomisierte, dreifach verblindete kontrollierte Studie mit 90 erwachsenen Patienten nach dorsaler lumbaler Dekompression mit instrumentierter Fusion, die auf drei Gruppen verteilt wurden.",
-     "Die mittlere Zeit bis zur ersten Opioidgabe betrug 6,2 ± 0,8 Stunden mit Ropivacain allein, 12,7 ± 2,7 Stunden mit Dexamethason und 15,5 ± 2,0 Stunden mit Dexmedetomidin."
-    ]
-   },
-   {
-    "pmid": "42987382",
-    "nichtBelegt": [
-     "Die randomisierte kontrollierte Studie untersuchte, ob Clindamycin oder eine Chlorhexidin-Waschung die Rate oberflächlicher Wundinfektionen (SSI) innerhalb von 30 Tagen nach Exzision bei Patienten mit Lappen- und Transplantationsoperationen unterhalb des Knies senkt, verglichen mit einer Kontrollgruppe.",
-     "Die absolute Reduktion durch Clindamycin betrug insgesamt 32,4 % (95 %-KI 1,2 bis 63,6; P = 0,06); bei Lappenrekonstruktionen 46,2 % (95 %-KI 19,1 bis 73,3; P < 0,05).",
-     "Für Chlorhexidin betrug die absolute Reduktion 13,3 % (95 %-KI -21,4 bis 48,1; P = 0,456)."
-    ]
-   }
-  ],
-  "zweiterVersuch": 23,
-  "nurFazit": 13
+  "beispiele": [],
+  "zweiterVersuch": 3,
+  "nurFazit": 2
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43172660",
+   "typ": "studie",
+   "status": "RCT · J Am Acad Orthop Surg Glob Res Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "knie",
+    "trauma"
+   ],
+   "titel": "ROXI-APEX-Protokoll: Eine randomisierte, offene Phase-3-Studie zur Bewertung von Wirksamkeit und Sicherheit von REGN7508, einem monoklonalen Antikörper gegen Faktor XI, im Vergleich zu Apixaban und Enoxaparin bei Patienten nach totalem Kniegelenkersatz",
+   "quelle": "Kithcart et al., J Am Acad Orthop Surg Glob Res Rev 2026 · PMID 43172660",
+   "kurz": "Die Studie vergleicht REGN7508 mit den Standard-Antikoagulanzien Apixaban und Enoxaparin zur Thromboseprophylaxe nach elektivem primärem totalem Kniegelenkersatz. Geplant sind etwa 2000 erwachsene Patienten aus mehreren Ländern, die im Verhältnis 4:1:4:1 randomisiert werden. Das Abstract enthält noch keine Ergebnisse, da es sich um die Beschreibung des Studienprotokolls handelt. Primärer Endpunkt ist ein kombinierter Endpunkt aus symptomatischer und asymptomatischer venöser Thromboembolie sowie VTE-bedingtem Tod bis Tag 12. Wichtige sekundäre Endpunkte sind schwere und klinisch relevante nicht schwere Blutungen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172660/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "ROXI-APEX Protocol: A Phase 3, Randomized, Open-Label Study to Evaluate the Efficacy and Safety of REGN7508, a Monoclonal Antibody Targeting Factor XI, Compared With Apixaban and Enoxaparin in Patients After Total Knee Arthroplasty.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43171581",
+   "typ": "studie",
+   "status": "RCT · J Med Internet Res",
+   "datum": "2026-12",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Wirkung eines KI-gestützten physiotherapeutischen Programms bei Patienten mit unspezifischen Kreuzschmerzen: randomisierte kontrollierte Studie",
+   "quelle": "Schmitter et al., J Med Internet Res 2026 · PMID 43171581",
+   "kurz": "Fazit der Autoren: Die Ergänzung der konventionellen Physiotherapie durch ein KI-gestütztes Physiotherapieprogramm lieferte keinen eindeutigen Beleg für einen zusätzlichen Nutzen bei Patienten mit subakuten oder chronischen unspezifischen Kreuzschmerzen. Die Autoren weisen jedoch darauf hin, dass ihre Befunde auf eine möglicherweise klinisch relevante Verbesserung der funktionellen Beeinträchtigung hindeuten, die weiter untersucht werden sollte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171581/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of an AI-Assisted Physiotherapy Program in Patients With Nonspecific Low Back Pain: Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43152925",
    "typ": "studie",
@@ -4141,6 +4144,27 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42320007",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Trauma",
+   "datum": "2026-06",
+   "bereich": [
+    "trauma",
+    "knie",
+    "infekt"
+   ],
+   "titel": "Frühe definitive Versorgung und Risiko einer tiefen Operationswundinfektion nach ORIF bei Tibiakopffrakturen: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Le et al., J Orthop Trauma 2027 · PMID 42320007",
+   "kurz": "Fazit der Autoren: Die frühe definitive Versorgung von Tibiakopffrakturen war mit einem geringeren gepoolten Risiko für tiefe SSI und Gesamtinfektionen verbunden, ohne dass mehr Komplikationen auftraten. Die Ergebnisse sollten jedoch vorsichtig interpretiert werden und belegen keine Kausalität.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42320007/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Early Definitive Fixation and Risk of Deep Surgical Site Infection After Tibial Plateau ORIF: A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42246693",
    "typ": "studie",
    "status": "RCT · Clin Orthop Relat Res",
@@ -4447,6 +4471,22 @@
    "pruefung": 2,
    "originaltitel": "Supervised rehabilitation comparable to single advice session after nonoperative treatment of displaced proximal humerus fracture: a randomized controlled trial.",
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42214450",
+   "typ": "studie",
+   "status": "Meta-Analyse · Am J Phys Med Rehabil",
+   "datum": "2026-05",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Different Exercise Interventions on Knee Function Recovery After Anterior Cruciate Ligament Reconstruction: A Systematic Review of Network Meta-Analysis.",
+   "quelle": "Si et al., Am J Phys Med Rehabil 2027 · PMID 42214450",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42214450/",
+   "ki": false,
+   "quelleTyp": "pubmed"
   },
   {
    "id": "pm42185633",
