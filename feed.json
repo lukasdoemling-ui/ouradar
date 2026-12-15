@@ -1,24 +1,18 @@
 {
  "version": 1,
- "generated": "2026-12-14T05:03:47.991Z",
+ "generated": "2026-12-15T04:56:18.274Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-14T05:03:20.632Z",
+  "lauf": "2026-12-15T04:56:15.273Z",
   "ki": "Claude",
-  "versucht": 4,
-  "kurzOk": 3,
+  "versucht": 1,
+  "kurzOk": 1,
   "irrelevant": 0,
-  "nachgeholt": 0,
-  "gruende": {
-   "Gegenprüfung: nicht belegt": 13,
-   "Gegenprüfung nicht möglich": 1,
-   "Zahl nicht in der Quelle": 1
-  },
-  "beispiele": [],
-  "zweiterVersuch": 3,
-  "nurFazit": 2
+  "nachgeholt": 1,
+  "gruende": {},
+  "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -4478,15 +4472,19 @@
    "status": "Meta-Analyse · Am J Phys Med Rehabil",
    "datum": "2026-05",
    "bereich": [
-    "knie"
+    "knie",
+    "trauma"
    ],
-   "titel": "Different Exercise Interventions on Knee Function Recovery After Anterior Cruciate Ligament Reconstruction: A Systematic Review of Network Meta-Analysis.",
+   "titel": "Verschiedene Übungsinterventionen zur Wiederherstellung der Kniefunktion nach Rekonstruktion des vorderen Kreuzbands: Ein systematisches Review mit Netzwerk-Meta-Analyse",
    "quelle": "Si et al., Am J Phys Med Rehabil 2027 · PMID 42214450",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie untersucht, wie verschiedene Übungsinterventionen, darunter Training mit Blutflussrestriktion (BFRT), Ganzkörpervibrationstraining (WBVT) und isokinetisches Training (IT), die Kniefunktion nach einer VKB-Rekonstruktion beeinflussen. Dafür wurde eine Netzwerk-Meta-Analyse randomisierter kontrollierter Studien durchgeführt; das Abstract nennt 29 eingeschlossene Studien mit 9 Interventionen. Funktionelles Widerstandstraining (FRT) und Wassertraining (WBT) zeigten die größten Verbesserungen im Lysholm-Score. WBVT und BFRT waren bei der Quadrizepskraft am besten, WBVT und IT beim Limb Symmetry Index (LSI).",
+   "praxis": "Die Autoren schließen, dass WBVT und IT die Quadrizepskraft und den LSI verbessern, während FRT und WBT in der frühen Rehabilitation wirksam sind. BFRT steigert die Kraft, hat aber nur eine begrenzte Wirkung auf den LSI.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42214450/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Different Exercise Interventions on Knee Function Recovery After Anterior Cruciate Ligament Reconstruction: A Systematic Review of Network Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42185633",
