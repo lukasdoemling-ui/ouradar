@@ -1,17 +1,20 @@
 {
  "version": 1,
- "generated": "2026-12-15T04:56:18.274Z",
+ "generated": "2026-12-16T03:57:33.068Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-15T04:56:15.273Z",
+  "lauf": "2026-12-16T03:57:22.857Z",
   "ki": "Claude",
-  "versucht": 1,
+  "versucht": 2,
   "kurzOk": 1,
   "irrelevant": 0,
-  "nachgeholt": 1,
-  "gruende": {},
+  "nachgeholt": 0,
+  "gruende": {
+   "zu lang": 1,
+   "Gegenprüfung nicht möglich": 1
+  },
   "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
@@ -445,6 +448,43 @@
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43174909",
+   "typ": "studie",
+   "status": "RCT · Nutrients",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Auswirkungen einer Vitamin-K2-Supplementierung auf die Querschnittfläche des Musculus soleus und Blutmarker während Immobilisation und Rehabilitation nach Sprunggelenksfraktur: Eine randomisierte, doppelblinde, placebokontrollierte Pilotstudie",
+   "quelle": "Kadusauskas et al., Nutrients 2026 · PMID 43174909",
+   "kurz": "Untersucht wird, ob Vitamin K2 (Menachinon-7, 333 μg/Tag) den Muskelabbau und die Erholung nach einer Sprunggelenksfraktur beeinflusst. Es handelt sich um eine doppelblinde, randomisierte, placebokontrollierte Pilotstudie über 12 Wochen (6 Wochen Immobilisation, 6 Wochen Rehabilitation), in die 20 der geplanten 60 Teilnehmer aufgenommen wurden (je 10 pro Gruppe). Das Serum-MK-7 war in der MK-7-Gruppe sowohl nach der Immobilisation (p = 0,005) als auch nach der Rehabilitation (p = 0,015) höher als in der Placebogruppe. Die Querschnittfläche des verletzten Soleus nahm in beiden Gruppen ab, ohne signifikanten Unterschied zwischen den Gruppen (p = 0,678). Die angepassten Unterschiede (MK-7 minus Placebo) betrugen 0,44 cm² (95%-KI -1,94 bis 2,83) in Woche 6 und 1,50 cm² (95%-KI -0,88 bis 3,89) in Woche 12. Der IL-1β-Unterschied zwischen den Gruppen war nicht signifikant.",
+   "praxis": "Die MK-7-Supplementierung erhöhte das zirkulierende MK-7, beeinflusste die Muskelquerschnittfläche während Immobilisation und Rehabilitation nach Sprunggelenksfraktur jedoch nicht signifikant. Die Autoren halten Studien mit ausreichender Power für notwendig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43174909/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Vitamin K2 Supplementation on Soleus Muscle Cross-Sectional Area and Blood Markers During Immobilization and Rehabilitation After Ankle Fracture: A Pilot Double-Blind Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43174907",
+   "typ": "studie",
+   "status": "Meta-Analyse · Nutrients",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma",
+    "alter",
+    "endo"
+   ],
+   "titel": "Nutritional Interventions in Older Adults Undergoing Hip Fracture Surgery or Elective Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "quelle": "Dolcini et al., Nutrients 2026 · PMID 43174907",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43174907/",
+   "ki": false,
+   "quelleTyp": "pubmed"
   },
   {
    "id": "pm42974825",
