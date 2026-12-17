@@ -1,21 +1,22 @@
 {
  "version": 1,
- "generated": "2026-12-16T03:57:33.068Z",
+ "generated": "2026-12-17T09:57:35.272Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-16T03:57:22.857Z",
+  "lauf": "2026-12-17T09:57:25.249Z",
   "ki": "Claude",
-  "versucht": 2,
+  "versucht": 1,
   "kurzOk": 1,
   "irrelevant": 0,
-  "nachgeholt": 0,
+  "nachgeholt": 1,
   "gruende": {
    "zu lang": 1,
-   "Gegenprüfung nicht möglich": 1
+   "Gegenprüfung: nicht belegt": 3
   },
-  "beispiele": []
+  "beispiele": [],
+  "zweiterVersuch": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -478,13 +479,16 @@
     "alter",
     "endo"
    ],
-   "titel": "Nutritional Interventions in Older Adults Undergoing Hip Fracture Surgery or Elective Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "titel": "Ernährungsinterventionen bei älteren Erwachsenen nach Hüftfrakturoperation oder elektiver Hüftendoprothetik: Systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Dolcini et al., Nutrients 2026 · PMID 43174907",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Autoren untersuchten Ernährungsinterventionen nach Hüftfrakturoperationen und elektiven Hüftendoprothesen bei älteren Menschen. Die Hauptanalysen beschränkten sich auf orale Protein- und/oder Energiezufuhr bei Patienten mit Hüftfraktur; eingeschlossen wurden 37 Publikationen, davon vier Studien mit 371 Teilnehmern zu proteinhaltigen oralen Supplementen. Orale Protein- und/oder Energiezufuhr war im Common-Effect-Modell mit weniger Komplikationen im Krankenhaus assoziiert (RR 0,731; 95%-KI 0,565 bis 0,945; p = 0,017; I² = 50,2%). Nach Ausschluss einer Studie mit hohem Risiko lag das RR bei 0,760 (95%-KI 0,580 bis 0,996; p = 0,047; I² = 61,2%). Die Effekte auf die Dauer des Krankenhausaufenthalts und der Rehabilitation blieben unklar.",
+   "praxis": "Die Autoren schließen, dass orale Protein- und/oder Energiezufuhr unter dem Common-Effect-Modell mit weniger Komplikationen im Krankenhaus assoziiert war, dieser Befund aber aufgrund der Heterogenität, der kleinen Evidenzbasis und der nachträglichen Modellauswahl explorativ ist. Keine bestimmte Formulierung erwies sich als überlegen. Der absolute Nutzen hängt vom Ausgangsrisiko ab, und die Effekte auf die Liegedauer bleiben ungewiss.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43174907/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Nutritional Interventions in Older Adults Undergoing Hip Fracture Surgery or Elective Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42974825",
