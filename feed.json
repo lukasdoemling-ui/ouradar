@@ -1,25 +1,114 @@
 {
  "version": 1,
- "generated": "2026-12-17T09:57:35.272Z",
+ "generated": "2026-12-18T09:43:53.690Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-17T09:57:25.249Z",
+  "lauf": "2026-12-18T09:42:01.188Z",
   "ki": "Claude",
-  "versucht": 1,
-  "kurzOk": 1,
-  "irrelevant": 0,
-  "nachgeholt": 1,
+  "versucht": 15,
+  "kurzOk": 13,
+  "irrelevant": 1,
+  "nachgeholt": 0,
   "gruende": {
-   "zu lang": 1,
-   "Gegenprüfung: nicht belegt": 3
+   "Zahl nicht in der Quelle": 3,
+   "Gegenprüfung: nicht belegt": 48,
+   "nichts eindeutig belegt – nur Titel": 1,
+   "zu lang": 9
   },
-  "beispiele": [],
-  "zweiterVersuch": 1
+  "beispiele": [
+   {
+    "pmid": "43184784",
+    "nichtBelegt": [
+     "Eingeschlossen wurden 25 vergleichende Studien mit 6.582 Patienten, davon zehn in der Metaanalyse. (Zahl nicht in der Quelle: 25)",
+     "Die Gesamtrate an Komplikationen unterschied sich nicht signifikant, und auch die Reoperationsrate war nicht different.",
+     "Eine frühe Operation, meist innerhalb von 24 bis 48 Stunden, war konsistent mit einer etwa halbierten Einjahressterblichkeit und einem kürzeren Krankenhausaufenthalt verbunden."
+    ]
+   }
+  ],
+  "zweiterVersuch": 12,
+  "nurFazit": 6
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43184784",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Orthop Surg Traumatol",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma",
+    "endo"
+   ],
+   "titel": "Einfluss von früher versus verzögerter Operation auf die Ergebnisse bei periprothetischen proximalen Femurfrakturen: eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Imtiaz et al., Eur J Orthop Surg Traumatol 2026 · PMID 43184784",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43184784/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of early versus delayed surgery on outcomes in periprosthetic proximal femoral fractures: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43184777",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Orthop Surg Traumatol",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Zeitpunkt der medikamentösen Thromboseprophylaxe bei Hüftfrakturoperationen: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Suwanaratana et al., Eur J Orthop Surg Traumatol 2026 · PMID 43184777",
+   "kurz": "Die Studie untersuchte, ob eine präoperative oder frühere perioperative medikamentöse Thromboseprophylaxe thromboembolische und blutungsbezogene Ergebnisse nach Operationen bei Hüft- oder proximaler Femurfraktur beeinflusst. Eingeschlossen wurden neun Studien mit 71.021 Teilnehmern. Die Schätzung des Zufallseffektmodells begünstigte die präoperative Prophylaxe, war aber unpräzise und überschritt den Nulleffekt (RR 0,38; 95%-KI 0,10 bis 1,43; I2=44,9 %). Das Common-Effect-Modell ergab RR 0,49 (95%-KI 0,24 bis 0,99). Eine konsistente Zunahme schwerer Blutungskomplikationen wurde nicht beobachtet, wobei die Definitionen variierten.",
+   "praxis": "Es gibt begrenzte Evidenz mit geringer Sicherheit, dass eine frühere Thromboseprophylaxe möglicherweise die nachgewiesene tiefe Venenthrombose reduziert, das primäre Zufallseffektergebnis war jedoch nicht schlüssig. Der Zeitpunkt sollte individuell anhand von OP-Zeitpunkt, Eingriffsart, Narkoseplan, Nierenfunktion und Blutungsrisiko festgelegt werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43184777/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Timing of pharmacologic thromboprophylaxis in hip fracture surgery: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43193329",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Zhongguo Xiu Fu Chong Jian Wai Ke Za Zhi",
+   "datum": "2026-12",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Operationsleitlinien für hochkonforme Prothesen auf Basis patientenspezifischer Instrumentierung",
+   "quelle": "Orthopedics Professional Committee China Medical Education Association et al., Zhongguo Xiu Fu Chong Jian Wai Ke Za Zhi 2026 · PMID 43193329",
+   "kurz": "Das Abstract beschreibt eine Expertenleitlinie zur Standardisierung der patientenspezifischen Instrumentierung (PSI) in Kombination mit hochkonformen Prothesen bei der totalen Knieendoprothetik (TKA). Es werden Empfehlungen zu sieben klinischen Fragen formuliert, unter anderem zu Indikationen, Operationsschritten sowie Risikomanagement. Die Leitlinie formuliert standardisierte Empfehlungen zu sieben klinischen Fragen. Sie soll einen standardisierten chirurgisch-technischen Rahmen für medizinische Einrichtungen aller Stufen bieten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193329/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Surgical operation guidelines for high-conformity prostheses based on patient-specific instrumentation].",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43194726",
+   "typ": "studie",
+   "status": "RCT · Ann Ital Chir",
+   "datum": "2026-12",
+   "bereich": [
+    "knie",
+    "trauma"
+   ],
+   "titel": "Patientenspezifische 3D-gedruckte chirurgische Führungsplatte zur vorderen Kreuzbandrekonstruktion: Eine randomisierte kontrollierte Studie",
+   "quelle": "Wang et al., Ann Ital Chir 2026 · PMID 43194726",
+   "kurz": "Fazit der Autoren: Die patientenspezifische 3D-gedruckte Führungsplatte brachte im 1-Jahres-Funktionsergebnis keine signifikante Verbesserung gegenüber der Standard-Kreuzbandrekonstruktion. Die Technik war sicher und machbar, verursachte aber höhere kurzfristige Kosten. Die Autoren schließen, dass ohne Nachweis eines klaren kurzfristigen klinischen Vorteils der routinemäßige Einsatz patientenspezifischer Führungen bei der primären Kreuzbandrekonstruktion auf Basis kurzfristiger Ergebnisse allein nicht gerechtfertigt sein könnte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194726/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Patient-Specific 3D-Printed Surgical Guide Plate for ACL Reconstruction: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43172660",
    "typ": "studie",
@@ -1402,6 +1491,44 @@
    "pruefung": 2
   },
   {
+   "id": "pm42955543",
+   "typ": "studie",
+   "status": "Meta-Analyse · Musculoskelet Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma",
+    "schulter"
+   ],
+   "titel": "Intramedulläre Nagelung versus winkelstabile Plattenosteosynthese bei proximalen Humerusfrakturen: eine systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien.",
+   "quelle": "Dhillon et al., Musculoskelet Surg 2026 · PMID 42955543",
+   "kurz": "Es wird untersucht, ob sich intramedulläre Nagelung und winkelstabile Plattenosteosynthese bei proximalen Humerusfrakturen in Wirksamkeit, Sicherheit und Funktion unterscheiden. Die Autoren werteten sechs randomisierte kontrollierte Studien mit insgesamt 404 Frakturen aus (204 Nägel, 200 Platten). Zwischen Nagelung und Plattenosteosynthese zeigte sich kein statistisch signifikanter Unterschied bei DASH-Score, VAS-Schmerz, Constant-Score und ASES-Score. Komplikations- und Reoperationsraten unterschieden sich ebenfalls nicht signifikant. In einer post-hoc-Analyse war die Nagelung bei 3- und 4-Fragment-Frakturen mit einem höheren Constant-Score verbunden (MD 6,87; 95%-KI 3,02 bis 10,73; P=,0005), bei 2-Fragment-Frakturen dagegen nicht (MD -2,43; 95%-KI -5,32 bis 0,46; P=,10).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42955543/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Intramedullary nailing versus locking plate fixation for proximal humerus fractures: a systematic review and meta-analysis of randomized controlled trials.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42836967",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Bone Miner Metab",
+   "datum": "2026-10",
+   "bereich": [
+    "alter"
+   ],
+   "titel": "Akutphasenreaktion und Frakturergebnisse nach Zoledronsäure: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Takigawa et al., J Bone Miner Metab 2026 · PMID 42836967",
+   "kurz": "Fazit der Autoren: Die aktuelle Evidenz reicht nicht aus, um einen klaren Zusammenhang zwischen einer Zoledronsäure-induzierten Akutphasenreaktion und Frakturrisiko, Mortalität oder BMD-Ergebnissen bei Osteoporose-Patienten festzustellen. Um mögliche Zusammenhänge genauer zu erfassen, sollten künftige große prospektive Studien Hochrisikopatienten einschließen, darunter Bisphosphonat-naive Personen, und die Ausgangswerte der Knochenumbaumarker sowie die Kurzzeit-Mortalität erfassen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42836967/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Acute-phase reaction and fracture outcomes from zoledronic acid: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42849524",
    "typ": "studie",
    "status": "RCT · Orthop Surg",
@@ -2239,6 +2366,45 @@
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43188032",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-09",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Vergleich des suprainguinalen Fascia-iliaca-Kompartiment-Blocks und des Adduktorkanal-Blocks zur postoperativen Analgesie bei Knieendoprothetik: eine randomisierte klinische Studie.",
+   "quelle": "Genç et al., BMC Anesthesiol 2026 · PMID 43188032",
+   "kurz": "Fazit der Autoren: Unter den in dieser Studie geprüften Dosierungsprotokollen war der S-FICB im Vergleich zum ACB nach TKA mit geringeren postoperativen Schmerzwerten, reduziertem Opioidverbrauch und höherer Patientenzufriedenheit verbunden. Die Autoren weisen jedoch darauf hin, dass diese Befunde mit Vorsicht zu interpretieren sind, da in den beiden Gruppen unterschiedliche Lokalanästhetika-Dosen und Injektatvolumina verwendet wurden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43188032/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of suprainguinal fascia iliaca compartment block and adductor canal block for postoperative analgesia in total knee arthroplasty: a randomized clinical trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42728534",
+   "typ": "studie",
+   "status": "Meta-Analyse · Musculoskelet Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Arthroskopische versus offene Reparatur von Subscapularissehnenrissen mit oder ohne gleichzeitigen Supraspinatusriss: systematische Übersichtsarbeit und Meta-Analyse vergleichender Studien",
+   "quelle": "Genedy et al., Musculoskelet Surg 2026 · PMID 42728534",
+   "kurz": "Fazit der Autoren: Bei isolierten Subscapularisrissen sind offene und arthroskopische Reparaturen vergleichbar. Bei kombinierten anterosuperioren Rissen könnte die arthroskopische Reparatur eine bessere funktionelle Erholung bieten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42728534/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Arthroscopic repair versus open repair for subscapularis tears with or without concomitant supraspinatus tears: a systematic review and meta-analysis of comparative studies.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42721828",
@@ -3084,6 +3250,26 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42606776",
+   "typ": "studie",
+   "status": "Meta-Analyse · Musculoskelet Surg",
+   "datum": "2026-08",
+   "bereich": [
+    "endo",
+    "knie"
+   ],
+   "titel": "Kinematische versus mechanische Ausrichtung bei der Total-Knee-Arthroplastik: systematische Übersichtsarbeit und Metaanalyse mittel- bis langfristiger Ergebnisse",
+   "quelle": "Mohamed et al., Musculoskelet Surg 2026 · PMID 42606776",
+   "kurz": "Verglichen werden mittel- bis langfristige, vom Patienten berichtete Ergebnisse, objektive Funktion, Schmerz, Beweglichkeit sowie das Risiko für Revisions- bzw. Reoperationen zwischen kinematischer (KA) und mechanischer Ausrichtung (MA) bei primärer Knie-TEP, basierend auf randomisierten Studien. Eingeschlossen wurden zehn randomisierte kontrollierte Studien mit insgesamt 934 Knien und einer Nachbeobachtung von 2 bis 13 Jahren. In den mittelfristigen Analysen (24 bis 60 Monate) war die KA bei der Forgotten Joint Score (MD 4,06; 95%-KI 2,39 bis 5,74), beim WOMAC (MD -5,51; 95%-KI -10,27 bis -0,74) und beim VAS-Schmerz (MD -0,39; 95%-KI -0,58 bis -0,19) im Vorteil. Langfristig zeigten sich keine signifikanten funktionellen Unterschiede. Die Revisionsrisiken waren vergleichbar (RR 1,32; 95%-KI 0,59 bis 2,93).",
+   "praxis": "Die KA führt mittelfristig zu bescheidenen Verbesserungen bei Gelenkwahrnehmung und Schmerz gegenüber der MA, wobei die Unterschiede selten die Schwellen klinischer Relevanz erreichten. Langfristige Ergebnisse, Überleben des Implantats und Komplikationen waren vergleichbar. Die KA ist eine vertretbare, individualisierte TEP-Strategie, sofern größere randomisierte Studien dies bestätigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42606776/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Kinematic alignment versus mechanical alignment in total knee arthroplasty: a systematic review and meta-analysis of medium to long-term outcomes.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43013120",
    "typ": "studie",
    "status": "Meta-Analyse · Langenbecks Arch Surg",
@@ -3702,6 +3888,65 @@
    "pruefung": 2
   },
   {
+   "id": "pm42490024",
+   "typ": "studie",
+   "status": "Meta-Analyse · Musculoskelet Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Eine Reparatur des Deltaligaments ist bei Patienten mit bimalleolar-äquivalenten Sprunggelenksfrakturen nicht notwendig.",
+   "quelle": "Mansour et al., Musculoskelet Surg 2026 · PMID 42490024",
+   "kurz": "Diese Meta-Analyse prüft den Nutzen einer systematischen Deltaligament-Reparatur (DR) bei Patienten mit bimalleolar-äquivalenten Sprunggelenksfrakturen. Dafür wurden nur randomisierte kontrollierte Studien (RCTs) eingeschlossen, nach PRISMA-Leitlinien, mit Literaturrecherche bis November 2025. Fünf RCTs mit insgesamt 244 Patienten (121 in der DR-Gruppe, 123 in der Kontrollgruppe) wurden eingeschlossen. Es gab keine Unterschiede zwischen den Gruppen bei unerwünschten Ereignissen, postoperativer medialer Gelenkspaltweite (MCS), Schmerzen oder AOFAS-Score. Die Kontrollgruppe hatte jedoch eine kürzere Operationszeit (mittlere Differenz = 46,75 min, p = 0,05).",
+   "praxis": "Die Autoren schließen, dass eine systematische Deltaligament-Reparatur bei Patienten mit bimalleolar-äquivalenten Sprunggelenksfrakturen keinen zusätzlichen Nutzen bringt. Sie betonen, dass weitere Studien nötig sind, um herauszufinden, welche Patienten von einer DR profitieren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42490024/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Deltoid ligament repair is not necessary in patients with bimalleolar equivalent ankle fractures.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42390660",
+   "typ": "studie",
+   "status": "Meta-Analyse · Musculoskelet Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "trauma",
+    "knie"
+   ],
+   "titel": "Vergleich zwischen früher und verzögerter (gestufter) Plattenosteosynthese bei der Behandlung von Pilon-Frakturen (Tibiaplafond-Frakturen): eine systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Siddig et al., Musculoskelet Surg 2026 · PMID 42390660",
+   "kurz": "Es wurde untersucht, ob eine frühe endgültige Plattenosteosynthese im Vergleich zu einer verzögerten oder gestuften Behandlung mit anderen Komplikationsraten einhergeht. Eingeschlossen wurden sieben Studien mit insgesamt 543 Patienten. Zwischen früher und verzögerter oder gestufter Versorgung zeigte sich kein signifikanter Unterschied bei Infektionen oder Wundkomplikationen (RR 0,83; 95%-KI 0,41-1,69). Eine Reoperation war bei früher Versorgung nicht signifikant seltener (RR 0,60; 95%-KI 0,36-1,00). Auch für Malunion (RR 0,92; 95%-KI 0,24-3,54) und Nonunion (RR 0,79; 95%-KI 0,49-1,28) fanden sich keine signifikanten Unterschiede. Die Sicherheit der Evidenz reichte von niedrig bis sehr niedrig.",
+   "praxis": "Die frühe endgültige Plattenosteosynthese scheint vergleichbare Komplikationsraten wie verzögerte oder gestufte Verfahren zu haben, mit einer möglichen Reduktion der Reoperationen. Eine selektive frühe Versorgung könnte bei geeigneten Patienten sicher sein.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42390660/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison between early versus delayed (staged) plate fixation in the treatment of pilon (tibial plafond) fractures: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42479318",
+   "typ": "studie",
+   "status": "Meta-Analyse · Musculoskelet Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "ws",
+    "trauma"
+   ],
+   "titel": "Robotergestützte versus intraoperative bildbasierte navigierte thorakolumbale Pedikelschraubenfixation: ein systematischer Review und eine Meta-Analyse.",
+   "quelle": "Papalia et al., Musculoskelet Surg 2026 · PMID 42479318",
+   "kurz": "Verglichen werden Genauigkeit der Pedikelschraubenplatzierung und Patientenergebnisse bei robotergestützter Technik und intraoperativer 3D-Navigation an der thorakolumbalen Wirbelsäule. Eingeschlossen wurden prospektive und retrospektive Studien; in die Meta-Analyse gingen 14 Studien ein. Zugunsten der Robotergruppe zeigten sich statistisch signifikante Ergebnisse bei der Krankenhausverweildauer (p = 0,003) und der Schraubenplatzierungsgenauigkeit (p < 0,00001). Bei Schraubenrevisionen, Facettengelenkverletzungen, Operationszeit und Blutverlust fanden sich keine signifikanten Unterschiede.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42479318/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Robotic versus intraoperative image-based navigated thoraco-lumbar pedicle screw fixation: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43052915",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Musculoskelet Disord",
@@ -4180,6 +4425,26 @@
    "pruefung": 2,
    "originaltitel": "Biologically enhanced anterior cruciate ligament reconstruction: Platelet-rich plasma or bone marrow aspirate concentrate does not lead to better clinical or radiological outcomes-A randomized controlled trial of 175 cases with 2 years of follow-up.",
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42295164",
+   "typ": "studie",
+   "status": "RCT · Anesth Analg",
+   "datum": "2026-06",
+   "bereich": [
+    "trauma",
+    "endo"
+   ],
+   "titel": "Wirkung eines pericapsulären Nervengruppenblocks (PENG-Block) auf die Prähabilitation bei Schenkelhalsfrakturen: eine randomisierte, doppelblinde, placebokontrollierte Studie",
+   "quelle": "Jin et al., Anesth Analg 2027 · PMID 42295164",
+   "kurz": "Fazit der Autoren: Ein PENG-Block vor der initialen Prähabilitation war mit weniger bewegungsbedingtem Schmerz und einem geringeren Bedarf an Notfallanalgetika assoziiert, verbesserte jedoch weder den Abschluss der initialen Prähabilitation noch die postoperative funktionelle Erholung. Wirksamere multimodale Analgesiestrategien könnten erforderlich sein, um aktive Prähabilitation zu ermöglichen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42295164/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Pericapsular Nerve Group Block on Prehabilitation in Femoral Neck Fractures: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42320007",
@@ -5135,6 +5400,25 @@
    "link": "https://www.aerzteblatt.de/news/operationen-s3-leitlinie-zum-umgang-mit-gebrechlichen-patienten-vorgestellt-cca90b77-a475-4a85-9f1a-0f9d2747a2d0",
    "ki": false,
    "quelleTyp": "kuratiert"
+  },
+  {
+   "id": "pm41701477",
+   "typ": "studie",
+   "status": "RCT · Spine (Phila Pa 1976)",
+   "datum": "2026-02",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Förderung des alltagsnahen Gehens nach komplexer Lumbalchirurgie und langfristige Verbesserungen der allgemeinen Funktion und der lumbalspezifischen Behinderung",
+   "quelle": "Mancuso et al., Spine (Phila Pa 1976) 2027 · PMID 41701477",
+   "kurz": "Fazit der Autoren: Ein erhöhter postoperativer Energieverbrauch durch Gehen nach 12 Monaten war mit einer Verbesserung des allgemeinen funktionellen Status und einer Verringerung der lumbalspezifischen Behinderung nach komplexer Lumbalchirurgie assoziiert.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41701477/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Fostering Lifestyle Walking After Complex Lumbar Surgery and Longitudinal Improvements in General Function and Lumbar-Specific Disability.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm41755546",
