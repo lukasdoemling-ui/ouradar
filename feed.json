@@ -1,37 +1,120 @@
 {
  "version": 1,
- "generated": "2026-12-18T09:43:53.690Z",
+ "generated": "2026-12-19T09:20:54.868Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-18T09:42:01.188Z",
+  "lauf": "2026-12-19T09:18:51.543Z",
   "ki": "Claude",
-  "versucht": 15,
-  "kurzOk": 13,
+  "versucht": 17,
+  "kurzOk": 12,
   "irrelevant": 1,
   "nachgeholt": 0,
   "gruende": {
-   "Zahl nicht in der Quelle": 3,
-   "Gegenprüfung: nicht belegt": 48,
-   "nichts eindeutig belegt – nur Titel": 1,
-   "zu lang": 9
+   "Empfehlung, die nicht in der Quelle steht": 1,
+   "Gegenprüfung: nicht belegt": 56,
+   "nichts eindeutig belegt – nur Titel": 4,
+   "Zahl nicht in der Quelle": 6,
+   "zu lang": 8
   },
   "beispiele": [
    {
-    "pmid": "43184784",
+    "pmid": "43194835",
     "nichtBelegt": [
-     "Eingeschlossen wurden 25 vergleichende Studien mit 6.582 Patienten, davon zehn in der Metaanalyse. (Zahl nicht in der Quelle: 25)",
-     "Die Gesamtrate an Komplikationen unterschied sich nicht signifikant, und auch die Reoperationsrate war nicht different.",
-     "Eine frühe Operation, meist innerhalb von 24 bis 48 Stunden, war konsistent mit einer etwa halbierten Einjahressterblichkeit und einem kürzeren Krankenhausaufenthalt verbunden."
+     "Angesichts der niedrig bis moderat einzustufenden Evidenzsicherheit und der deutlichen Heterogenität raten die Autoren davon ab, die Nicht-Fusion als universellen Standard zu empfehlen; sie stellt vielmehr eine vertretbare Alternative bei ausgewählten Patienten dar, die anhand der Frakturmorphologie und der Stabilität der Konstruktion ausgewählt werden. (Empfehlung, die nicht in der Quelle steht)",
+     "Die Meta-Analyse prüft, ob das zusätzliche Versteifen (Fusion) bei der operativen Behandlung thorakolumbaler Berstungsfrakturen bessere Ergebnisse liefert als eine Fixation ohne Fusion.",
+     "Bei den Studien, die vergleichbare neurologische Ergebnisse berichteten, zeigte sich kein statistisch signifikanter Unterschied in der neurologischen Erholung zwischen Nicht-Fusion und Fusion (SMD = 0,213; 95%-KI: -0,068 bis 0,488; p = 0,202)."
+    ]
+   },
+   {
+    "pmid": "42424434",
+    "nichtBelegt": [
+     "Verglichen wurden primäre Arthrodese und temporäre dorsale Brückenplattenosteosynthese in einer randomisierten kontrollierten Studie; 41 von 48 Patienten wurden nach durchschnittlich 10,8 Jahren nachuntersucht. (Zahl nicht in der Quelle: 41)",
+     "Es wurde untersucht, ob die Erhaltung oder die Versteifung des ersten tarsometatarsalen Gelenks (TMT 1) bei instabilen Lisfranc-Verletzungen langfristig bessere Ergebnisse bringt.",
+     "Verglichen wurden primäre Arthrodese und temporäre dorsale Brückenplattenosteosynthese in einer randomisierten kontrollierten Studie; 41 von 48 Patienten wurden nach durchschnittlich 10,8 Jahren nachuntersucht."
+    ]
+   },
+   {
+    "pmid": "43190826",
+    "nichtBelegt": [
+     "Die Studie untersucht, ob die robotergestützte patellofemorale Arthroplastik (RA-PFA) bei isolierter patellofemoraler Arthrose hinsichtlich Implantatüberleben, Funktion, Komplikationen sowie Revisions- und Reoperationsrisiko vergleichbar ist mit der konventionellen PFA (C-PFA).",
+     "Eingeschlossen wurden 12 nicht randomisierte Studien mit 1224 RA-PFA-Knien, davon 4 Vergleichsstudien mit 1588 C-PFA-Knien.",
+     "Die gepoolten RA-PFA-Ergebnisse zeigen gute Funktion und Schmerzkontrolle (Oxford Knee Score 40,50; Kujala-Score 82,40; VAS-Schmerz 1,77; jeweils mit erheblicher Heterogenität, I² 86 bis 97 %)."
+    ]
+   },
+   {
+    "pmid": "43200438",
+    "nichtBelegt": [
+     "Die Effektstärken lagen für die PENS-plus-Übungs-Gruppe nach 1 Woche bei d: 1,88 bzw. d: 2,02 und nach 1 Monat bei d: 2,03 bzw. d: 2,62, für die Übungsgruppe wird im Abstract keine separate Zuordnung angegeben. (Zahl nicht in der Quelle: 2.03)",
+     "Eine Fallzahl wird im Abstract nicht genannt.",
+     "Beide Gruppen verbesserten sich bei Schmerzen (p = 0,001), in den selbstberichteten Ergebnissen (CAIT, FAAM), im dynamischen Gleichgewicht und bei der Muskelkraft."
     ]
    }
   ],
-  "zweiterVersuch": 12,
-  "nurFazit": 6
+  "zweiterVersuch": 11,
+  "nurFazit": 5
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43194835",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Neurol",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma",
+    "ws"
+   ],
+   "titel": "Klinische, radiologische und perioperative Ergebnisse der Fusion versus Nicht-Fusions-Fixation bei thorakolumbalen Berstungsfrakturen: ein aktualisierter systematischer Review und Meta-Analyse.",
+   "quelle": "Wang et al., Front Neurol 2026 · PMID 43194835",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194835/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinical, radiological, and perioperative outcomes of fusion versus non-fusion fixation for thoracolumbar burst fractures: an updated systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43190826",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Klinische Ergebnisse und Überlebensrate der robotergestützten patellofemoralen Arthroplastik: ein systematischer Review und eine Meta-Analyse.",
+   "quelle": "Muhammad et al., J Robot Surg 2026 · PMID 43190826",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190826/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinical outcomes and survivorship of robotic-assisted patellofemoral arthroplasty: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43197706",
+   "typ": "studie",
+   "status": "Meta-Analyse · Nurs Open",
+   "datum": "2026-12",
+   "bereich": [
+    "endo",
+    "infekt"
+   ],
+   "titel": "Faktoren im Zusammenhang mit postoperativen Infektionen und Wundkomplikationen bei Patienten mit rheumatoider Arthritis: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Baek et al., Nurs Open 2026 · PMID 43197706",
+   "kurz": "Fazit der Autoren: Postoperative Infektionen und Wundkomplikationen bei Patienten mit rheumatoider Arthritis sind multifaktoriell bedingt. Die Autoren betonen, dass die Evidenz mit Vorsicht zu interpretieren ist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43197706/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Factors Associated With Postoperative Infections and Wound Complications in Patients With Rheumatoid Arthritis: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43184784",
    "typ": "studie",
@@ -536,6 +619,25 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42970804",
+   "typ": "studie",
+   "status": "RCT · Ann Intern Med",
+   "datum": "2026-11",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Dekompression mit oder ohne Fusion bei verschiedenen Subgruppen mit degenerativer lumbaler Spondylolisthesis: Eine Target-Trial-Emulation",
+   "quelle": "Hansford et al., Ann Intern Med 2026 · PMID 42970804",
+   "kurz": "Es wurde untersucht, wie gut Dekompression mit Fusion im Vergleich zu Dekompression allein bei verschiedenen Patientengruppen wirkt. Die Studie war eine Kohortenstudie im Target-Trial-Design, eingeschlossen wurden 2252 Patienten. Nach 12 Monaten lag der Oswestry-Disability-Index (ODI) bei 22,3 (95%-KI 15,5 bis 29,1) mit Dekompression allein und bei 20,0 (95%-KI 13,9 bis 26,2) mit Dekompression und Fusion; der Mittelwertunterschied betrug 2,2 (95%-KI -1,6 bis 6,1). Die Reoperationsrate nach 12 Monaten unterschied sich nicht. In explorativen Analysen war der ODI bei Männern mit einem BMI von 30 kg/m² oder höher mit Fusion schlechter.",
+   "praxis": "Die Patientengruppen zeigten nach 12 Monaten keine unterschiedlichen Effekte durch die Ergänzung einer Fusion zur Dekompression. Als Einschränkung nennen die Autoren mögliche verbleibende Confounding-Effekte.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970804/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Decompression With or Without Fusion Across Subgroups With Degenerative Lumbar Spondylolisthesis : A Target Trial Emulation.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
@@ -2368,6 +2470,122 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42693320",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Thromb Thrombolysis",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Wirksamkeit und Sicherheit von Tranexamsäure bei Patienten mit Hüfthemiarthroplastik: ein aktualisierter systematischer Review und eine Metaanalyse",
+   "quelle": "Alam et al., J Thromb Thrombolysis 2026 · PMID 42693320",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass TXA bei Hüfthemiarthroplastik ein wirksamer und sicherer Zusatz ist, der den Transfusionsbedarf senkt und das frühe postoperative Hämoglobin erhält, ohne wesentliche postoperative Komplikationen zu erhöhen. Die Befunde zu 30-Tage-Mortalität und Krankenhausverweildauer sollen vorsichtig interpretiert werden, da sie weniger robust waren und überwiegend aus Beobachtungsdaten stammen. Weitere hochwertige randomisierte kontrollierte Studien seien nötig, um diesen möglichen Nutzen zu bestätigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42693320/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy and safety of tranexamic acid in patients undergoing hip hemiarthroplasty: an updated systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43206716",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-09",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Vergleich der Zugabe von Magnesiumsulfat versus Dexmedetomidin zu intrathekalem Bupivacain bei Patienten mit totaler Kniegelenkendoprothese: eine randomisierte doppelblinde klinische Studie.",
+   "quelle": "Sharabiani et al., BMC Anesthesiol 2026 · PMID 43206716",
+   "kurz": "Verglichen wurde, ob Magnesiumsulfat oder Dexmedetomidin als Zusatz zu intrathekalem Bupivacain bei totaler Knieendoprothetik besser wirkt. Es handelte sich um eine prospektive, doppelblinde, randomisierte Studie mit 90 Patienten. Der Blockbeginn war in der Dexmedetomidin-Gruppe am schnellsten und die Analgesiedauer am längsten, gefolgt von der Magnesiumsulfat-Gruppe und der Kontrollgruppe (P < 0,001). Die postoperativen VAS-Schmerzwerte und der 24-Stunden-Diclofenac-Verbrauch waren in der Dexmedetomidin-Gruppe am niedrigsten (72,50 vs. 110,00 vs. 145,00 mg, P < 0,001). Hämodynamische Parameter blieben in allen Gruppen klinisch stabil, und die Raten unerwünschter Ereignisse unterschieden sich nicht signifikant.",
+   "praxis": "Die Autoren schlussfolgern, dass die Zugabe von Dexmedetomidin zu intrathekalem Bupivacain bei totaler Knieendoprothetik eine bessere Anästhesie und Analgesie bietet als Magnesiumsulfat oder Bupivacain allein. Dexmedetomidin beschleunige den Blockbeginn deutlich, verlängere schmerzfreie Intervalle und reduziere den postoperativen Analgetikaverbrauch, ohne die unerwünschten Ereignisse zu erhöhen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43206716/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of adding magnesium sulfate versus dexmedetomidine to intrathecal bupivacaine in patients undergoing total knee arthroplasty: a randomized double-blind clinical trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43206822",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Isolierter vorderer Kreuzbandersatz versus Rekonstruktion mit einer lateralen extraartikulären Technik (LET- oder ALL-Rekonstruktion): ein systematischer Review und eine Metaanalyse",
+   "quelle": "Alhamzah et al., BMC Musculoskelet Disord 2026 · PMID 43206822",
+   "kurz": "Fazit der Autoren: Die aktuelle Evidenz belegt keinen klinisch bedeutsamen, konsistenten patientenberichteten Nutzen durch das Hinzufügen einer lateralen extraartikulären Technik zum vorderen Kreuzbandersatz. Die signifikanten Unterschiede bei IKDC und Lysholm überstanden die Korrektur für Mehrfachtestung nicht, und der gepoolte Lysholm-Unterschied lag unter der publizierten minimal wichtigen klinischen Differenz von 5,5 Punkten. Das radiologische Ergebnis zur Osteoarthrose, das auf zwei Studien beruht, sollte als hypothesengenerierend und nicht als endgültig betrachtet werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43206822/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Isolated anterior cruciate ligament reconstruction versus reconstruction with a lateral extra-articular procedure (LET or ALL reconstruction): a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200302",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-09",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Wirksamkeit eines sportspezifischen Übungsprogramms für Überkopfsportler mit einseitigen subakromialen Schulterschmerzen: Eine randomisierte kontrollierte Pilotstudie",
+   "quelle": "Guérineau et al., J Bodyw Mov Ther 2026 · PMID 43200302",
+   "kurz": "Fazit der Autoren: Beide Programme waren mit einer Verbesserung von Schulterschmerzen und Beeinträchtigung im Zeitverlauf verbunden. Das sportspezifische multimodale Programm war dem Skapulastabilitätsprogramm nicht überlegen. Die Ergebnisse gelten als vorläufig; ihre klinische Bedeutung bleibt wegen der kleinen Stichprobe, unvollständiger Nachbeobachtung und der Präzision der Schätzungen unsicher.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200302/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effectiveness of a sport-specific exercise program for overhead athletes with unilateral subacromial shoulder pain: A pilot randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43199701",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Traumatol",
+   "datum": "2026-09",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Komplikationen und Revisionen von Inlay- versus Onlay-Design bei der Reverse-Schulterprothese: eine Meta-Analyse und systematische Übersicht",
+   "quelle": "He et al., J Orthop Traumatol 2026 · PMID 43199701",
+   "kurz": "Die Autoren untersuchen, ob sich Inlay- und Onlay-Humerusschäfte bei der Reverse-Total-Schulterarthroplastik hinsichtlich Komplikationen und Revisionsraten unterscheiden. Es handelt sich um eine systematische Übersicht mit Meta-Analyse nach PRISMA-Richtlinien, in die 13 Studien mit insgesamt 16.309 Patienten eingeschlossen wurden (Onlay 5680, Inlay 3261). Inlay-Schäfte zeigten signifikant häufiger Scapula-Notching (17,74 % versus 9,41 %, p = 0,0008). Onlay-Schäfte hatten signifikant häufiger Infektionen (1,67 % versus 0,87 %, p = 0,02). Bei Fraktur, Dislokation, Lockerung, Revisionsrate sowie ASES- und VAS-Scores fanden sich keine statistisch signifikanten Unterschiede (p > 0,05).",
+   "praxis": "Die Autoren berichten nur geringe postoperative Unterschiede zwischen den Designs: Onlay-Schäfte gehen mit weniger Scapula-Notching einher, Inlay-Schäfte mit weniger Infektionen. Andere Komplikationen, Revisionsraten sowie ASES- und VAS-Scores unterschieden sich nicht signifikant.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43199701/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Complications and revisions of inlay versus onlay design for reverse shoulder arthroplasty: a meta analysis and systematic review.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42702107",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clinics (Sao Paulo)",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "ws"
+   ],
+   "titel": "Analyse von Risikofaktoren für Lungenembolie bei Patienten mit Querschnittslähmung: Eine Metaanalyse",
+   "quelle": "Sun et al., Clinics (Sao Paulo) 2026 · PMID 42702107",
+   "kurz": "Fazit der Autoren: Die Autoren identifizieren höheres Alter, längere Operationszeit, eine frühere Thromboembolie und traumatische Verletzungen als signifikante Risikofaktoren für eine Lungenembolie bei Patienten mit Rückenmarksverletzung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42702107/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Analysis of risk factors associated with pulmonary embolism in patients with spinal cord injury: A meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43188032",
    "typ": "studie",
    "status": "RCT · BMC Anesthesiol",
@@ -3886,6 +4104,82 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Higher anticholinergic burden is associated with increased medium- and long-term mortality following hip fracture: A systematic review and meta-analysis.",
    "pruefung": 2
+  },
+  {
+   "id": "pm42424434",
+   "typ": "studie",
+   "status": "RCT · J Bone Joint Surg Am",
+   "datum": "2026-07",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Eine randomisierte kontrollierte Studie zur primären Arthrodese versus temporärer Brückenplattenosteosynthese bei instabilen Lisfranc-Verletzungen: Kurznachuntersuchung nach 10 Jahren einer früheren Veröffentlichung",
+   "quelle": "Grün et al., J Bone Joint Surg Am 2026 · PMID 42424434",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42424434/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Randomized Controlled Trial of Primary Arthrodesis Versus Temporary Bridge Plating in Unstable Lisfranc Injuries: A Concise Follow-up, at 10 Years, of a Previous Report.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42431586",
+   "typ": "studie",
+   "status": "RCT · Osteoarthritis Cartilage",
+   "datum": "2026-07",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Intensive Diät oder Knieendoprothese bei schwerer Kniearthrose: Die INKA-randomisierte Studie",
+   "quelle": "Henriksen et al., Osteoarthritis Cartilage 2027 · PMID 42431586",
+   "kurz": "Es wurde geprüft, ob ein intensives Diät-Programm zur Gewichtsreduktion bei Menschen mit Adipositas und Kniearthrose, die für eine Knieendoprothese infrage kommen, bei der Symptomverbesserung nicht schlechter ist als die Operation. Die Studie war als randomisierte Non-Inferiority-Studie angelegt, das Ziel waren 200 Teilnehmende. Das Rekrutierungsziel wurde nicht erreicht; 92 Teilnehmende wurden zugeteilt (Diät n=45, Endoprothese n=47). Nach 6 Monaten lag der Oxford-Knee-Score bei 28,2 in der Diätgruppe und bei 36,5 in der Endoprothesengruppe, die Differenz betrug -8,2 (95%-KI -11,5 bis -5,0) zugunsten der Endoprothese. Das 95%-KI schloss die Non-Inferiority-Grenze von 4 Punkten nicht ein. Das Körpergewicht sank in der Diätgruppe im Mittel um 11,0 kg (-10,4%), in der Endoprothesengruppe um 1,3 kg (-1,2%).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42431586/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Intensive diet or knee arthroplasty for severe knee osteoarthritis: The inka randomised trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43200438",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-07",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Effekte der ultraschallgesteuerten perkutanen Nervenstimulation (PENS) des N. peroneus communis und eines neuromuskulären Übungsprogramms bei der Behandlung der chronischen Sprunggelenksinstabilität: Eine randomisierte klinische Studie.",
+   "quelle": "Nava-Varas et al., J Bodyw Mov Ther 2026 · PMID 43200438",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200438/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of ultrasound-guided percutaneous nerve stimulation (PENS) of the common peroneal nerve and neuromuscular exercise program in the management of chronic ankle instability: A randomized clinical trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42410646",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-07",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Indirekte Dekompressionsstrategien bei single-level lumbaler Spinalkanalstenose: Systematische Übersichtsarbeit und Metaanalyse klinischer und radiologischer Ergebnisse von eigenständiger OLIF, ALIF und interspinösen Spacern.",
+   "quelle": "Anwar et al., J Orthop Surg Res 2026 · PMID 42410646",
+   "kurz": "Die Studie untersucht, wie eigenständige OLIF, ALIF und interspinöse Spacer bei einer Spinalkanalstenose auf einer Etage im Vergleich abschneiden. Eingeschlossen wurden acht observationelle Studien mit insgesamt 465 Teilnehmenden. OLIF zeigte nach 12 Monaten eine deutliche Verbesserung des Oswestry Disability Index (-34,2 Punkte; 95%-KI: -38,3 bis -30,1). ALIF zeigte nach 24 Monaten eine Verbesserung von -37,4 Punkten (95%-KI: -40,8 bis -34,0) und die stärkste Lordosekorrektur (6,2°). Interspinöse Spacer verschlechterten sich bis 24 Monate und lagen mit -16,8 Punkten unter der MCID-Schwelle; die Reoperationsrate betrug 7,5 % gegenüber 3,1 % bei ALIF. Alle radiologischen Parameter sprachen signifikant für die Fusionstechniken (p < 0,001).",
+   "praxis": "Die Autoren schließen aus moderat qualitativ hochwertiger, observationeller Evidenz, dass eigenständige OLIF und ALIF mit einer größeren anhaltenden funktionellen Verbesserung als interspinöse Spacer über 12 Monate hinaus verbunden sind. Definitive kausale Schlüsse seien jedoch aufgrund fehlender randomisierter Studien und möglichem Selektionsbias bei der Behandlungszuteilung nicht möglich. Interspinöse Spacer könnten für sorgfältig ausgewählte Hochrisikopatienten erwogen werden, mit expliziter Aufklärung über die höhere Reoperationsrate. Prospektive randomisierte Studien mit standardisierten Auswahlkriterien seien notwendig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42410646/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Indirect decompression strategies for single-level lumbar spinal stenosis: a systematic review and meta-analysis of clinical and radiological outcomes of standalone OLIF, ALIF, and interspinous spacers.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42490024",
@@ -5518,6 +5812,25 @@
    "quelleTyp": "kuratiert"
   },
   {
+   "id": "pm41480837",
+   "typ": "studie",
+   "status": "Meta-Analyse · Foot Ankle Spec",
+   "datum": "2026-01",
+   "bereich": [
+    "fuss"
+   ],
+   "titel": "Begrenzte Evidenz für die Anwendung intraartikulärer Hyaluronsäure zur Behandlung der Sprunggelenksarthrose: Eine systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Tham et al., Foot Ankle Spec 2027 · PMID 41480837",
+   "kurz": "Die Autoren untersuchten die Ergebnisse intraartikulärer Hyaluronsäure-Injektionen (HA) zur Behandlung der Sprunggelenksarthrose. Eingeschlossen wurden sechs randomisierte kontrollierte Studien mit insgesamt 145 Patienten (149 Sprunggelenke) in der HA-Gruppe und 129 Patienten (138 Sprunggelenke) in den Kontrollgruppen. Zwischen HA- und Kontrollgruppen zeigten sich keine signifikanten Unterschiede bei den VAS-Schmerzwerten, den AOFAS-Scores und den AOS-Scores. Die Komplikationsraten waren zwischen den Gruppen ähnlich, wobei vorübergehende Schmerzen an der Injektionsstelle am häufigsten auftraten.",
+   "praxis": "Die Autoren schlussfolgern, dass intraartikuläre HA-Injektionen bei Sprunggelenksarthrose nur einen begrenzten klinischen Nutzen bieten, ohne signifikante Verbesserung von Schmerz oder Funktion im Vergleich zu Kontrollbehandlungen. Weitere hochwertige randomisierte Studien seien nötig, um die genaue Rolle von HA in der Behandlung der Sprunggelenksarthrose zu bestimmen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41480837/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Limited Evidence to Support the Use of Intra-Articular Hyaluronic Acid for the Treatment of Ankle Osteoarthritis: A Systematic Review and Meta-Analysis of Randomized Control Trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm41614388",
    "typ": "studie",
    "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
@@ -5823,6 +6136,26 @@
    "originaltitel": "Prehabilitation enhances functional and structural recovery following anterior cruciate ligament reconstruction: A randomized controlled trial.",
    "praxisLabel": "Fazit der Autoren (laut Abstract)",
    "pruefung": 2
+  },
+  {
+   "id": "pm40598973",
+   "typ": "studie",
+   "status": "Meta-Analyse · Foot Ankle Spec",
+   "datum": "2025-07",
+   "bereich": [
+    "fuss",
+    "trauma"
+   ],
+   "titel": "Klinische Langzeitergebnisse der Sprunggelenksarthroskopie bei der Behandlung chronischer Sprunggelenkserkrankungen: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Herrera-Pérez et al., Foot Ankle Spec 2027 · PMID 40598973",
+   "kurz": "Es wurde untersucht, wie wirksam die arthroskopische Sprunggelenkchirurgie bei chronischen Sprunggelenkserkrankungen hinsichtlich Schmerzintensität, Funktion und Erfolgsrate ist. Die Autoren haben dafür 47 Studien mit insgesamt 2.653 Patienten eingeschlossen. Die Arthroskopie führte zu einer signifikanten Abnahme der Schmerzintensität bei osteochondralen Läsionen (MD = -4,49, P = ,002) und bei Sprunggelenksarthrose (MD = -2,88, P = ,034). Funktionelle Verbesserungen wurden beobachtet, mit Erfolgsraten von 92,5 % (Weichteilimpingement), 87,5 % (Sprunggelenkssynovitis), 73,2 % (osteochondrale Läsionen), 71,53 % (knöchernes Impingement) und 54,7 % (Sprunggelenksarthrose).",
+   "praxis": "Die Autoren schließen, dass die arthroskopische Sprunggelenkchirurgie wirksam ist, besonders bei osteochondralen Läsionen und Impingement-Erkrankungen, und gute Ergebnisse bei Schmerzreduktion und Funktion bietet. Wegen der begrenzten Qualität der verfügbaren Evidenz fordern sie jedoch eine vorsichtige Interpretation dieser Ergebnisse.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/40598973/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Mid-to-Long-term Clinical Outcomes of Ankle Arthroscopy on the Treatment of Chronic Ankle Conditions: Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "gon-s3",
