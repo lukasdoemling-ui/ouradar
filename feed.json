@@ -1,62 +1,61 @@
 {
  "version": 1,
- "generated": "2026-12-19T09:20:54.868Z",
+ "generated": "2026-12-20T09:28:11.971Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-19T09:18:51.543Z",
+  "lauf": "2026-12-20T09:27:46.423Z",
   "ki": "Claude",
-  "versucht": 17,
-  "kurzOk": 12,
-  "irrelevant": 1,
+  "versucht": 3,
+  "kurzOk": 1,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Empfehlung, die nicht in der Quelle steht": 1,
-   "Gegenprüfung: nicht belegt": 56,
-   "nichts eindeutig belegt – nur Titel": 4,
-   "Zahl nicht in der Quelle": 6,
-   "zu lang": 8
+   "zu lang": 3,
+   "Gegenprüfung: nicht belegt": 13,
+   "nichts eindeutig belegt – nur Titel": 2,
+   "Zahl nicht in der Quelle": 2
   },
   "beispiele": [
    {
-    "pmid": "43194835",
+    "pmid": "43070991",
     "nichtBelegt": [
-     "Angesichts der niedrig bis moderat einzustufenden Evidenzsicherheit und der deutlichen Heterogenität raten die Autoren davon ab, die Nicht-Fusion als universellen Standard zu empfehlen; sie stellt vielmehr eine vertretbare Alternative bei ausgewählten Patienten dar, die anhand der Frakturmorphologie und der Stabilität der Konstruktion ausgewählt werden. (Empfehlung, die nicht in der Quelle steht)",
-     "Die Meta-Analyse prüft, ob das zusätzliche Versteifen (Fusion) bei der operativen Behandlung thorakolumbaler Berstungsfrakturen bessere Ergebnisse liefert als eine Fixation ohne Fusion.",
-     "Bei den Studien, die vergleichbare neurologische Ergebnisse berichteten, zeigte sich kein statistisch signifikanter Unterschied in der neurologischen Erholung zwischen Nicht-Fusion und Fusion (SMD = 0,213; 95%-KI: -0,068 bis 0,488; p = 0,202)."
+     "Die Ergebnisse sollten als hypothesengenerierend betrachtet werden und erfordern eine prospektive Validierung mit standardisierten radiologischen Fusionskriterien, bevor sie das perioperative Management beeinflussen können."
     ]
    },
    {
-    "pmid": "42424434",
+    "pmid": "43211021",
     "nichtBelegt": [
-     "Verglichen wurden primäre Arthrodese und temporäre dorsale Brückenplattenosteosynthese in einer randomisierten kontrollierten Studie; 41 von 48 Patienten wurden nach durchschnittlich 10,8 Jahren nachuntersucht. (Zahl nicht in der Quelle: 41)",
-     "Es wurde untersucht, ob die Erhaltung oder die Versteifung des ersten tarsometatarsalen Gelenks (TMT 1) bei instabilen Lisfranc-Verletzungen langfristig bessere Ergebnisse bringt.",
-     "Verglichen wurden primäre Arthrodese und temporäre dorsale Brückenplattenosteosynthese in einer randomisierten kontrollierten Studie; 41 von 48 Patienten wurden nach durchschnittlich 10,8 Jahren nachuntersucht."
-    ]
-   },
-   {
-    "pmid": "43190826",
-    "nichtBelegt": [
-     "Die Studie untersucht, ob die robotergestützte patellofemorale Arthroplastik (RA-PFA) bei isolierter patellofemoraler Arthrose hinsichtlich Implantatüberleben, Funktion, Komplikationen sowie Revisions- und Reoperationsrisiko vergleichbar ist mit der konventionellen PFA (C-PFA).",
-     "Eingeschlossen wurden 12 nicht randomisierte Studien mit 1224 RA-PFA-Knien, davon 4 Vergleichsstudien mit 1588 C-PFA-Knien.",
-     "Die gepoolten RA-PFA-Ergebnisse zeigen gute Funktion und Schmerzkontrolle (Oxford Knee Score 40,50; Kujala-Score 82,40; VAS-Schmerz 1,77; jeweils mit erheblicher Heterogenität, I² 86 bis 97 %)."
-    ]
-   },
-   {
-    "pmid": "43200438",
-    "nichtBelegt": [
-     "Die Effektstärken lagen für die PENS-plus-Übungs-Gruppe nach 1 Woche bei d: 1,88 bzw. d: 2,02 und nach 1 Monat bei d: 2,03 bzw. d: 2,62, für die Übungsgruppe wird im Abstract keine separate Zuordnung angegeben. (Zahl nicht in der Quelle: 2.03)",
-     "Eine Fallzahl wird im Abstract nicht genannt.",
-     "Beide Gruppen verbesserten sich bei Schmerzen (p = 0,001), in den selbstberichteten Ergebnissen (CAIT, FAAM), im dynamischen Gleichgewicht und bei der Muskelkraft."
+     "Insgesamt wurden 430 Jugendliche aus 34 US-Kliniken randomisiert vier Gruppen zugeteilt. (Zahl nicht in der Quelle: 430)",
+     "Die Schmerzstärke nach der Entlassung war in den präoperativen CBT- und ED-Vergleichsgruppen ähnlich.",
+     "Die Verbesserungen der Schmerzstärke waren in allen Gruppen ähnlich."
     ]
    }
   ],
-  "zweiterVersuch": 11,
-  "nurFazit": 5
+  "zweiterVersuch": 2
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43211021",
+   "typ": "studie",
+   "status": "RCT · Pain",
+   "datum": "2026-12",
+   "bereich": [
+    "ws",
+    "kinder"
+   ],
+   "titel": "Digitale psychologische Interventionen zur Schmerztherapie bei Jugendlichen mit Wirbelsäulenversteifung: eine faktorielle randomisierte klinische Studie",
+   "quelle": "Rabbitts et al., Pain 2027 · PMID 43211021",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211021/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Digital psychological interventions for pain management in adolescent spinal fusion: a factorial randomized clinical trial.",
+   "pruefung": 2
+  },
   {
    "id": "pm43194835",
    "typ": "studie",
@@ -621,6 +620,25 @@
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43070991",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Am Acad Orthop Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "ws",
+    "trauma"
+   ],
+   "titel": "Wirkung der GLP-1-Rezeptoragonisten-Therapie auf die Ergebnisse nach Wirbelsäulenversteifung: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Shaikh et al., J Am Acad Orthop Surg 2027 · PMID 43070991",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43070991/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of GLP-1 Receptor Agonist Therapy on Spinal Fusion Outcomes: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2
   },
   {
    "id": "pm42970804",
@@ -2466,6 +2484,25 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43207045",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Surg Res",
+   "datum": "2026-09",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Vergleichende Effekte der Core-Decompression in Kombination mit autologen zellbasierten Strategien auf strukturelle Ergebnisse bei früh-stadiger Osteonekrose des Femurkopfes: ein systematischer Review und Bayes-Netzwerk-Metaanalyse randomisierter und quasi-randomisierter kontrollierter Studien.",
+   "quelle": "Guo et al., J Orthop Surg Res 2026 · PMID 43207045",
+   "kurz": "Die Autoren verglichen Core-Decompression allein und in Kombination mit verschiedenen autologen zellbasierten Verfahren bei früh- bis mittelgradiger Osteonekrose des Femurkopfes. Untersucht wurden radiologisch-strukturelle Progression und Konversion zur Totalendoprothese (TEP), mittels Bayes-Netzwerk-Metaanalyse; die Fallzahl im Abstract ist neun unabhängige Studien (sieben randomisiert, zwei quasi-randomisiert). Für die TEP-Konversion lagen alle Vergleiche mit CD+BMMNC richtungsmäßig günstig, jedoch schloss jedes 95%-Glaubwürdigkeitsintervall den Wert 1 ein. Für die strukturelle Progression reduzierte CD+BMMNC die Odds gegenüber CD allein (OR = 0,02; 95%-CrI 0,000 bis 0,31); CD+BMAC hatte höhere Odds als CD+BMMNC (OR = 51,77; 95%-CrI 1,95 bis 5795,12), andere Vergleiche blieben unpräzise.",
+   "praxis": "CD+BMMNC zeigte das konsistenteste Signal für den Erhalt der Struktur, mit der deutlichsten Unterstützung für eine Verringerung der strukturellen Progression. Eine eindeutige Überlegenheit bei beiden Endpunkten ist nicht belegt, da die TEP-Schätzungen unpräzise bleiben und zellbasierte Vergleiche von nur wenigen Studien getragen werden. Größere multizentrische Studien mit standardisierten Präparaten, Techniken, Endpunkten, Nachbeobachtung, Umgang mit beidseitiger Hüftbeteiligung und Patientenstratifizierung sind nötig, um einen dauerhaften Nutzen zu belegen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43207045/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effects of core decompression combined with autologous cell-based strategies on structural outcomes in early-stage osteonecrosis of the femoral head: a systematic review and Bayesian network meta-analysis of randomized and quasi-randomized controlled trials.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
