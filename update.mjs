@@ -490,6 +490,7 @@ async function wochenRueckblick(items, feed) {
 REGELN:
 1. Verwende NUR Inhalte aus den Texten unten. Nichts ergänzen, nichts verstärken, keine eigenen Empfehlungen. Unsicherheiten und Einschränkungen der Autoren beibehalten.
 2. Zahlen nur genau so wie im Text, sonst weglassen.
+2b. Formuliere nie sicherer als der Text: "nicht signifikant", "möglicherweise", "begrenzte Evidenz" usw. müssen erhalten bleiben.
 3. Wähle die 4 bis 5 praxisrelevantesten Einträge, höhere Evidenz bevorzugt. Gehören zwei thematisch zusammen, gib beiden dasselbe "thema" und stelle sie hintereinander.
 Für jeden gewählten Eintrag:
 - "schlagzeile": höchstens 60 Zeichen, sachlich
@@ -500,23 +501,36 @@ Einträge:
 ${liste}
 
 Antworte nur mit JSON: {"items":[{"id":"…","thema":"","schlagzeile":"…","kern":"…","say":"…"}]}`;
-  try {
-    const r = await llm(prompt);
-    let wahl = (Array.isArray(r.items) ? r.items : []).filter(x => x && kand.some(i => i.id === x.id) && x.schlagzeile && x.kern && x.say).slice(0, 6);
-    if (wahl.length < 3) { log("Wochenrückblick: KI-Antwort unbrauchbar"); return alt; }
-    // Gegenprüfung: jeder Satz muss durch die geprüfte Kurzfassung des Eintrags gedeckt sein
-    const pruef = `Du bist ein strenger Faktenprüfer. Prüfe für jeden Eintrag, ob "kern" und "say" inhaltlich vollständig durch den QUELLTEXT gedeckt sind.
-Nicht gedeckt ist: jede Zahl oder Tatsache, die nicht im Quelltext steht; jede Aussage, die stärker, sicherer oder allgemeiner ist als der Quelltext; jede eigene Empfehlung; weggelassene Einschränkungen, die die Aussage abschwächen. Einleitungswörter wie "Erstens" oder "Passend dazu" sind erlaubt. Im Zweifel: nicht gedeckt.
+  const pruefe = async wahl => {
+    const pruef = `Du bist ein sorgfältiger Faktenprüfer. Für jeden Eintrag gibt es einen geprüften QUELLTEXT und eine Kurzfassung daraus ("kern" und "say").
+Kürzen und Weglassen von Details ist ausdrücklich erlaubt, ebenso Einleitungswörter wie "Erstens" oder "Passend dazu".
+Ein Eintrag ist NICHT ok, wenn er:
+- eine Zahl oder Tatsache enthält, die nicht im Quelltext steht oder ihm widerspricht,
+- eine Aussage sicherer oder stärker formuliert als der Quelltext (z. B. "senkt" statt "könnte senken", "wirksam" obwohl "nicht signifikant"),
+- eine eigene Empfehlung enthält, die nicht im Quelltext steht.
+Antworte nur mit JSON: {"ok": [true oder false je Eintrag], "grund": ["kurzer Grund bei false, sonst leer"]}
 
-${wahl.map((x, n) => { const i = kand.find(k => k.id === x.id); return `EINTRAG ${n + 1}\nQUELLTEXT:\n${quelle(i)}\nkern: ${x.kern}\nsay: ${x.say}`; }).join("\n\n")}
-
-Antworte nur mit JSON: {"ok": [true oder false je Eintrag, in derselben Reihenfolge]}`;
+${wahl.map((x, n) => { const i = kand.find(k => k.id === x.id); return `EINTRAG ${n + 1}\nQUELLTEXT:\n${quelle(i)}\nkern: ${x.kern}\nsay: ${x.say}`; }).join("\n\n")}`;
     const p = await llm(pruef);
     const ok = Array.isArray(p.ok) ? p.ok : [];
-    if (ok.length !== wahl.length) { log("Wochenrückblick: Prüfung unvollständig"); return alt; }
-    const verworfen = wahl.filter((x, n) => ok[n] !== true).length;
-    wahl = wahl.filter((x, n) => ok[n] === true);
-    if (wahl.length < 3) { log("Wochenrückblick: nach Prüfung zu wenige Einträge", verworfen); return alt; }
+    if (ok.length !== wahl.length) throw new Error("Prüfung unvollständig");
+    const gr = Array.isArray(p.grund) ? p.grund : [];
+    return { gut: wahl.filter((x, n) => ok[n] === true), schlecht: wahl.map((x, n) => ok[n] === true ? null : `${x.schlagzeile}: ${gr[n] || "nicht gedeckt"}`).filter(Boolean) };
+  };
+  try {
+    let wahl = [], hinweis = "", verworfen = 0;
+    for (let versuch = 1; versuch <= 2; versuch++) {
+      const r = await llm(prompt + hinweis);
+      const roh = (Array.isArray(r.items) ? r.items : []).filter(x => x && kand.some(i => i.id === x.id) && x.schlagzeile && x.kern && x.say).slice(0, 6);
+      if (roh.length < 3) { log("Wochenrückblick: KI-Antwort unbrauchbar"); continue; }
+      const p = await pruefe(roh);
+      verworfen = p.schlecht.length;
+      if (verworfen) log(`Wochenrückblick Versuch ${versuch}: verworfen –`, p.schlecht.join(" | ").slice(0, 600));
+      wahl = p.gut;
+      if (wahl.length >= 3) break;
+      hinweis = `\n\nWICHTIG – beim ersten Versuch wurde Folgendes beanstandet, vermeide das:\n${p.schlecht.map(x => "- " + x).join("\n")}`;
+    }
+    if (wahl.length < 3) { log("Wochenrückblick: nach Prüfung zu wenige Einträge"); return alt; }
     const zahl = ["Erstens", "Zweitens", "Drittens", "Viertens", "Fünftens", "Sechstens"];
     let k = 0;   // Nummerierung nach dem Verwerfen neu setzen
     wahl.forEach((x, n) => {
