@@ -1,34 +1,20 @@
 {
  "version": 1,
- "generated": "2026-12-21T22:47:31.152Z",
+ "generated": "2026-12-21T23:17:14.048Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-21T22:46:34.896Z",
+  "lauf": "2026-12-21T23:17:08.099Z",
   "ki": "Claude",
-  "versucht": 7,
-  "kurzOk": 6,
+  "versucht": 0,
+  "kurzOk": 0,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {
-   "Zahl nicht in der Quelle": 3,
-   "zu lang": 2,
-   "Gegenprüfung: nicht belegt": 17,
-   "nichts eindeutig belegt – nur Titel": 1
-  },
-  "beispiele": [
-   {
-    "pmid": "43080062",
-    "nichtBelegt": [
-     "Die mittlere Differenz von 0,16 (95%-Konfidenzintervall: -0,344 bis 0,665) lag innerhalb der vorab definierten Nicht-Unterlegenheitsgrenze (P = 0,0165).",
-     "Zusätzlich bot Tapentadol eine bessere frühe postoperative Schmerzlinderung nach 6 h bei vergleichbarer Sicherheit und Bedarfsanalgetika-Verbrauch."
-    ]
-   }
-  ],
-  "zweiterVersuch": 6,
-  "nurFazit": 2
+  "gruende": {},
+  "beispiele": []
  },
+ "woche": null,
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
   {
