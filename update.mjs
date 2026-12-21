@@ -283,6 +283,7 @@ async function summarizeStudyStrict(a, feedback = []) {
 2. Zahlen exakt wie im Abstract übernehmen (nur Dezimalpunkt durch Komma ersetzen). NICHT runden, NICHT umrechnen, NICHT selbst ausrechnen (z. B. keine Gruppengrößen, die nicht dastehen).
 3. Keine eigenen Empfehlungen. "fazit" ist besonders wichtig: die Schlussfolgerung der Autoren aus dem Abstract (CONCLUSION/INTERPRETATION), sinngemäß und vollständig übersetzt – inklusive Einschränkungen, die die Autoren selbst nennen. Nichts verstärken, nichts abschwächen.
 4. Kurze, einfache Sätze. "worum" höchstens 2 Sätze, "ergebnis" höchstens 3 Sätze. Lieber weniger Zahlen als falsche.
+6. Ausnahme zu Regel 3 nur für "aenderung": 1 vorsichtiger Satz, was sich laut dieser Arbeit für die Praxis ändert oder bestätigt wird – nur aus Ergebnis und Fazit des Abstracts abgeleitet, nicht stärker als die Autoren, mit deren Einschränkungen. Wenn das Abstract dafür nichts hergibt: "".
 5. Fülle "worum" und "ergebnis" immer aus, sofern das Abstract dazu etwas sagt. Nur wenn es wirklich nichts hergibt: "".
 
 Titel: ${a.title}
@@ -295,10 +296,11 @@ Antworte nur mit JSON:
  "worum": "Fragestellung, Studiendesign und Fallzahl laut Abstract",
  "ergebnis": "Hauptergebnisse laut Abstract",
  "fazit": "Schlussfolgerung der Autoren laut Abstract",
+ "aenderung": "Was ändert sich für die Praxis (1 Satz, siehe Regel 6) oder \"\"",
  "relevant": true oder false (false nur, wenn das Thema nichts mit Orthopädie/Unfallchirurgie zu tun hat),
  "bereich": Liste aus "trauma","alter","endo","fuss","knie","schulter","ws","kinder","infekt"}${hinweis}`;
   const s = await llm(prompt);
-  return { titel: s.titel, worum: s.worum || "", ergebnis: s.ergebnis || "", fazit: s.fazit || "", kurz: [s.worum, s.ergebnis].filter(Boolean).join(" "), teile: [s.worum, s.ergebnis], praxis: s.fazit || "", relevant: s.relevant, bereich: s.bereich, praxisLabel: "Fazit der Autoren (laut Abstract)" };
+  return { titel: s.titel, worum: s.worum || "", ergebnis: s.ergebnis || "", fazit: s.fazit || "", kurz: [s.worum, s.ergebnis].filter(Boolean).join(" "), teile: [s.worum, s.ergebnis], praxis: s.fazit || "", aenderung: s.aenderung || "", relevant: s.relevant, bereich: s.bereich, praxisLabel: "Fazit der Autoren (laut Abstract)" };
 }
 
 async function summarizeStudy(a, feedback = []) {
@@ -461,6 +463,27 @@ async function awmfRegister(feed, known, blocked) {
   return { added, awmfStand: next, backfillDone: backfill && socOk === AWMF_SOCIETIES.length };
 }
 
+// ---------- Zweite Prüfung für die KI-Einordnung „Was ändert sich für die Praxis?“ ----------
+async function pruefeAenderung(satz, a) {
+  const prompt = `Du bist ein strenger medizinischer Prüfer. Der deutsche Satz unten soll aus dem Abstract ableiten, was sich für die Praxis ändert.
+Er ist nur dann "ok", wenn ALLES zutrifft:
+1. Jede Zahl und jede Tatsache im Satz steht im Abstract.
+2. Er ist nicht stärker, sicherer oder allgemeiner formuliert als die Schlussfolgerung der Autoren.
+3. Er empfiehlt nichts, was die Autoren nicht selbst nahelegen.
+4. Er lässt keine Einschränkung der Autoren weg, die die Aussage abschwächt.
+Im Zweifel: nicht ok.
+
+Abstract:
+Titel: ${a.title}
+${a.abstract}
+
+Satz: ${satz}
+
+Antworte nur mit JSON: {"ok": true oder false}`;
+  const r = await llm(prompt);
+  return !!(r && r.ok === true);
+}
+
 // ---------- Gegenprüfung: steht jeder Satz wirklich so im Abstract? ----------
 export async function verifySentences(saetze, a) {
   if (!saetze.length) return [];
@@ -543,6 +566,13 @@ async function applySummary(a, base, diag) {
       pruefung: 2
     });
     if (praxis) base.praxisLabel = "Fazit der Autoren (laut Abstract)"; else delete base.praxisLabel;
+    // zusätzlich: KI-Einordnung „Was ändert sich?“ – nur wenn eine zweite Prüfung sie gegen das Abstract bestätigt
+    delete base.aenderung;
+    const aend = String(s.aenderung || "").trim();
+    if (kurz && aend.length > 15) {
+      try { if (await pruefeAenderung(aend, a)) { base.aenderung = aend; diag.aenderungOk = (diag.aenderungOk || 0) + 1; } else zaehle(diag, "Einordnung verworfen"); }
+      catch (e) { zaehle(diag, "Einordnung nicht prüfbar"); }
+    }
     if (typ === "fazit") base.kurzTyp = "fazit"; else delete base.kurzTyp;
     return kurz ? "ok" : "nurTitel";
   } catch (e) {
