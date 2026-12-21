@@ -410,6 +410,8 @@ function awmfBereich(titel, socs) {
 
 async function awmfRegister(feed, known, blocked) {
   const prev = feed.awmfStand || {};          // Registernummer -> zuletzt gesehener Stand
+  // Das AWMF-Register blockiert automatische Abrufe (Bot-Schutz) -> nur noch auf ausdrücklichen Wunsch
+  if (process.env.OURADAR_AWMF_REGISTER !== "an") { log("AWMF-Register: automatischer Abruf aus (Register blockiert Bots)"); return { added: [], awmfStand: prev, backfillDone: false }; }
   const firstRun = !feed.awmfStand;
   // Einmaliges Nachladen: alle gültigen Leitlinien mit Stand aus den letzten 5 Jahren übernehmen (ohne KI)
   const backfill = !feed.awmfBackfill5;
