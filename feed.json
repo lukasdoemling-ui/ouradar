@@ -1,39 +1,18 @@
 {
  "version": 1,
- "generated": "2026-12-20T09:28:11.971Z",
+ "generated": "2026-12-21T10:42:00.548Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-20T09:27:46.423Z",
+  "lauf": "2026-12-21T10:42:00.539Z",
   "ki": "Claude",
-  "versucht": 3,
-  "kurzOk": 1,
+  "versucht": 0,
+  "kurzOk": 0,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {
-   "zu lang": 3,
-   "Gegenprüfung: nicht belegt": 13,
-   "nichts eindeutig belegt – nur Titel": 2,
-   "Zahl nicht in der Quelle": 2
-  },
-  "beispiele": [
-   {
-    "pmid": "43070991",
-    "nichtBelegt": [
-     "Die Ergebnisse sollten als hypothesengenerierend betrachtet werden und erfordern eine prospektive Validierung mit standardisierten radiologischen Fusionskriterien, bevor sie das perioperative Management beeinflussen können."
-    ]
-   },
-   {
-    "pmid": "43211021",
-    "nichtBelegt": [
-     "Insgesamt wurden 430 Jugendliche aus 34 US-Kliniken randomisiert vier Gruppen zugeteilt. (Zahl nicht in der Quelle: 430)",
-     "Die Schmerzstärke nach der Entlassung war in den präoperativen CBT- und ED-Vergleichsgruppen ähnlich.",
-     "Die Verbesserungen der Schmerzstärke waren in allen Gruppen ähnlich."
-    ]
-   }
-  ],
-  "zweiterVersuch": 2
+  "gruende": {},
+  "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
