@@ -60,6 +60,13 @@ jobs:
           done
           echo "KI startet nicht"; tail -20 ../llama.log; exit 1
 
+      # ---- Unsichtbarer Browser für das AWMF-Register (Seite wird erst im Browser aufgebaut) ----
+      - name: Browser für den Leitlinien-Abgleich installieren
+        continue-on-error: true
+        run: |
+          npm install --no-save --no-package-lock playwright@1.49.1
+          npx playwright install --with-deps chromium
+
       # ---- Feed bauen ----
       - name: Neue Studien und Leitlinien holen und zusammenfassen
         env:
