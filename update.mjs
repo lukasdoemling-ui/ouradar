@@ -344,7 +344,14 @@ Antworte am Ende nur mit einem JSON-Array (leer, wenn nichts Neues):
 // ---------- AWMF-Register direkt (ohne KI) ----------
 // Register-Präfix = Fachgesellschaft: 187 DGOU, 012 DGU, 033 DGOOC (weitere hier ergänzen)
 const AWMF_SOCIETIES = (process.env.OURADAR_AWMF || "187,012,033").split(",").map(x => x.trim()).filter(Boolean);
-const AWMF_BEREICH = { "187": ["trauma"], "012": ["trauma"], "033": ["endo"] };
+const AWMF_BEREICH = { "187": [], "012": ["trauma"], "033": ["endo"] };
+const URO_THEMA = [["alter",/alterstrauma|geriatr|osteoporo|hüftgelenknah|proximale[nr]? femur|sturz/i],
+  ["endo",/endoprothe|arthrose|gelenkersatz|totalendo/i],["fuss",/fuß|sprunggelenk|achilles|hallux|kalkaneus|calcaneus/i],
+  ["knie",/knie|kreuzband|menisk|patella/i],["schulter",/schulter|rotatoren|ellenbogen|humerus|klavikula|clavicula|\bhand|radius/i],
+  ["ws",/wirbelsäule|rücken|kreuzschmerz|skoliose|bandscheibe|spinal|zervikal/i],["kinder",/kind|pädiatr|jugend|adoleszent|säugling/i],
+  ["infekt",/infekt|osteomyelitis|osteitis/i],["trauma",/fraktur|verletz|trauma|amputation|nervenverletz/i]];
+const uroBereich = t => URO_THEMA.filter(([, re]) => re.test(t)).map(([k]) => k);
+const AWMF_FILTER = null;
 const parseDe = d => { const m = String(d).match(/(\d{2})\.(\d{2})\.(\d{4})/); return m ? `${m[3]}-${m[2]}-${m[1]}` : ""; };
 
 export function parseAwmfList(html, soc) {
@@ -353,7 +360,7 @@ export function parseAwmfList(html, soc) {
     .replace(/<[^>]+>/g, "\n").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'")
     .split("\n").map(l => l.trim()).filter(Boolean);
   const out = new Map();
-  const reNr = new RegExp("^(" + soc + "-\\d{3}[A-Z]?)$");
+  const reNr = /^(\d{3}-\d{3}[A-Z]{0,2}|nvl-\d{3})$/i;
   for (let i = 0; i < text.length; i++) {
     const m = text[i].match(reNr);
     if (!m) continue;
@@ -367,11 +374,36 @@ export function parseAwmfList(html, soc) {
       if (/^Stand:/i.test(t)) { stand = parseDe(t); continue; }
       if (/^G(ü|u)ltig bis:?$/i.test(t) && text[j + 1]) { bis = parseDe(text[j + 1]); continue; }
       if (/^G(ü|u)ltig bis:/i.test(t)) { bis = parseDe(t); continue; }
-      if (!titel && t.length > 12 && !/^\d{2}\.\d{2}\.\d{4}$/.test(t) && !/^(Register-Nummer|Titel der Leitlinie|Klasse|Visitenkarte)/i.test(t)) titel = t;
+      if (!titel && t.length > 2 && !/^\d{2}\.\d{2}\.\d{4}$/.test(t) && !/^(Register-Nummer|Titel der Leitlinie|Klasse|Visitenkarte)/i.test(t)) titel = t;
     }
     if (titel && stand && !out.has(nr)) out.set(nr, { nr, titel, klasse, stand, bis });
   }
   return [...out.values()];
+}
+
+// Register-Seite wird erst im Browser aufgebaut -> mit unsichtbarem Browser (Playwright) lesen, sonst Rohseite
+let _awmfBrowser = null;
+async function awmfPage(url) {
+  try {
+    const { chromium } = await import("playwright");
+    if (!_awmfBrowser) _awmfBrowser = await chromium.launch();
+    const page = await _awmfBrowser.newPage({ locale: "de-DE" });
+    try {
+      await page.goto(url, { waitUntil: "networkidle", timeout: 60000 });
+      await page.waitForFunction(() => /\b\d{3}-\d{3}/.test(document.body.innerText), null, { timeout: 30000 }).catch(() => {});
+      await page.waitForTimeout(2000);
+      return await page.evaluate(() => document.body.innerText);
+    } finally { await page.close(); }
+  } catch (e) {
+    log("AWMF ohne Browser:", String(e.message || e).slice(0, 120));
+    return await getText(url);
+  }
+}
+async function awmfBrowserClose() { try { if (_awmfBrowser) await _awmfBrowser.close(); } catch (e) {} _awmfBrowser = null; }
+function awmfBereich(titel, socs) {
+  const kw = uroBereich(titel);
+  if (kw.length) return kw;
+  return [...new Set(socs.flatMap(s => AWMF_BEREICH[s] || []))];
 }
 
 async function awmfRegister(feed, known, blocked) {
@@ -380,41 +412,52 @@ async function awmfRegister(feed, known, blocked) {
   // Einmaliges Nachladen: alle gültigen Leitlinien mit Stand aus den letzten 5 Jahren übernehmen (ohne KI)
   const backfill = !feed.awmfBackfill5;
   const cutoff5 = new Date(Date.now() - 5 * 365 * 864e5).toISOString().slice(0, 10);
+  const cutoff = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
   let socOk = 0;
   const next = { ...prev };
   const added = [];
-  const cutoff = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+  const gefunden = new Map();                 // Registernummer -> { l, socs } (federführend oder beteiligt)
   for (const soc of AWMF_SOCIETIES) {
     const url = `https://register.awmf.org/de/leitlinien/aktuelle-leitlinien/fachgesellschaft/${soc}`;
     let list = [];
     try {
-      const html = await getText(url);
-      list = parseAwmfList(html, soc);
+      const text = await awmfPage(url);
+      list = parseAwmfList(text, soc);
       log(`AWMF ${soc}: ${list.length} Leitlinien gelesen`);
       if (list.length) socOk++;
-      if (!list.length) log("AWMF-Seite ohne erkennbare Liste. Anfang der Seite:", html.replace(/\s+/g, " ").slice(0, 400));
+      else log("AWMF-Seite ohne erkennbare Liste. Anfang der Seite:", text.replace(/\s+/g, " ").slice(0, 400));
     } catch (e) { log("AWMF", soc, "nicht erreichbar:", e.message); continue; }
     for (const l of list) {
-      const changed = prev[l.nr] !== l.stand;
-      next[l.nr] = l.stand;
-      const nachladen = backfill && l.stand >= cutoff5;
-      if (!changed && !nachladen) continue;
-      if (firstRun && l.stand < cutoff && !nachladen) continue;   // beim ersten Lauf nur Leitlinien der letzten 12 Monate
-      const id = `awmf-${l.nr}-${l.stand.slice(0, 7)}`;
-      if (known.has(id) || blocked.has(id)) continue;
-      const neu = !prev[l.nr] && !firstRun;
-      const echtNeu = changed && !firstRun;   // nur dann ist „Neu“/„Aktualisiert“ belegt, sonst nur der Stand
-      const fmt = d => d ? d.split("-").reverse().join(".") : "";
-      added.push({
-        id, typ: "leitlinie", status: `${echtNeu ? (neu ? "Neu" : "Aktualisiert") : "Stand"} · ${l.klasse || "AWMF"}`, datum: l.stand.slice(0, 7),
-        bereich: AWMF_BEREICH[soc] || [], titel: (l.klasse ? l.klasse + "-Leitlinie " : "") + l.titel,
-        quelle: `AWMF-Register ${l.nr}`,
-        kurz: `Im AWMF-Leitlinienregister ${echtNeu ? (neu ? "neu veröffentlicht" : "mit neuem Stand") : "mit Stand vom"}: ${fmt(l.stand)}${l.bis ? ", gültig bis " + fmt(l.bis) : ""}. Die Inhalte stehen in der Leitlinie selbst (Link).`,
-        praxis: "", link: `https://register.awmf.org/de/leitlinien/detail/${l.nr}`, ki: false, quelleTyp: "awmf-register"
-      });
+      // Physio: Stichwortfilter. Sonst: eigene Leitlinien immer, beteiligte nur bei passendem Thema (Innere: alle)
+      const passt = AWMF_FILTER ? AWMF_FILTER.test(l.titel)
+        : (URO_THEMA.length === 0 || l.nr.startsWith(soc + "-") || uroBereich(l.titel).length > 0);
+      if (!passt) continue;
+      const x = gefunden.get(l.nr);
+      if (x) x.socs.push(soc); else gefunden.set(l.nr, { l, socs: [soc] });
     }
     await sleep(800);
   }
+  await awmfBrowserClose();
+  const fmt = d => d ? d.split("-").reverse().join(".") : "";
+  for (const { l, socs } of gefunden.values()) {
+    const changed = prev[l.nr] !== l.stand;
+    next[l.nr] = l.stand;
+    const nachladen = backfill && l.stand >= cutoff5;
+    if (!changed && !nachladen) continue;
+    if (firstRun && l.stand < cutoff && !nachladen) continue;   // beim ersten Lauf nur Leitlinien der letzten 12 Monate
+    const id = `awmf-${l.nr}-${l.stand.slice(0, 7)}`;
+    if (known.has(id) || blocked.has(id)) continue;
+    const neu = !prev[l.nr] && !firstRun;
+    const echtNeu = changed && !firstRun;   // nur dann ist „Neu“/„Aktualisiert“ belegt, sonst nur der Stand
+    added.push({
+      id, typ: "leitlinie", status: `${echtNeu ? (neu ? "Neu" : "Aktualisiert") : "Stand"} · ${l.klasse || "AWMF"}`, datum: l.stand.slice(0, 7),
+      bereich: awmfBereich(l.titel, socs), titel: (l.klasse ? l.klasse + "-Leitlinie " : "") + l.titel,
+      quelle: `AWMF-Register ${l.nr}`,
+      kurz: `Im AWMF-Leitlinienregister ${echtNeu ? (neu ? "neu veröffentlicht" : "mit neuem Stand") : "mit Stand vom"}: ${fmt(l.stand)}${l.bis ? ", gültig bis " + fmt(l.bis) : ""}. Die Inhalte stehen in der Leitlinie selbst (Link).`,
+      praxis: "", link: `https://register.awmf.org/de/leitlinien/detail/${l.nr}`, ki: false, quelleTyp: "awmf-register"
+    });
+  }
+  log(`AWMF: ${gefunden.size} passende Leitlinien auf ${socOk}/${AWMF_SOCIETIES.length} Seiten`);
   return { added, awmfStand: next, backfillDone: backfill && socOk === AWMF_SOCIETIES.length };
 }
 
