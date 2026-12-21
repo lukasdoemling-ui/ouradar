@@ -1,21 +1,93 @@
 {
  "version": 1,
- "generated": "2026-12-21T10:42:00.548Z",
+ "generated": "2026-12-21T22:47:31.152Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-21T10:42:00.539Z",
+  "lauf": "2026-12-21T22:46:34.896Z",
   "ki": "Claude",
-  "versucht": 0,
-  "kurzOk": 0,
+  "versucht": 7,
+  "kurzOk": 6,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {},
-  "beispiele": []
+  "gruende": {
+   "Zahl nicht in der Quelle": 3,
+   "zu lang": 2,
+   "Gegenprüfung: nicht belegt": 17,
+   "nichts eindeutig belegt – nur Titel": 1
+  },
+  "beispiele": [
+   {
+    "pmid": "43080062",
+    "nichtBelegt": [
+     "Die mittlere Differenz von 0,16 (95%-Konfidenzintervall: -0,344 bis 0,665) lag innerhalb der vorab definierten Nicht-Unterlegenheitsgrenze (P = 0,0165).",
+     "Zusätzlich bot Tapentadol eine bessere frühe postoperative Schmerzlinderung nach 6 h bei vergleichbarer Sicherheit und Bedarfsanalgetika-Verbrauch."
+    ]
+   }
+  ],
+  "zweiterVersuch": 6,
+  "nurFazit": 2
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43080062",
+   "typ": "studie",
+   "status": "RCT · Indian J Pharmacol",
+   "datum": "2026-12",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Vergleichende Wirksamkeit von Tapentadol versus Pregabalin als präemptive Analgesie bei totaler Knieendoprothese: Eine randomisierte, doppelblinde Nicht-Unterlegenheitsstudie.",
+   "quelle": "Chatterjee et al., Indian J Pharmacol 2027 · PMID 43080062",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43080062/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative efficacy of tapentadol versus pregabalin as preemptive analgesia in total knee arthroplasty: A randomized double-blind noninferiority trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43198393",
+   "typ": "studie",
+   "status": "RCT · J Biomech",
+   "datum": "2026-12",
+   "bereich": [
+    "knie",
+    "kinder"
+   ],
+   "titel": "Eine neuartige Biofeedback-Intervention verbessert und erhält die Kniebeugen-Symmetrie nach einer Kreuzbandplastik: Sekundäranalyse einer randomisiert-kontrollierten Studie",
+   "quelle": "Rathod et al., J Biomech 2027 · PMID 43198393",
+   "kurz": "Es wurde untersucht, ob ein sechswöchiges Biofeedback bei beidseitigen Kniebeugen die Bewegungssymmetrie nach einer vorderen Kreuzbandrekonstruktion verbessert. Eingeschlossen waren jugendliche Sportler (Biofeedback-Gruppe n = 13, Kontrollgruppe n = 16). Bei den Symmetriemaßen zeigten sich signifikante Gruppe-×-Zeit-Interaktionen für die vertikale Bodenreaktionskraft (p < 0,001), den Knieflexionswinkel (p = 0,019) und die frontale Knie-Bewegungsreichweite (p < 0,001), nicht aber für das Kniestreckmoment (p = 0,380). Die Symmetrie der Bodenreaktionskraft und der frontalen Bewegungsreichweite verbesserte sich in der Biofeedback-Gruppe nach der Intervention und blieb zur Nachuntersuchung erhalten; die Verbesserung des Knieflexionswinkels zeigte sich erst zur Nachuntersuchung (p = 0,022).",
+   "praxis": "Die Autoren schließen, dass ein sechswöchiges Biofeedback die Symmetrie der Belastung der unteren Extremität und der frontalen Bewegung bei beidseitigen Kniebeugen nach einer Kreuzbandrekonstruktion verbessert und erhält. Sie sehen darin eine Unterstützung für den Einsatz aufgabenspezifischen Biofeedbacks zur Verbesserung der Bewegungsqualität in der Rehabilitation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43198393/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Novel Biofeedback Intervention Improves and Retains Squat Symmetry following Anterior Cruciate Ligament Reconstruction: A Secondary Analysis of a Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43212731",
+   "typ": "studie",
+   "status": "RCT · Med Sci Monit",
+   "datum": "2026-12",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Wacher interskalenärer Plexusblock ist mit veränderten perioperativen Biomarker-Antworten und einer geringeren wundbezogenen Symptomlast nach offener Rotatorenmanschetten-Rekonstruktion assoziiert.",
+   "quelle": "Tekeli et al., Med Sci Monit 2026 · PMID 43212731",
+   "kurz": "Die Studie prüfte, ob ein wacher interskalenärer Plexusblock (ISB) im Vergleich zur Allgemeinanästhesie (AN) mit einer geringeren wundbezogenen Symptomlast und veränderten Biomarker-Antworten verbunden ist. Es handelte sich um eine explorative randomisierte Studie mit 34 randomisierten Patienten (ISB n=17, AN n=17); in der Per-Protocol-Analyse blieben 15 AN- und 17 ISB-Patienten. Der TSAS-W-Score war in der ISB-Gruppe am postoperativen Tag 5 niedriger (Median 44 vs. 60, P=0,001) und am Tag 14 niedriger (Median 32 vs. 54, P=0,004). In einer post-hoc-Sensitivitätsanalyse mit allen randomisierten Teilnehmern blieb der Unterschied signifikant (Tag 5: P=0,021; Tag 14: P=0,034). ISB war in unbereinigten Analysen mit veränderten postoperativen Biomarker-Mustern assoziiert.",
+   "praxis": "Die Autoren schließen, dass wacher ISB mit niedrigeren TSAS-W-Scores und veränderten perioperativen Biomarker-Antworten nach offener Rotatorenmanschetten-Rekonstruktion assoziiert war. Die Befunde sind hypothesengenerierend und müssen in ausreichend gepowerten Studien mit validierten postoperativen Outcome-Messinstrumenten bestätigt werden. Außerdem merken die Autoren an, dass der TSAS-W für akute Schulterinzisionen nicht validiert ist.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212731/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Awake Interscalene Block Associated With Altered Perioperative Biomarker Responses and Lower Wound-Related Symptom Burden After Open Rotator Cuff Repair.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
   {
    "id": "pm43211021",
    "typ": "studie",
@@ -1590,6 +1662,26 @@
    "pruefung": 2
   },
   {
+   "id": "pm43217645",
+   "typ": "studie",
+   "status": "RCT · Vopr Kurortol Fizioter Lech Fiz Kult",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Die Rolle der virtuellen Realität (VR) in der Rehabilitation von Sprunggelenksverletzungen, unter Verwendung des Foot and Ankle Outcome Score (FAOS) als Bewertungsinstrument (eine randomisierte klinische Kontrollstudie)",
+   "quelle": "Deme et al., Vopr Kurortol Fizioter Lech Fiz Kult 2026 · PMID 43217645",
+   "kurz": "Die Studie untersucht, welche Rolle virtuelle Realität (VR) in der Rehabilitation von Sprunggelenksverletzungen spielen kann. Es handelt sich um eine randomisierte, einfach verblindete Studie mit drei Gruppen und insgesamt 75 Patienten. 94 % der rekrutierten Teilnehmer schlossen die Studie ab. Patienten der Kontrollgruppe (konventionelle Physiotherapie) zeigten mehr Steifigkeit, Schwierigkeiten bei Beugen, Strecken, Drehen, Flexion und Extension des Fußes, sowie mehr Schwellung und Schmerzen als Patienten der VR-Gruppe und der Gruppe mit VR und Kinesiotaping. Laut Abstract verbessern VR-basierte Übungen und deren Kombination mit Kinesiotaping die Funktion des Sprunggelenks und verringern Schwierigkeiten bei alltäglicher körperlicher Aktivität.",
+   "praxis": "Die Autoren schlussfolgern, dass VR-basierte Rehabilitation in Kombination mit Kinesiotaping im kurzfristigen Verlauf deutliche Verbesserungen gegenüber der traditionellen Physiotherapie zeigt. Bereits zwei Wochen VR-Übungen können die alltägliche körperliche Aktivität deutlich verbessern. Dieser Ansatz ist besonders wirksam bei der Linderung von Schmerzen und der Reduktion von Beschwerden bei Sprunggelenksverletzungen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217645/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Role of virtual reality (VR) in ankle injury rehabilitation, utilizing foot and ankle outcome score (FAOS) as the assessment tool (a randomized clinical control study).",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42955543",
    "typ": "studie",
    "status": "Meta-Analyse · Musculoskelet Surg",
@@ -2463,6 +2555,45 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43218412",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "alter"
+   ],
+   "titel": "Proximale Femurgeometrie und Hüftfrakturrisiko bei niederenergetischen Traumata jenseits der Knochendichte: eine aktualisierte und erweiterte systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Jokar et al., BMC Musculoskelet Disord 2026 · PMID 43218412",
+   "kurz": "Fazit der Autoren: Die konventionelle proximale Femurgeometrie, insbesondere längen- und breitenbasierte Parameter, kann frakturrelevante strukturelle Informationen über die BMD hinaus liefern. Die erhebliche Heterogenität und die die Nulllinie überschreitenden Prädiktionsintervalle schränken die Verallgemeinerbarkeit der gepoolten Schätzer jedoch ein. Die Evidenz ist für die Hüftachsenlänge am stärksten und für die Schenkelhalsbreite etwas schwächer, während sie für die Schenkelhalsachsenlänge und den Schenkelhals-Schaft-Winkel weniger konsistent ist. Diese Messgrößen sollten daher als ergänzende, nicht als eigenständige Marker des Frakturrisikos betrachtet werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218412/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Proximal femoral geometry and low-trauma hip fracture risk beyond bone mineral density: an updated and expanded systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43214118",
+   "typ": "studie",
+   "status": "RCT · Clin Orthop Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Minimales wirksames Volumen von Ropivacain für den ultraschallgesteuerten transmuskulären Quadratus-lumborum-Block bei totalem Hüftgelenkersatz: eine randomisierte klinische Studie",
+   "quelle": "Li et al., Clin Orthop Surg 2026 · PMID 43214118",
+   "kurz": "Die Studie untersuchte das minimale wirksame Volumen von 0,33 %igem Ropivacain (MEV90), das bei 90 % der Patienten einen erfolgreichen transmuskulären Quadratus-lumborum-Block bei Patienten mit totalem Hüftgelenkersatz ermöglicht. Es handelte sich um eine randomisierte Studie mit sequenziellem Design (biased coin up-and-down), an der 51 Patienten analysiert wurden. Das MEV90 betrug 28,81 mL (95 %-KI 27,90 bis 30,03), das MEV95 29,45 mL (95 %-KI 28,70 bis 30,49) und das MEV99 30,69 mL (95 %-KI 28,95 bis 30,90). Eine Lösung mit 0,33 %igem Ropivacain in 28,81 mL kann laut Abstract bei 90 % der Patienten einen erfolgreichen Block bewirken.",
+   "praxis": "Die Autoren schließen, dass 0,33 %iges Ropivacain in 28,81 mL bei 90 % der Patienten mit totalem Hüftgelenkersatz einen erfolgreichen transmuskulären Quadratus-lumborum-Block ergeben kann. Sie weisen selbst darauf hin, dass viele veröffentlichte Studien unterschiedliche Volumina verwendet haben und die Befunde in größeren und weiterführenden Studien überprüft werden sollten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43214118/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Minimum Effective Volume of Ropivacaine for Ultrasound-Guided Transmuscular Quadratus Lumborum Block in Total Hip Arthroplasty: A Randomized Clinical Trial.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
@@ -3482,6 +3613,26 @@
    "originaltitel": "Joint-Specific Effects of Previous Arthroscopic Surgery on the Risk of Infection Following Knee, Hip, and Shoulder Arthroplasty: A Meta-Analysis Based on Observational Studies.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42627620",
+   "typ": "studie",
+   "status": "Meta-Analyse · Infection",
+   "datum": "2026-08",
+   "bereich": [
+    "endo",
+    "infekt"
+   ],
+   "titel": "Inzidenz und mikrobiologische Ätiologie von Gefäßprothesen- und Endoprothesen-Infektionen: ein systematischer Review und eine Meta-Analyse",
+   "quelle": "Geremia et al., Infection 2026 · PMID 42627620",
+   "kurz": "Fazit der Autoren: VGEIs bleiben nach AAA-Versorgung ungewöhnlich, aber relevant, mit einer niedrigeren Inzidenz nach EVAR als nach offener Operation. Künftige Studien sollten standardisierte diagnostische Kriterien und detaillierte Angaben zur Ätiologie priorisieren, um das epidemiologische und klinische Verständnis zu verbessern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42627620/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Incidence and microbiological etiology of vascular graft and endograft infections: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42606776",
