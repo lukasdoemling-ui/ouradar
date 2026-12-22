@@ -465,91 +465,6 @@ async function awmfRegister(feed, known, blocked) {
   return { added, awmfStand: next, backfillDone: backfill && socOk === AWMF_SOCIETIES.length };
 }
 
-// ---------- Wochenrückblick „Deine Woche in 100 Sekunden“ (1x pro Woche, nur aus bereits geprüften Kurzfassungen) ----------
-const WOCHE_FACH = "Orthopädie und Unfallchirurgie";
-const evRang = st => /Meta-Analyse/.test(st) ? 3 : /RCT|Leitlinie|Syst\. Review/.test(st) ? 2 : 1;
-function kalenderwoche(d) {
-  const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())), wd = t.getUTCDay() || 7;
-  t.setUTCDate(t.getUTCDate() + 4 - wd);
-  return Math.ceil(((t - new Date(Date.UTC(t.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7);
-}
-async function wochenRueckblick(items, feed) {
-  const alt = feed.woche || null;
-  if (!API_KEY) return alt;
-  if (alt && Date.now() - Date.parse(alt.erstellt) < 6.5 * 864e5 && process.env.OURADAR_WOCHE !== "jetzt") return alt;
-  const seit = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
-  const monat = new Date(Date.now() - 12 * 864e5).toISOString().slice(0, 7);
-  let kand = items.filter(i => i.kurz && i.ki && (i.typ === "studie" || i.typ === "leitlinie") && !/^awmf/.test(i.quelleTyp || ""));
-  const mitDatum = kand.filter(i => i.neuAm);
-  kand = mitDatum.length >= 5 ? mitDatum.filter(i => i.neuAm >= seit) : kand.filter(i => (i.datum || "") >= monat);
-  kand = kand.map(i => ({ i, r: evRang(i.status || "") + (i.praxis ? 1 : 0) })).sort((a, b) => b.r - a.r).slice(0, 10).map(x => x.i);
-  if (kand.length < 3) { log("Wochenrückblick: zu wenige Einträge"); return alt; }
-  const quelle = i => [i.kurz, i.praxis ? "Fazit der Autoren: " + i.praxis : ""].filter(Boolean).join("\n");
-  const liste = kand.map(i => `id=${i.id} · ${i.status}\nTitel: ${i.titel}\n${quelle(i)}`).join("\n\n");
-  const prompt = `Du erstellst für Ärztinnen und Ärzte (${WOCHE_FACH}) einen Wochenrückblick zum Anhören, insgesamt etwa 100 Sekunden.
-REGELN:
-1. Verwende NUR Inhalte aus den Texten unten. Nichts ergänzen, nichts verstärken, keine eigenen Empfehlungen. Unsicherheiten und Einschränkungen der Autoren beibehalten.
-2. Zahlen nur genau so wie im Text, sonst weglassen.
-2b. Formuliere nie sicherer als der Text: "nicht signifikant", "möglicherweise", "begrenzte Evidenz" usw. müssen erhalten bleiben.
-3. Wähle die 4 bis 5 praxisrelevantesten Einträge, höhere Evidenz bevorzugt. Gehören zwei thematisch zusammen, gib beiden dasselbe "thema" und stelle sie hintereinander.
-Für jeden gewählten Eintrag:
-- "schlagzeile": höchstens 60 Zeichen, sachlich
-- "kern": 1 bis 2 kurze Sätze mit der Hauptaussage
-- "say": Sprechtext mit höchstens 45 Wörtern; beginnt mit "Erstens:", "Zweitens:" usw., bei einem zusammengehörigen zweiten Eintrag mit "Passend dazu:"
-
-Einträge:
-${liste}
-
-Antworte nur mit JSON: {"items":[{"id":"…","thema":"","schlagzeile":"…","kern":"…","say":"…"}]}`;
-  const pruefe = async wahl => {
-    const pruef = `Du bist ein sorgfältiger Faktenprüfer. Für jeden Eintrag gibt es einen geprüften QUELLTEXT und eine Kurzfassung daraus ("kern" und "say").
-Kürzen und Weglassen von Details ist ausdrücklich erlaubt, ebenso Einleitungswörter wie "Erstens" oder "Passend dazu".
-Ein Eintrag ist NICHT ok, wenn er:
-- eine Zahl oder Tatsache enthält, die nicht im Quelltext steht oder ihm widerspricht,
-- eine Aussage sicherer oder stärker formuliert als der Quelltext (z. B. "senkt" statt "könnte senken", "wirksam" obwohl "nicht signifikant"),
-- eine eigene Empfehlung enthält, die nicht im Quelltext steht.
-Antworte nur mit JSON: {"ok": [true oder false je Eintrag], "grund": ["kurzer Grund bei false, sonst leer"]}
-
-${wahl.map((x, n) => { const i = kand.find(k => k.id === x.id); return `EINTRAG ${n + 1}\nQUELLTEXT:\n${quelle(i)}\nkern: ${x.kern}\nsay: ${x.say}`; }).join("\n\n")}`;
-    const p = await llm(pruef);
-    const ok = Array.isArray(p.ok) ? p.ok : [];
-    if (ok.length !== wahl.length) throw new Error("Prüfung unvollständig");
-    const gr = Array.isArray(p.grund) ? p.grund : [];
-    return { gut: wahl.filter((x, n) => ok[n] === true), schlecht: wahl.map((x, n) => ok[n] === true ? null : `${x.schlagzeile}: ${gr[n] || "nicht gedeckt"}`).filter(Boolean) };
-  };
-  try {
-    let wahl = [], hinweis = "", verworfen = 0;
-    for (let versuch = 1; versuch <= 2; versuch++) {
-      const r = await llm(prompt + hinweis);
-      const roh = (Array.isArray(r.items) ? r.items : []).filter(x => x && kand.some(i => i.id === x.id) && x.schlagzeile && x.kern && x.say).slice(0, 6);
-      if (roh.length < 3) { log("Wochenrückblick: KI-Antwort unbrauchbar"); continue; }
-      const p = await pruefe(roh);
-      verworfen = p.schlecht.length;
-      if (verworfen) log(`Wochenrückblick Versuch ${versuch}: verworfen –`, p.schlecht.join(" | ").slice(0, 600));
-      wahl = p.gut;
-      if (wahl.length >= 3) break;
-      hinweis = `\n\nWICHTIG – beim ersten Versuch wurde Folgendes beanstandet, vermeide das:\n${p.schlecht.map(x => "- " + x).join("\n")}`;
-    }
-    if (wahl.length < 3) { log("Wochenrückblick: nach Prüfung zu wenige Einträge"); return alt; }
-    const zahl = ["Erstens", "Zweitens", "Drittens", "Viertens", "Fünftens", "Sechstens"];
-    let k = 0;   // Nummerierung nach dem Verwerfen neu setzen
-    wahl.forEach((x, n) => {
-      const vor = wahl[n - 1];
-      if (/^Passend dazu/i.test(x.say) && vor && x.thema && vor.thema === x.thema) return;
-      x.say = String(x.say).replace(/^(Erstens|Zweitens|Drittens|Viertens|Fünftens|Sechstens|Passend dazu)\s*:\s*/i, "");
-      x.say = zahl[k++] + ": " + x.say;
-    });
-    const heute = new Date();
-    log(`Wochenrückblick erstellt: ${wahl.length} Einträge (${verworfen} bei der Prüfung verworfen)`);
-    return {
-      erstellt: heute.toISOString(), kw: kalenderwoche(heute),
-      intro: `Deine Woche in ${WOCHE_FACH}. In 100 Sekunden.`,
-      outro: "Das war deine Woche. Alle Studien findest du mit Link in der App.",
-      items: wahl.map(x => ({ id: x.id, thema: String(x.thema || ""), schlagzeile: String(x.schlagzeile), kern: String(x.kern), say: String(x.say) }))
-    };
-  } catch (e) { log("Wochenrückblick fehlgeschlagen:", e.message); return alt; }
-}
-
 // ---------- Zweite Prüfung für die KI-Einordnung „Was ändert sich für die Praxis?“ ----------
 async function pruefeAenderung(satz, a) {
   const prompt = `Du bist ein strenger medizinischer Prüfer. Der deutsche Satz unten soll aus dem Abstract ableiten, was sich für die Praxis ändert.
@@ -806,13 +721,10 @@ export async function main() {
   const awmfNeu = new Set(added.filter(a => a.quelleTyp === "awmf-register").map(a => a.id.replace(/-\d{4}-\d{2}$/, "")));
   const itemsOhneAlt = items.filter(i => !blocked.has(i.id)).filter(i => !(i.quelleTyp === "awmf-register" && awmfNeu.has(i.id.replace(/-\d{4}-\d{2}$/, ""))));
   const nachDatum = (a, b) => (b.datum || "").localeCompare(a.datum || "");
-  const heuteIso = new Date().toISOString().slice(0, 10);
-  added.forEach(a => { if (!a.neuAm) a.neuAm = heuteIso; });   // für den Wochenrückblick
   const alle = [...added, ...itemsOhneAlt];
   const awmfLL = alle.filter(i => i.quelleTyp === "awmf-register");   // AWMF-Leitlinien bleiben immer (für den Rückblick)
   const rest = alle.filter(i => i.quelleTyp !== "awmf-register").sort(nachDatum).slice(0, MAX_ITEMS);
   const all = [...awmfLL, ...rest].sort(nachDatum);
-  const woche = await wochenRueckblick(all, feed);
   const out = {
     version: 1,
     generated: new Date().toISOString(),
@@ -820,7 +732,6 @@ export async function main() {
     awmfStand,
     awmfBackfill5,
     diagnose: diag,
-    woche,
     hinweis: "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
     items: all
   };
