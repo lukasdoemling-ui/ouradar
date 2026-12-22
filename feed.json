@@ -1,54 +1,24 @@
 {
  "version": 1,
- "generated": "2026-12-21T23:21:27.586Z",
+ "generated": "2026-12-22T10:21:00.060Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-21T23:21:19.601Z",
+  "lauf": "2026-12-22T10:20:40.668Z",
   "ki": "Claude",
-  "versucht": 0,
-  "kurzOk": 0,
+  "versucht": 1,
+  "kurzOk": 1,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {},
-  "beispiele": []
- },
- "woche": {
-  "erstellt": "2026-12-21T23:21:27.585Z",
-  "kw": 52,
-  "intro": "Deine Woche in Orthopädie und Unfallchirurgie. In 100 Sekunden.",
-  "outro": "Das war deine Woche. Alle Studien findest du mit Link in der App.",
-  "items": [
-   {
-    "id": "pm43142453",
-    "thema": "hüfte",
-    "schlagzeile": "Hüftarthroskopie bei FAI: Konversionsrisiko ab 40 Jahren",
-    "kern": "Erwachsene ab 40 Jahren hatten etwas niedrigere funktionelle Scores und ein höheres Risiko einer Konversion zur THA. Die Ergebnisse sollten bei der Beratung älterer Patienten berücksichtigt werden.",
-    "say": "Erstens: Bei femoroazetabulärem Impingement hatten Erwachsene ab 40 Jahren nach Hüftarthroskopie eine höhere Odds für eine Konversion zur Hüft-TEP, bei etwas niedrigeren funktionellen Scores. Das sollte in der Beratung berücksichtigt werden."
-   },
-   {
-    "id": "pm43184777",
-    "thema": "thromboseprophylaxe",
-    "schlagzeile": "Zeitpunkt der Thromboseprophylaxe bei Hüftfrakturen",
-    "kern": "Eine frühere Prophylaxe reduziert möglicherweise die tiefe Venenthrombose, das primäre Zufallseffektergebnis war jedoch nicht schlüssig. Der Zeitpunkt sollte individuell festgelegt werden.",
-    "say": "Zweitens: Bei Hüftfrakturoperationen gibt es begrenzte Evidenz mit geringer Sicherheit, dass eine frühere Thromboseprophylaxe möglicherweise die tiefe Venenthrombose reduziert. Das primäre Ergebnis war nicht schlüssig, der Zeitpunkt sollte individuell festgelegt werden."
-   },
-   {
-    "id": "pm42720263",
-    "thema": "",
-    "schlagzeile": "SGLT2-Inhibitoren: Knochendichte bei Diabetes und Osteoporose",
-    "kern": "Vorläufige Belege deuten auf moderate Verbesserungen der Knochendichte ohne Hinweis auf erhöhtes Frakturrisiko. Die Befunde müssen in größeren Studien bestätigt werden.",
-    "say": "Drittens: Bei Typ-2-Diabetes mit Osteoporose könnten SGLT2-Inhibitoren laut vorläufigen Belegen die Knochendichte moderat verbessern, ohne Hinweis auf ein erhöhtes Frakturrisiko. Das muss in größeren, längerfristigen Studien noch bestätigt werden."
-   },
-   {
-    "id": "pm42708792",
-    "thema": "",
-    "schlagzeile": "Perioperative Entzündungshemmer nach Endoprothetik",
-    "kern": "Perioperative Entzündungshemmer senkten kurzfristig Entzündungsmarker und Schmerzen. Wegen begrenzter und heterogener Daten sind keine Aussagen zu Wirkstoffklasse, Dosis oder Zeitpunkt möglich.",
-    "say": "Viertens: Perioperative Entzündungshemmer senkten nach Hüft- und Schulterendoprothetik kurzfristig Entzündungsmarker und Schmerzen. Wegen begrenzter und heterogener Daten lassen sich daraus aber keine Aussagen zu Wirkstoff, Dosis oder Zeitpunkt ableiten."
-   }
-  ]
+  "gruende": {
+   "zu lang": 2,
+   "Gegenprüfung: nicht belegt": 1,
+   "Einordnung verworfen": 1
+  },
+  "beispiele": [],
+  "zweiterVersuch": 1,
+  "nurFazit": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -2578,6 +2548,25 @@
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43218439",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Rückkehr-zum-Spiel-Rate und Zeit bis zur Rückkehr zum Spiel nach vorderer Kreuzbandrekonstruktion bei professionellen Fußballspielern: eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Cao et al., BMC Musculoskelet Disord 2026 · PMID 43218439",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass professionelle Fußballspieler nach einer Kreuzbandrekonstruktion eine hohe Rückkehrrate zum Sport von etwa 92 % zeigen. Die Rückkehrzeiten variierten je nach Definition der Rückkehr zum Sport und Behandlungsform, wobei die Rückkehr zu offiziellen Pflichtspielen und Begleiteingriffe mit längeren Erholungszeiten einhergingen. Die Ergebnisse liefern aktualisierte Richtwerte und können Klinikern bei der Planung individueller Rückkehrstrategien helfen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218439/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Return-to-play rate and time to return to play after anterior cruciate ligament reconstruction in professional football players: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43218412",
