@@ -1,18 +1,33 @@
 {
  "version": 1,
- "generated": "2026-12-23T10:11:20.135Z",
+ "generated": "2026-12-24T10:29:31.990Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-23T10:11:12.984Z",
+  "lauf": "2026-12-24T10:29:07.830Z",
   "ki": "Claude",
-  "versucht": 2,
-  "kurzOk": 0,
-  "irrelevant": 2,
+  "versucht": 3,
+  "kurzOk": 1,
+  "irrelevant": 1,
   "nachgeholt": 0,
-  "gruende": {},
-  "beispiele": []
+  "gruende": {
+   "zu lang": 1,
+   "Gegenprüfung: nicht belegt": 15,
+   "nichts eindeutig belegt – nur Titel": 1
+  },
+  "beispiele": [
+   {
+    "pmid": "43229123",
+    "nichtBelegt": [
+     "Die Autoren werteten 9 Studien mit 1886 Patienten aus, darunter randomisierte kontrollierte Studien und Kohortenstudien.",
+     "Eine sequenzielle antiresorptive Therapie senkte das Risiko rebound-assoziierter Wirbelkörperfrakturen im Vergleich zu Kontroll- oder verzögerter Behandlung signifikant (gepoolte RR = 0,50; 95%-KI: 0,34-0,75; I² = 20,2%).",
+     "Ein früher Beginn (≤ 3 Monate nach der letzten Denosumab-Gabe) zeigte einen Trend zu größerem Nutzen (RR = 0,32; 95%-KI: 0,18-0,57), während eine verzögerte Umstellung nicht mehr signifikant war (RR = 0,66; 95%-KI: 0,38-1,14)."
+    ]
+   }
+  ],
+  "zweiterVersuch": 2,
+  "aenderungOk": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -1647,6 +1662,25 @@
    "pruefung": 2
   },
   {
+   "id": "pm43229123",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-10",
+   "bereich": [
+    "ws",
+    "alter"
+   ],
+   "titel": "Die Wirkung einer sequenziellen antiresorptiven Therapie nach Absetzen von Denosumab auf das Frakturrisiko: eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Bao et al., BMC Musculoskelet Disord 2026 · PMID 43229123",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229123/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effect of sequential antiresorptive therapy after denosumab discontinuation on fracture risk: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43217645",
    "typ": "studie",
    "status": "RCT · Vopr Kurortol Fizioter Lech Fiz Kult",
@@ -2542,6 +2576,27 @@
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42744281",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ann Vasc Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "endo",
+    "alter"
+   ],
+   "titel": "Endovaskuläre versus hybride Revaskularisation bei aortoiliakaler Okklusionserkrankung TASC C/D: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Obara et al., Ann Vasc Surg 2027 · PMID 42744281",
+   "kurz": "Verglichen werden endovaskuläre (EVT) und hybride (HB) Revaskularisationsergebnisse bei Patienten mit aortoiliakaler Okklusionserkrankung (AIOD) TASC C/D hinsichtlich primärer und sekundärer Offenheit, chirurgischer Wundkomplikationen, Major-Amputation und Mortalität. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse. Die hybride Revaskularisation zeigte eine höhere primäre Offenheit (HR 0,48; 95%-KI 0,27-0,86; P = 0,01). Eine chirurgische Wundinfektion trat in der HB-Gruppe numerisch häufiger auf, ohne statistische Signifikanz (RR 6,36; 95%-KI 0,86-47,16; P = 0,07). Für die sekundäre Offenheit war der Unterschied zwischen EVT und HB nicht statistisch signifikant (HR 0,72; 95%-KI 0,31-1,69; P = 0,45).",
+   "praxis": "Bei Patienten mit TASC-II-C/D-aortoiliakaler Okklusionserkrankung zeigte die hybride Revaskularisation eine höhere primäre Offenheit. Sekundäre Offenheit, chirurgische Wundinfektion, Hämatom, Major-Amputation und Mortalität unterschieden sich zwischen HB- und EVT-Gruppe nicht statistisch signifikant.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42744281/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Endovascular Versus Hybrid Revascularization in TASC C/D Aortoiliac Occlusive Disease: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit spricht die höhere primäre Offenheit für die hybride Revaskularisation bei TASC-II-C/D-Befunden, während bei den übrigen Endpunkten kein statistisch signifikanter Unterschied gezeigt wurde."
   },
   {
    "id": "pm43218439",
