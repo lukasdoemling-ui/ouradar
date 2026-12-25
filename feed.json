@@ -1,36 +1,86 @@
 {
  "version": 1,
- "generated": "2026-12-24T10:29:31.990Z",
+ "generated": "2026-12-25T10:43:20.660Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-24T10:29:07.830Z",
+  "lauf": "2026-12-25T10:41:45.457Z",
   "ki": "Claude",
-  "versucht": 3,
-  "kurzOk": 1,
-  "irrelevant": 1,
+  "versucht": 9,
+  "kurzOk": 7,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "zu lang": 1,
-   "Gegenprüfung: nicht belegt": 15,
-   "nichts eindeutig belegt – nur Titel": 1
+   "Gegenprüfung: nicht belegt": 32,
+   "nichts eindeutig belegt – nur Titel": 2,
+   "zu lang": 6,
+   "Zahl nicht in der Quelle": 1,
+   "Einordnung verworfen": 1
   },
   "beispiele": [
    {
-    "pmid": "43229123",
+    "pmid": "43239868",
     "nichtBelegt": [
-     "Die Autoren werteten 9 Studien mit 1886 Patienten aus, darunter randomisierte kontrollierte Studien und Kohortenstudien.",
-     "Eine sequenzielle antiresorptive Therapie senkte das Risiko rebound-assoziierter Wirbelkörperfrakturen im Vergleich zu Kontroll- oder verzögerter Behandlung signifikant (gepoolte RR = 0,50; 95%-KI: 0,34-0,75; I² = 20,2%).",
-     "Ein früher Beginn (≤ 3 Monate nach der letzten Denosumab-Gabe) zeigte einen Trend zu größerem Nutzen (RR = 0,32; 95%-KI: 0,18-0,57), während eine verzögerte Umstellung nicht mehr signifikant war (RR = 0,66; 95%-KI: 0,38-1,14)."
+     "Untersucht wurde, wie genau patientenspezifische Pfannenimplantate (PSAI) bei komplexen Hüft-Totalendoprothesen-Revisionen die geplante Ausrichtung erreichen.",
+     "Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse; die Fallzahl laut Abstract beträgt 31 Studien (31 Kohorten) mit 882 Patienten und 888 Hüften.",
+     "CT-basierte Kohorten schienen die Rotationszentrum-Position nahezu anatomisch wiederherzustellen."
+    ]
+   },
+   {
+    "pmid": "43200426",
+    "nichtBelegt": [
+     "Signifikante Gruppenunterschiede zeigten sich bei der Druckschmerzschwelle (PPT) des Schussarms (p = 0,005, d = 0,78): Die Kontrollgruppe verschlechterte sich (mittlere Veränderung: -1,32 ± 1,94 kg/cm²), die Interventionsgruppe blieb stabil (0,52 ± 2,68 kg/cm²).",
+     "Auch die VAS beim Schießen unterschied sich signifikant (p = 0,029, d = 0,60).",
+     "Für Ruhe-VAS, Griffkraft und subjektive Wahrnehmungen gab es keine signifikanten Gruppenunterschiede (p > 0,05)."
     ]
    }
   ],
-  "zweiterVersuch": 2,
-  "aenderungOk": 1
+  "zweiterVersuch": 8,
+  "nurFazit": 4,
+  "aenderungOk": 6
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43239868",
+   "typ": "studie",
+   "status": "Meta-Analyse · JBJS Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "endo",
+    "trauma"
+   ],
+   "titel": "Geplante vs. erreichte Implantatpositionierungsgenauigkeit patientenspezifischer Pfannenkomponenten bei der Hüft-Totalendoprothesen-Revision: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Sheinberg et al., JBJS Rev 2026 · PMID 43239868",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239868/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Planned vs. Achieved Implant Positioning Accuracy of Patient-Specific Acetabular Components in Revision Total Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43238608",
+   "typ": "studie",
+   "status": "RCT · J Am Podiatr Med Assoc",
+   "datum": "2026-12",
+   "bereich": [
+    "fuss"
+   ],
+   "titel": "Behandlung des Hallux rigidus mit einem Polyvinylalkohol-Hydrogel-Implantat im Vergleich zur Cheilektomie: Eine randomisierte kontrollierte Studie",
+   "quelle": "Moyer et al., J Am Podiatr Med Assoc 2026 · PMID 43238608",
+   "kurz": "Die Studie vergleicht ein Polyvinylalkohol-Hydrogel-Implantat (PAH) mit der Cheilektomie bei Hallux rigidus. Randomisiert wurden 20 Patienten, die Nachbeobachtung betrug ein Jahr. Es gab keine statistisch signifikanten Unterschiede zwischen den beiden Gruppen bei patientenberichteten und klinischen Ergebnissen. Komplikationen traten in der Cheilektomie-Gruppe bei einem Patienten (10 %) und in der PAH-Gruppe bei keinem Patienten (0 %) auf.",
+   "praxis": "Sowohl das PAH-Implantat als auch die Cheilektomie sind laut den Autoren praktikable Behandlungsoptionen für Hallux rigidus Grad 2. Es wurden jedoch keine statistisch signifikanten Unterschiede zwischen den beiden Gruppen gefunden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43238608/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Treatment of Hallux Rigidus with Polyvinyl Alcohol Hydrogel Versus Cheilectomy: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Das PAH-Implantat ist laut dieser Arbeit eine mögliche Alternative zur Cheilektomie bei Hallux rigidus Grad 2, da beide Verfahren als praktikabel gelten."
+  },
   {
    "id": "pm43080062",
    "typ": "studie",
@@ -671,6 +721,26 @@
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42989838",
+   "typ": "studie",
+   "status": "RCT · Blood Coagul Fibrinolysis",
+   "datum": "2026-11",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Perioperative kombinierte intravenöse und intraartikuläre Tranexamsäure erhöht nach totalem Kniegelenkersatz in Hochlagen nicht das Risiko für venöse Thromboembolien: eine randomisierte kontrollierte Studie.",
+   "quelle": "He et al., Blood Coagul Fibrinolysis 2027 · PMID 42989838",
+   "kurz": "Es wurde untersucht, ob die kombinierte intravenöse und intraartikuläre Gabe von Tranexamsäure (TXA) das Risiko für venöse Thromboembolien bei Patienten nach totalem Kniegelenkersatz in großer Höhe (über 3500 m) erhöht. Es handelte sich um eine einzentrische, prospektive, randomisierte, doppelblinde Pilotstudie mit 50 einseitig operierten Patienten. Es trat in keiner der beiden Gruppen eine venöse Thromboembolie auf. Nicht-thrombotische Ultraschallbefunde zeigten sich in 9 von 25 (36 %) der Experimentalgruppe und 13 von 25 (52 %) der Kontrollgruppe, ohne signifikanten Gruppenunterschied (P = 0,254). Hb und Hct fielen in der Experimentalgruppe zu allen Zeitpunkten weniger stark ab (P < 0,05).",
+   "praxis": "Die Autoren schlussfolgern, dass die Zugabe von intraartikulärer TXA zur intravenösen TXA das kurzfristige VTE-Risiko in dieser Population nicht erhöhte. Die Ergebnisse seien vorläufig, und die Kombination aus TXA mit Rivaroxaban könnte in dieser Population gut verträglich sein.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42989838/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Perioperative combined intravenous and intra-articular tranexamic acid does not increase venous thromboembolism risk after total knee arthroplasty in plateau areas: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit deutet darauf hin, dass die kombinierte Gabe von TXA (intravenös und intraartikulär) zusammen mit Rivaroxaban bei Hochlagen-Patienten nach Knie-TEP kurzfristig gut verträglich sein könnte; dies muss in größeren Studien bestätigt werden."
   },
   {
    "id": "pm43070991",
@@ -1662,6 +1732,68 @@
    "pruefung": 2
   },
   {
+   "id": "pm43235415",
+   "typ": "studie",
+   "status": "RCT · Trials",
+   "datum": "2026-10",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Wirkung von Core-Stabilisierungsübungen auf Gleichgewicht und Lebensqualität bei Patienten nach Knieendoprothese im Gazastreifen, Palästina: eine randomisierte kontrollierte Studie",
+   "quelle": "Mousa et al., Trials 2026 · PMID 43235415",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass das Hinzufügen von Core-Stabilisierungsübungen zur konventionellen postoperativen Physiotherapie zusätzlichen Nutzen bringen kann, besonders für Gleichgewicht und Lebensqualität. Sie weisen jedoch selbst darauf hin, dass die Verbesserungen gegenüber dem frühen postoperativen Ausgangswert zum Teil auf die natürliche postoperative Erholung zurückzuführen sein können.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235415/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of core stabilization exercises on balance and quality of life among patients with total knee replacement in Gaza Strip, Palestine: a randomized controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Die Studie legt nahe, dass Core-Stabilisierungsübungen als Ergänzung zur konventionellen Knierehabilitation nach TKR vor allem Gleichgewicht und Lebensqualität verbessern können, wobei die Autoren die Aussagekraft wegen möglicher natürlicher Erholung einschränken.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43235378",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Health Serv Res",
+   "datum": "2026-10",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Auswirkungen digitaler Gesundheitsinterventionen bei Knieendoprothetik: systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Liao et al., BMC Health Serv Res 2026 · PMID 43235378",
+   "kurz": "Die Arbeit untersucht, wie digitale Gesundheitsinterventionen im Vergleich zu üblicher bzw. konventioneller Rehabilitation die postoperative Erholung nach Knieendoprothetik (TKA) beeinflussen. Eingeschlossen wurden randomisierte kontrollierte Studien mit insgesamt 3.811 Teilnehmern. Gepoolte Schätzungen sprachen statistisch signifikant zugunsten digitaler Interventionen beim WOMAC-Gesamtscore (SMD = -0,33; 95%-KI -0,59 bis -0,06) und bei der Knieflexion (SMD = 0,30; 95%-KI 0,12 bis 0,48), jeweils gestützt auf Evidenz niedriger Sicherheit. Für Schmerz, Knieextension und TUG-Leistung wurden keine statistisch signifikanten Unterschiede gefunden. Die Heterogenität zwischen den Studien war erheblich.",
+   "praxis": "Die statistisch signifikanten Befunde zum WOMAC-Gesamtscore und zur Knieflexion sind in ihrer klinischen Bedeutung unklar. Die Sicherheit der Evidenz reicht von sehr niedrig bis moderat. Angesichts der Heterogenität der Interventionen und der Vergleichsbehandlungen sollte digitale Rehabilitation als Ergänzung und nicht als Ersatz für die konventionelle Rehabilitation betrachtet werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235378/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of digital health interventions in total knee arthroplasty: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Digitale Rehabilitation kann laut dieser Arbeit eher als Ergänzung zur konventionellen Rehabilitation betrachtet werden, da die Belege für einen klinischen Nutzen nach Einschätzung der Autoren noch unsicher sind."
+  },
+  {
+   "id": "pm42962611",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Surg Res",
+   "datum": "2026-10",
+   "bereich": [
+    "trauma",
+    "infekt"
+   ],
+   "titel": "Negative-Druck-Wundtherapie bei Notfall-Laparotomie: Eine Meta-Analyse mit Trial Sequential Analysis",
+   "quelle": "Alharran et al., J Surg Res 2026 · PMID 42962611",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die prophylaktische NPWT bei Notfall-Laparotomie ein tendenziell günstiges, aber unsicheres SSI-Signal zeigt und mit geringeren Raten an Serom und Wunddehiszenz, aber nicht mit einer kürzeren Krankenhausverweildauer assoziiert ist. Die SSI-Schätzung sei wegen der erheblichen Heterogenität, der deutlichen Kleine-Studien-Effekte und des neutralen Ergebnisses der größten Studie vorsichtig zu interpretieren. Die Befunde sprechen nach Ansicht der Autoren für einen selektiven statt routinemäßigen Einsatz der NPWT.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42962611/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Negative Pressure Wound Therapy for Emergency Laparotomy: A Meta-Analysis With Trial Sequential Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43229123",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Musculoskelet Disord",
@@ -2576,6 +2708,50 @@
    "originaltitel": "Application of antibiotic-loaded bone cement in unicompartmental knee arthroplasty: inhibiting IL-6 levels and reducing postoperative infection rate.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43235356",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "trauma",
+    "ws",
+    "knie",
+    "schulter",
+    "fuss"
+   ],
+   "titel": "Zusammenhang zwischen aus tragbaren Trägheitssensoren abgeleiteten Trainingsbelastungsmaßen und muskuloskelettalen Verletzungen bei Sportlern: ein systematisches Review und eine Meta-Analyse",
+   "quelle": "Zhang et al., BMC Musculoskelet Disord 2026 · PMID 43235356",
+   "kurz": "Fazit der Autoren: Die Evidenz ist von sehr geringer Sicherheit und sollte als hypothesenerzeugend betrachtet werden. Es wurde ein möglicher positiver Zusammenhang zwischen erhöhten sensorbasierten Trainingsbelastungen und muskuloskelettalen Verletzungen beobachtet, die gepoolten Werte sollten jedoch weder als kausale Effektgrößen noch als Nachweis einer Vorhersagefähigkeit interpretiert werden. Da unterschiedliche Konstrukte in unterschiedlichen Populationen untersucht wurden, lässt sich keine Aussage über die Überlegenheit eines Konstrukts treffen. Die aktuelle Evidenz unterstützt die Festlegung verlässlicher Belastungsschwellen zur Verletzungsprävention nicht.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235356/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association between wearable inertial-sensor-derived training-load metrics and musculoskeletal injury in athletes: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt keine praxisrelevante Änderung; sie zeigt lediglich einen möglichen, aber sehr unsicheren Zusammenhang, der weitere Forschung erfordert, bevor belastbare Schwellenwerte für die Verletzungsprävention abgeleitet werden können.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43235150",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Single-Bundle- versus Double-Bundle-Rekonstruktion des vorderen Kreuzbandes: eine Metaanalyse",
+   "quelle": "Chen et al., BMC Musculoskelet Disord 2026 · PMID 43235150",
+   "kurz": "Fazit der Autoren: DB-VKB-Rekonstruktion kann statistisch Verbesserungen in bestimmten objektiven Stabilitätsparametern und langfristigen Lysholm-Scores bringen. Die aktuelle Evidenz zeigt jedoch für die meisten Patienten keine klinisch bedeutsame Überlegenheit gegenüber der SB-Rekonstruktion. Die SB-Rekonstruktion bleibt eine verlässliche Option zur Deckung kurzfristiger Behandlungsbedürfnisse. Die Wahl der Operationstechnik sollte daher individuell anhand von Alter, Aktivitätsanforderungen und Operateurerfahrung erfolgen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235150/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Single-bundle versus double-bundle reconstruction in anterior cruciate ligament: a meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt, dass die Wahl zwischen SB- und DB-Technik individuell getroffen werden sollte, da für die meisten Patienten kein klinisch bedeutsamer Unterschied belegt ist.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42744281",
@@ -4945,6 +5121,25 @@
    "pruefung": 2,
    "originaltitel": "Biologically enhanced anterior cruciate ligament reconstruction: Platelet-rich plasma or bone marrow aspirate concentrate does not lead to better clinical or radiological outcomes-A randomized controlled trial of 175 cases with 2 years of follow-up.",
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43200426",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-06",
+   "bereich": [
+    "ws",
+    "schulter"
+   ],
+   "titel": "Auswirkungen eines mobilen, multimodalen Übungsprogramms auf das Management der lateralen Epicondylalgie bei olympischen Sportschützen mit Pistole: eine randomisierte kontrollierte Studie",
+   "quelle": "Bartual-Ballester et al., J Bodyw Mov Ther 2026 · PMID 43200426",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200426/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of a mobile-based multimodal exercise program on managing lateral epicondylalgia in Olympic pistol shooters: a randomized controlled trial.",
+   "pruefung": 2
   },
   {
    "id": "pm42295164",
