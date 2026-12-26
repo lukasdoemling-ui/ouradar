@@ -1,44 +1,18 @@
 {
  "version": 1,
- "generated": "2026-12-25T10:43:20.660Z",
+ "generated": "2026-12-26T10:07:26.892Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-25T10:41:45.457Z",
+  "lauf": "2026-12-26T10:07:26.883Z",
   "ki": "Claude",
-  "versucht": 9,
-  "kurzOk": 7,
+  "versucht": 0,
+  "kurzOk": 0,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {
-   "Gegenprüfung: nicht belegt": 32,
-   "nichts eindeutig belegt – nur Titel": 2,
-   "zu lang": 6,
-   "Zahl nicht in der Quelle": 1,
-   "Einordnung verworfen": 1
-  },
-  "beispiele": [
-   {
-    "pmid": "43239868",
-    "nichtBelegt": [
-     "Untersucht wurde, wie genau patientenspezifische Pfannenimplantate (PSAI) bei komplexen Hüft-Totalendoprothesen-Revisionen die geplante Ausrichtung erreichen.",
-     "Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse; die Fallzahl laut Abstract beträgt 31 Studien (31 Kohorten) mit 882 Patienten und 888 Hüften.",
-     "CT-basierte Kohorten schienen die Rotationszentrum-Position nahezu anatomisch wiederherzustellen."
-    ]
-   },
-   {
-    "pmid": "43200426",
-    "nichtBelegt": [
-     "Signifikante Gruppenunterschiede zeigten sich bei der Druckschmerzschwelle (PPT) des Schussarms (p = 0,005, d = 0,78): Die Kontrollgruppe verschlechterte sich (mittlere Veränderung: -1,32 ± 1,94 kg/cm²), die Interventionsgruppe blieb stabil (0,52 ± 2,68 kg/cm²).",
-     "Auch die VAS beim Schießen unterschied sich signifikant (p = 0,029, d = 0,60).",
-     "Für Ruhe-VAS, Griffkraft und subjektive Wahrnehmungen gab es keine signifikanten Gruppenunterschiede (p > 0,05)."
-    ]
-   }
-  ],
-  "zweiterVersuch": 8,
-  "nurFazit": 4,
-  "aenderungOk": 6
+  "gruende": {},
+  "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
