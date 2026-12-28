@@ -1,15 +1,15 @@
 {
  "version": 1,
- "generated": "2026-12-27T10:23:52.517Z",
+ "generated": "2026-12-28T11:39:32.202Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-27T10:23:44.617Z",
+  "lauf": "2026-12-28T11:39:32.193Z",
   "ki": "Claude",
-  "versucht": 2,
+  "versucht": 0,
   "kurzOk": 0,
-  "irrelevant": 2,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {},
   "beispiele": []
