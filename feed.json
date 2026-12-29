@@ -1,21 +1,49 @@
 {
  "version": 1,
- "generated": "2026-12-28T11:39:32.202Z",
+ "generated": "2026-12-29T11:07:00.701Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-28T11:39:32.193Z",
+  "lauf": "2026-12-29T11:06:49.682Z",
   "ki": "Claude",
-  "versucht": 0,
-  "kurzOk": 0,
+  "versucht": 1,
+  "kurzOk": 1,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {},
-  "beispiele": []
+  "gruende": {
+   "Zahl nicht in der Quelle": 1,
+   "zu lang": 1,
+   "Gegenprüfung: nicht belegt": 4
+  },
+  "beispiele": [],
+  "zweiterVersuch": 1,
+  "nurFazit": 1,
+  "aenderungOk": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43248075",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Public Health",
+   "datum": "2026-12",
+   "bereich": [
+    "endo",
+    "knie"
+   ],
+   "titel": "Zusammenhang zwischen gerätegemessenen täglichen Schrittzahlen und patientenberichteten Ergebnissen nach totalem Hüft- und Knieersatz: systematischer Review und Meta-Analyse",
+   "quelle": "Li et al., Front Public Health 2026 · PMID 43248075",
+   "kurz": "Fazit der Autoren: Zu ausgewählten postoperativen Zeitpunkten zeigten tägliche Schrittzahlen eine kleine positive Assoziation mit gelenkspezifischen PROMs. Die Evidenz für Zusammenhänge zwischen Veränderungen der Schrittzahl und PROMs ist nicht eindeutig. Die Korrelationen belegen weder einen prädiktiven Wert noch die Austauschbarkeit von Schrittzahlen und PROMs.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43248075/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association between device-derived daily step counts and patient-reported outcomes after total hip and knee arthroplasty: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass Schrittzahlen und PROMs nach Gelenkersatz nur schwach zusammenhängen und nicht als Ersatz füreinander gelten können.",
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43239868",
    "typ": "studie",
