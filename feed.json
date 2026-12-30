@@ -1,28 +1,141 @@
 {
  "version": 1,
- "generated": "2026-12-29T11:07:00.701Z",
+ "generated": "2026-12-30T10:54:02.243Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-29T11:06:49.682Z",
+  "lauf": "2026-12-30T10:51:09.174Z",
   "ki": "Claude",
-  "versucht": 1,
-  "kurzOk": 1,
-  "irrelevant": 0,
+  "versucht": 19,
+  "kurzOk": 17,
+  "irrelevant": 1,
   "nachgeholt": 0,
   "gruende": {
-   "Zahl nicht in der Quelle": 1,
-   "zu lang": 1,
-   "Gegenprüfung: nicht belegt": 4
+   "Zahl nicht in der Quelle": 9,
+   "zu lang": 12,
+   "Gegenprüfung: nicht belegt": 80,
+   "nichts eindeutig belegt – nur Titel": 1,
+   "Einordnung verworfen": 4
   },
-  "beispiele": [],
-  "zweiterVersuch": 1,
-  "nurFazit": 1,
-  "aenderungOk": 1
+  "beispiele": [
+   {
+    "pmid": "42475480",
+    "nichtBelegt": [
+     "Die Autoren untersuchten, ob eine Totalendoprothese (THA) im Vergleich zur Hemiarthroplastik bei dislozierten Schenkelhalsfrakturen von Patienten ab 65 Jahren Vorteile bei Revisionsrisiko, Sterblichkeit, hüftbezogenen Komplikationen, funktionellen Ergebnissen (Harris Hip Score) und Operationszeit bzw.",
+     "Blutverlust bietet.",
+     "THA war jedoch mit einem höheren Luxationsrisiko verbunden (RR 0,57; 95%-KI 0,37 bis 0,89)."
+    ]
+   }
+  ],
+  "aenderungOk": 12,
+  "zweiterVersuch": 15,
+  "nurFazit": 10
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43252786",
+   "typ": "studie",
+   "status": "RCT · Acad Emerg Med",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma",
+    "schulter"
+   ],
+   "titel": "Wirkung eines ultraschallgesteuerten Hämatomblocks im Vergleich zu intravenösen Opioiden zur Schmerzreduktion bei Patienten mit Schlüsselbeinfraktur: eine randomisierte kontrollierte Studie",
+   "quelle": "R et al., Acad Emerg Med 2026 · PMID 43252786",
+   "kurz": "Verglichen wurde die schmerzlindernde Wirksamkeit eines ultraschallgesteuerten Hämatomblocks mit intravenöser Opioidgabe bei Patienten mit akuter Schlüsselbeinfraktur. Es handelte sich um eine pragmatische, offene, randomisierte kontrollierte Studie mit 60 erwachsenen Patienten. Nach 30 Minuten erreichten 96 % der Patienten in der Hämatomblock-Gruppe eine Schmerzreduktion von mindestens 50 % bei statischen und dynamischen Schmerzwerten, gegenüber 23 % bzw. 3 % in der Opioid-Gruppe (p < 0,001). Eine Notfallanalgesie war in der Opioid-Gruppe bei 43,3 % der Patienten nötig, in der Hämatomblock-Gruppe bei 3,3 % (p < 0,001). Opioidbedingte Nebenwirkungen traten in der Kontrollgruppe bei 40 % der Patienten auf, in der Hämatomblock-Gruppe wurden keine Nebenwirkungen oder eingriffsbedingten Komplikationen beobachtet.",
+   "praxis": "Die Autoren schreiben, der ultraschallgesteuerte Hämatomblock könne als opioidsparendes Verfahren mit rascher, optimaler Schmerzlinderung und minimalen Nebenwirkungen bei isolierter Schlüsselbeinfraktur in Betracht gezogen werden. Für die Abklärung seines Sicherheitsprofils und seine Einbindung in die routinemäßige multimodale Analgesie in der Notaufnahme seien jedoch große multizentrische Studien nötig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Der ultraschallgesteuerte Hämatomblock könnte laut dieser Studie als Alternative zu intravenösen Opioiden zur Schmerzlinderung bei Schlüsselbeinfraktur in der Notaufnahme in Betracht gezogen werden, wobei die Autoren größere Studien zur Absicherung fordern."
+  },
+  {
+   "id": "pm43253025",
+   "typ": "studie",
+   "status": "Meta-Analyse · Acta Orthop",
+   "datum": "2026-12",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Migrationsmuster zementierter Femurschäfte bei der Hüftendoprothetik: Systematische Übersichtsarbeit und Meta-Analyse klinischer Kohortenstudien mit radiostereometrischer Analyse",
+   "quelle": "Van der Water et al., Acta Orthop 2026 · PMID 43253025",
+   "kurz": "Die Autoren untersuchten in einer systematischen Übersichtsarbeit und Meta-Analyse radiostereometrische Analysestudien (RSA) zu zementierten Schäften bei primären Hüftendoprothesen. Ziel war es, Einsinkungs- (Subsidenz-) und Retroversionsmuster in Abhängigkeit von Implantat-, Patienten- und Studienmerkmalen zu bewerten. Eingeschlossen wurden 47 Studien mit 72 Kohorten und insgesamt 2.118 zementierten Schäften. Bei Composite-Beam-Schäften lag die gepoolte mittlere Subsidenz nach 2 Jahren bei 0,19 mm (95%-KI 0,12–0,26), die Retroversion bei 0,56° (KI 0,40–0,72). Bei Taper-Slip-Schäften lagen die entsprechenden Werte nach 2 Jahren bei 1,10 mm (KI 0,87–1,33) bzw. 1,15° (KI 0,81–1,48). Composite-Beam-Schäfte stabilisierten sich nach 1 Jahr, Taper-Slip-Schäfte zeigten keine Stabilisierung; bei Oberflächenersatz-Hüften (5 Studien) war die Migration nahezu vernachlässigbar.",
+   "praxis": "Taper-Slip-Schäfte wanderten am stärksten und migrierten weiter, Composite-Beam-Schäfte zeigten geringere Migration mit Stabilisierung nach 1 Jahr, und bei Oberflächenersatz-Hüften war die Migration vernachlässigbar.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253025/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Migration patterns of cemented femoral stems in hip replacement: a systematic review and meta-analysis of clinical radiostereometric analysis cohort studies.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse bestätigen, dass sich Composite-Beam- und Taper-Slip-Schäfte im Migrationsverhalten deutlich unterscheiden, wobei Taper-Slip-Schäfte nach diesen Daten im Verlauf weiter migrieren."
+  },
+  {
+   "id": "pm43251091",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Am Acad Orthop Surg Glob Res Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "endo"
+   ],
+   "titel": "Überleben und Komplikationen zementierter Kurzschaft-Femurprothesen bei primärer Hüfttotalendoprothese: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Luco Alduncin et al., J Am Acad Orthop Surg Glob Res Rev 2026 · PMID 43251091",
+   "kurz": "Die Arbeit untersucht Überleben, Funktionsergebnisse und Komplikationen zementierter Kurzschäfte bei primärer Hüft-TEP. Eingeschlossen wurden Längs- und Querschnittsstudien mit mindestens 2 Jahren Nachbeobachtung. Explorativ gepoolt lag der Anteil einer Implantatversagen bei 3,7 % (95 % KI 1,9 % bis 6 %) und der Anteil eines Schaftversagens bei 3 % (95 % KI 1 % bis 5 %). Luxationen, periprothetische Femurfrakturen und periprothetische Infektionen waren selten (1 %, 0 % bzw. 1 %). Harris Hip Score und Oxford Hip Score verbesserten sich postoperativ.",
+   "praxis": "Die vorliegende Evidenz deutet auf einen günstigen kurz- bis mittelfristigen Trend für zementierte Kurzschäfte bei ausgewählten Patienten hin. Wegen erheblicher Heterogenität, observationeller Studiendesigns, uneinheitlicher Outcome-Definitionen, variabler Nachbeobachtungsdauer und begrenzter Vergleichsdaten sind jedoch keine endgültigen Aussagen zur Gleichwertigkeit mit zementierten Standardschäften möglich. Die Ergebnisse sollten daher vorsichtig interpretiert werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43251091/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Survivorship and Complications of Cemented Short Femoral Stems in Primary Total Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt die Verwendung zementierter Kurzschäfte bei ausgewählten Patienten als kurz- bis mittelfristig vielversprechend, eine Gleichwertigkeit mit Standardschäften ist jedoch nicht belegt."
+  },
+  {
+   "id": "pm43251106",
+   "typ": "studie",
+   "status": "RCT · J Am Acad Orthop Surg Glob Res Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Einjahres-Behandlungsergebnisse eines chatbotgestützten häuslichen Rehabilitationsprogramms nach inverser Schulterendoprothese: Eine randomisierte kontrollierte Nachbeobachtungsstudie",
+   "quelle": "Navarro et al., J Am Acad Orthop Surg Glob Res Rev 2026 · PMID 43251106",
+   "kurz": "Es wird untersucht, ob ein chatbotgestütztes häusliches Rehabilitationsprogramm nach inverser Schulterendoprothese (RSA) ein Jahr nach der Operation bessere klinische Ergebnisse liefert als die übliche ambulante Rehabilitation. Es handelt sich um eine Nachbeobachtungsanalyse einer zuvor publizierten randomisierten kontrollierten Studie mit derselben Kohorte; die Fallzahl wird im Abstract nicht genannt. Nach einem Jahr zeigte die Interventionsgruppe größere Verbesserungen der Schulterbeweglichkeit: Flexion 125° vs. 110°, Extension 37° vs. 29°, Abduktion 79° vs. 72° und Adduktion 33° vs. 18°; die Außenrotation war ähnlich. Bei den funktionellen Ergebnissen lag die Interventionsgruppe vorne, mit deutlich niedrigeren QuickDASH-Werten und höheren Constant-Scores. Die Zufriedenheit war in beiden Gruppen hoch, in der Interventionsgruppe jedoch höher.",
+   "praxis": "Die Autoren schließen, dass ein Jahr nach RSA ein chatbotgestütztes häusliches Rehabilitationsprogramm im Vergleich zur Standardrehabilitation bessere funktionelle Ergebnisse, eine verbesserte Schulterbeweglichkeit und eine höhere Lebensqualität zeigte. Sie sehen darin einen anhaltenden klinischen Nutzen und eine wertvolle Ergänzung zur standardmäßigen postoperativen Versorgung.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43251106/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "One-Year Clinical Outcomes of a Chatbot-Assisted Home Rehabilitation Program After Reverse Shoulder Arthroplasty: A Randomized Controlled Follow-up Study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43252900",
+   "typ": "studie",
+   "status": "Meta-Analyse · JBJS Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "endo",
+    "infekt",
+    "alter"
+   ],
+   "titel": "Verändert eine entzündliche Arthritis die diagnostische Genauigkeit von Tests auf periprothetische Gelenkinfektion? Eine systematische Übersichtsarbeit und vergleichende diagnostische Metaanalyse",
+   "quelle": "Salman et al., JBJS Rev 2026 · PMID 43252900",
+   "kurz": "Fazit der Autoren: Die Spezifität der üblichen PJI-Schwellenwerte ist bei entzündlicher Arthritis niedriger, innerhalb der Studien konsistent, während die Sensitivität erhalten zu sein scheint, wodurch falsch-positive Infektionsklassifikationen zunehmen. Erkrankungsspezifische Schwellenwerte für entzündliche Arthritis oder spezifischere ergänzende Tests bleiben eine Hypothese, die prospektiv validiert werden muss.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43252900/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Does Inflammatory Arthritis Modify the Diagnostic Accuracy of Periprosthetic Joint Infection Tests?: A Systematic Review and Comparative Diagnostic Meta-Analysis.",
+   "pruefung": 2,
+   "aenderung": "Bei Patienten mit entzündlicher Arthritis sollten die üblichen PJI-Schwellenwerte mit Vorsicht interpretiert werden, da falsch-positive Infektionsbefunde häufiger auftreten können; die Befunde bedürfen jedoch einer prospektiven Bestätigung.",
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43248075",
    "typ": "studie",
@@ -723,6 +836,86 @@
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43059479",
+   "typ": "studie",
+   "status": "Meta-Analyse · Aliment Pharmacol Ther",
+   "datum": "2026-11",
+   "bereich": [
+    "alter",
+    "ws"
+   ],
+   "titel": "Metaanalyse: Frakturrisiko im Krankheitsverlauf der Zöliakie",
+   "quelle": "Mosterd et al., Aliment Pharmacol Ther 2027 · PMID 43059479",
+   "kurz": "Die Studie quantifiziert das Frakturrisiko bei Erwachsenen mit Zöliakie und untersucht Unterschiede nach Frakturtyp, Zeitpunkt relativ zur Diagnose, unerkannter Erkrankung, Geschlecht und Alter. Es handelt sich um eine Metaanalyse von Beobachtungsstudien mit Erwachsenen mit und ohne Zöliakie. Zöliakie war mit einem erhöhten Risiko für inzidente Frakturen insgesamt (HR 1,51; 95%-KI 1,08-2,12), inzidente große osteoporotische Frakturen (HR 1,37; 95%-KI 1,26-1,50), inzidente Hüftfrakturen (HR 1,96; 95%-KI 1,27-3,04) und prävalente Handgelenksfrakturen (OR 2,04; 95%-KI 1,05-3,91) assoziiert. Das erhöhte Risiko für prävalente große osteoporotische Frakturen war ebenfalls erhöht, aber unpräzise (OR 2,35; 95%-KI 1,01-5,45).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43059479/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Meta-Analysis: Fracture Risk Across the Disease Course of Coeliac Disease.",
+   "pruefung": 2,
+   "aenderung": "Die Ergebnisse legen nahe, dass bei Menschen mit Zöliakie die Knochengesundheit eher individuell anhand des Frakturrisikos als pauschal beurteilt werden sollte."
+  },
+  {
+   "id": "pm43050964",
+   "typ": "studie",
+   "status": "RCT · J Craniomaxillofac Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Bewertung der Genauigkeit der Reposition und Fixation von Jochbein-Oberkiefer-Komplexfrakturen mit einem vollständig digitalen Workflow im Vergleich zum konventionellen Vorgehen: eine randomisierte klinische Studie.",
+   "quelle": "Fayek et al., J Craniomaxillofac Surg 2027 · PMID 43050964",
+   "kurz": "Fazit der Autoren: Auf Grundlage der statistischen und klinischen Befunde halten die Autoren einen vollständig digitalen Workflow für einen wertvollen Ansatz zur Behandlung von Jochbein-Oberkiefer-Komplexfrakturen, der ästhetische und funktionelle Rehabilitation optimiert.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43050964/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Evaluation of the accuracy of zygomaticomaxillary complex fracture reduction and fixation using a fully digital workflow versus conventional protocol: a randomized clinical trial.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit kann ein vollständig digitaler Workflow mit individuellen Bohrschablonen und patientenspezifischen Platten bei Jochbeinfrakturen eine genauere Reposition ermöglichen; die Aussagekraft ist auf diese kleine Studie mit 28 Patienten begrenzt.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43044345",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Craniomaxillofac Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "trauma"
+   ],
+   "titel": "Ungeplante Re-Operation nach Gesichtsschädelfrakturen: gepoolte Anteile, Ursachen und assoziierte Faktoren – Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Vaira et al., J Craniomaxillofac Surg 2027 · PMID 43044345",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass der gepoolte Anteil von ungeplanter Re-Operation über die heterogenen Nachbeobachtungszeiten hinweg etwa 4,7 % beträgt. Wegen des breiten Prognoseintervalls und der erheblichen Unterschiede in Nachbeobachtungsdauer, Ergebnisdefinition, Frakturschwere und Behandlungssetting ist diese Schätzung jedoch nicht direkt auf einzelne Patienten oder Institutionen übertragbar. Bevor klinisch interpretierbare zeitfixierte Benchmarks festgelegt werden können, sind standardisierte patienten- und zeitspezifische Ergebnisberichte erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044345/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Unplanned reoperation after facial fracture surgery: Pooled proportions, causes, and associated Factors-A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit kann der Anteil von rund 4,7 % als grobe, mit großer Unsicherheit behaftete Orientierung für ungeplante Re-Operationen nach Gesichtsfrakturversorgung dienen, eine verlässliche Benchmark für einzelne Patienten oder Institutionen ist daraus aber noch nicht ableitbar.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43043068",
+   "typ": "studie",
+   "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
+   "datum": "2026-11",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Zeitpunkt der Gabe von thrombozytenreichem Plasma (PRP) bei der arthroskopischen Rotatorenmanschetten-Reparatur: Systematische Übersichtsarbeit und Metaanalyse randomisiert kontrollierter Studien",
+   "quelle": "Tareen et al., Knee Surg Sports Traumatol Arthrosc 2027 · PMID 43043068",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die intraoperative PRP-Gabe bei der arthroskopischen Rotatorenmanschetten-Reparatur mit einer statistisch signifikanten Reduktion von Re-Rupturen verbunden ist. Die wenigen Studien mit rein postoperativer PRP-Gabe zeigen keinen vergleichbaren Nutzen, sodass sich nicht endgültig festlegen lässt, dass die Wirksamkeit vom Zeitpunkt abhängt. Die Autoren deuten einen möglichen zeitabhängigen strukturellen Effekt an, betonen jedoch, dass sich strukturelle Verbesserungen nicht konsistent in bessere funktionelle Ergebnisse übersetzten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43043068/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Timing of platelet-rich plasma administration in arthroscopic rotator cuff repair: A systematic review and meta-analysis of randomised controlled trials.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt eine intraoperative PRP-Gabe als möglichen Zusatz zur Verbesserung der strukturellen Sehnenheilung, wobei die Autoren die begrenzte Datenlage zur postoperativen Gabe und die fehlende konsistente funktionelle Verbesserung ausdrücklich einschränken.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42989838",
@@ -3852,6 +4045,47 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42660696",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Sci",
+   "datum": "2026-08",
+   "bereich": [
+    "trauma",
+    "schulter"
+   ],
+   "titel": "Verriegelungsplatten- versus Marknagelosteosynthese bei dislozierten proximalen Humerusfrakturen: Eine Metaanalyse randomisierter kontrollierter Studien.",
+   "quelle": "Chang et al., J Orthop Sci 2027 · PMID 42660696",
+   "kurz": "Verglichen werden Verriegelungsplatten und Marknägel bei der offenen Reposition und internen Fixation proximaler Humerusfrakturen, mit Fokus auf den Frakturtyp. Die Autoren führten eine Metaanalyse randomisierter kontrollierter Studien durch. Es wurden 6 randomisierte kontrollierte Studien mit 421 Patienten eingeschlossen. Die Nagelosteosynthese zeigte in der Nachbeobachtungs-Untergruppenanalyse tendenziell eine schnellere Erholung der Schulterfunktion. Bei den Komplikationen insgesamt gab es keinen Unterschied; die Nagelgruppe hatte bei 2-Fragment-Frakturen und bei gemischt berichteten Frakturen ein geringeres Risiko für Protrusion/Cut-out.",
+   "praxis": "Zwischen den Verfahren wurden keine signifikanten Unterschiede in der Behandlungswirksamkeit beobachtet. Die Nagelosteosynthese wies jedoch ein geringeres Risiko für Protrusion/Cut-out auf als die Plattenosteosynthese.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42660696/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Locking plate fixation versus intramedullary nailing fixation in displaced proximal humerus fractures: A meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42586917",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Sci",
+   "datum": "2026-08",
+   "bereich": [
+    "endo",
+    "knie",
+    "alter"
+   ],
+   "titel": "Wirksamkeit von Paracetamol zur Schmerzbehandlung nach totalem Gelenkersatz: systematische Übersicht und Netzwerk-Metaanalyse",
+   "quelle": "Liao et al., J Orthop Sci 2027 · PMID 42586917",
+   "kurz": "Fazit der Autoren: Paracetamol-basierte Regime können nach totalem Gelenkersatz einen moderaten postoperativen analgetischen und opioidsparenden Nutzen bieten, besonders bei ausgewählten mehrfach intravenösen Protokollen. Allerdings war kein einzelnes Regime über alle Endpunkte und Zeitpunkte hinweg konsistent überlegen, und die SUCRA-Rangfolgen sind zusammen mit den Effektschätzungen und der klinischen Umsetzbarkeit zu interpretieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42586917/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of acetaminophen for pain management following total joint arthroplasty: Systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42627620",
    "typ": "studie",
    "status": "Meta-Analyse · Infection",
@@ -4510,6 +4744,87 @@
    "pruefung": 2
   },
   {
+   "id": "pm42532332",
+   "typ": "studie",
+   "status": "RCT · J Foot Ankle Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "trauma",
+    "fuss"
+   ],
+   "titel": "Erweiterte Reparatur des vorderen unteren tibiofibularen Ligaments und ihre kurzfristigen postoperativen Effekte auf die dreidimensionalen Syndesmosevolumina: Eine randomisierte klinische Pilotstudie.",
+   "quelle": "Suttmiller et al., J Foot Ankle Surg 2027 · PMID 42532332",
+   "kurz": "Fazit der Autoren: Beide Techniken führten zu ähnlichen unmittelbaren und kurzfristigen klinischen Ergebnissen. Künftige Studien mit größeren Stichproben sowie Untersuchungen zum möglichen Einfluss dieser Techniken bei verschiedenen Frakturklassifikationen werden als notwendig erachtet.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42532332/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Augmented anterior inferior tibiofibular ligament repair and its short-term postoperative effects on 3D syndesmotic volumes: A randomized clinical pilot study.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser kleinen Pilotstudie unterscheiden sich TightRope allein und TightRope mit Augmentation kurzfristig nicht in den klinischen Ergebnissen; ob die Augmentation langfristig oder bei bestimmten Frakturtypen einen Vorteil bringt, bleibt laut den Autoren offen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42475480",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Orthop Relat Res",
+   "datum": "2026-07",
+   "bereich": [
+    "trauma",
+    "alter",
+    "endo"
+   ],
+   "titel": "Bietet die Totalendoprothese (THA) klinisch bedeutsame Vorteile gegenüber der Hemiarthroplastik bei Schenkelhalsfraktur bei Patienten ab 65 Jahren? Eine systematische Übersicht und Metaanalyse.",
+   "quelle": "Cao et al., Clin Orthop Relat Res 2027 · PMID 42475480",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42475480/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Does THA Offer Clinically Important Benefits Over Hemiarthroplasty for Femoral Neck Fracture in Patients Age 65 Years or Older? A Systematic Review and Meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42526741",
+   "typ": "studie",
+   "status": "RCT · J Foot Ankle Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "fuss"
+   ],
+   "titel": "Langwirksame narkotische multimodale Anästhesie versus Standardanästhesie bei Hallux-valgus-Patienten mit perkutaner distaler Metatarsale-Osteotomie: Eine multizentrische randomisierte kontrollierte Studie",
+   "quelle": "Karimi et al., J Foot Ankle Surg 2027 · PMID 42526741",
+   "kurz": "Fazit der Autoren: Die multimodale Analgesie mit langwirksamen Opioiden bei minimalinvasiver Chirurgie war mit einem geringeren Verbrauch kurzwirksamer Opioide verbunden, aber mit einem höheren Gesamtverbrauch an MME im Vergleich zum Standardprotokoll.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42526741/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Long-acting narcotic multimodal anesthesia versus standard of care anesthesia for hallux valgus patients undergoing a percutaneous distal metatarsal osteotomy: A multi-center randomized controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit sinkt der Verbrauch kurzwirksamer Opioide, der Gesamtverbrauch an MME steigt jedoch.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42486293",
+   "typ": "studie",
+   "status": "RCT · J Foot Ankle Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "fuss",
+    "trauma"
+   ],
+   "titel": "Vergleichende Effekte von thrombozytenreichem Plasma, Übungstherapie und myofaszialer manueller Therapie der oberflächlichen Rückenlinie auf Gleichgewicht, Haltung und Funktion bei chronischer Sprunggelenksinstabilität: Eine randomisierte kontrollierte Studie mit drei Armen.",
+   "quelle": "Çakıcı et al., J Foot Ankle Surg 2027 · PMID 42486293",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass PRP zwar starke schmerzlindernde Effekte hat, die Kombination mit Übung oder faszienbasierter manueller Therapie jedoch breitere Verbesserungen bei Haltung, Propriozeption und Funktion bringt und damit multimodale Rehabilitation bei chronischer Sprunggelenksinstabilität unterstützt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42486293/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effects of platelet-rich plasma, exercise therapy, and myofascial superficial back line manual therapy on balance, posture,and function in chronic ankle instability: A three arm randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42424434",
    "typ": "studie",
    "status": "RCT · J Bone Joint Surg Am",
@@ -5122,6 +5437,47 @@
    "quelleTyp": "pubmed",
    "pruefung": 2,
    "originaltitel": "Biologically enhanced anterior cruciate ligament reconstruction: Platelet-rich plasma or bone marrow aspirate concentrate does not lead to better clinical or radiological outcomes-A randomized controlled trial of 175 cases with 2 years of follow-up.",
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42299798",
+   "typ": "studie",
+   "status": "Meta-Analyse · Knee Surg Sports Traumatol Arthrosc",
+   "datum": "2026-06",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Unikondyläre Knieendoprothetik ist bei demselben Patienten mit größerer Patientenpräferenz, aber höheren Revisionsraten verbunden als eine Totalendoprothese: Systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Elsheikh et al., Knee Surg Sports Traumatol Arthrosc 2027 · PMID 42299798",
+   "kurz": "Fazit der Autoren: Bei Patienten mit kontralateraler TEP bietet die UKA einen größeren Bewegungsumfang, vergleichbare Gelenkvergessenheit und eine höhere Patientenpräferenz, birgt aber ein höheres Revisionsrisiko. Die UKA sollte bei dieser Patientengruppe nicht automatisch ausgeschlossen werden, sofern die Patienten sorgfältig ausgewählt und über die Risiken aufgeklärt werden. Prospektive Studien sind nötig, um die Patientenauswahl zu steuern und die Ergebnisse bei hybrider bilateraler Knieendoprothetik zu optimieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42299798/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Unicompartmental knee arthroplasty is associated with greater patient preference but higher revision rates than total knee arthroplasty in the same patient: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die UKA sollte bei Patienten mit kontralateraler TEP nicht grundsätzlich ausgeschlossen werden, sofern sorgfältig ausgewählt und über das erhöhte Revisionsrisiko aufgeklärt wird.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42290642",
+   "typ": "studie",
+   "status": "RCT · Knee Surg Sports Traumatol Arthrosc",
+   "datum": "2026-06",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Kein klinischer und funktioneller Vorteil nach medial kongruenter im Vergleich zu ultrakongruenter Knie-Totalendoprothese nach 1 Jahr: Eine prospektive randomisierte kontrollierte Studie.",
+   "quelle": "Schrednitzki et al., Knee Surg Sports Traumatol Arthrosc 2027 · PMID 42290642",
+   "kurz": "Verglichen wurden die klinischen Ergebnisse von medial kongruenten (MC) und ultrakongruenten (UC) Gleitflächeneinsätzen bei Knie-Totalendoprothesen. Die Studie war eine prospektive randomisierte kontrollierte Studie mit 80 Patienten mit fortgeschrittener Varusgonarthrose. Beide Gruppen verbesserten sich im Knee Society Score signifikant (MC: 87,6 ± 24,9 auf 172,2 ± 20,3; UC: 94,2 ± 20,6 auf 174,0 ± 23,7; p < 0,001). Zwischen den Gruppen gab es zu keinem Zeitpunkt signifikante Unterschiede bei Bewegungsumfang und Patient-Reported Outcomes. Die Zufriedenheitsrate lag bei 94,7 % (MC) und 92,1 % (UC), ohne signifikanten Unterschied (p = 0,994).",
+   "praxis": "Beide Einsatztypen lieferten 1 Jahr nach der Operation sehr gute klinische und funktionelle Ergebnisse mit hoher Patientenzufriedenheit und ohne statistisch signifikante Unterschiede zwischen den Designs. MC- oder UC-Designs können daher nach Präferenz des Chirurgen gewählt werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42290642/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "No clinical and functional benefit after medial congruent compared to ultra congruent total knee arthroplasty at 1 year: A prospective randomized controlled study.",
+   "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
@@ -6424,6 +6780,27 @@
    "quelleTyp": "pubmed",
    "pruefung": 2,
    "originaltitel": "All-inside ACL Reconstruction Offers No Advantage in Clinical Outcomes, Graft Healing, or Tunnel Widening Compared With the Complete Tibial Tunnel Technique: A Prospective Randomized Trial."
+  },
+  {
+   "id": "pm41324440",
+   "typ": "studie",
+   "status": "RCT · Knee Surg Sports Traumatol Arthrosc",
+   "datum": "2025-12",
+   "bereich": [
+    "knie",
+    "trauma"
+   ],
+   "titel": "Raumzeitliche Dynamik von Hirnnetzwerken während der Propriozeptionsrehabilitation nach vorderer Kreuzbandrekonstruktion: Eine randomisierte Studie",
+   "quelle": "Zhuang et al., Knee Surg Sports Traumatol Arthrosc 2027 · PMID 41324440",
+   "kurz": "Fazit der Autoren: Die Verbesserung der Propriozeption nach ACLR hängt eng mit der Optimierung der raumzeitlichen Dynamik der Hirnnetzwerke zusammen, was sich in größerer Flexibilität und Stabilität von Bewegungsplanung und Gleichgewichtskontrolle sowie in besserer kognitiver und visueller Verarbeitung widerspiegelt. Klinische Rehabilitationsstrategien könnten davon profitieren, visuell-kognitive Doppelaufgabenübungen zu verstärken.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41324440/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Spatiotemporal dynamics of brain function network during proprioception rehabilitation after anterior cruciate ligament reconstruction: A randomized trial.",
+   "pruefung": 2,
+   "aenderung": "Die Autoren legen nahe, visuell-kognitive Doppelaufgabenübungen in die klinische Rehabilitation nach ACLR einzubeziehen; dies ist laut Abstract eine Schlussfolgerung und noch nicht durch Praxisdaten belegt.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm41414717",
