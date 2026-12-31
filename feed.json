@@ -1,39 +1,47 @@
 {
  "version": 1,
- "generated": "2026-12-30T10:54:02.243Z",
+ "generated": "2026-12-31T11:04:05.383Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-30T10:51:09.174Z",
+  "lauf": "2026-12-31T11:03:48.822Z",
   "ki": "Claude",
-  "versucht": 19,
-  "kurzOk": 17,
-  "irrelevant": 1,
+  "versucht": 2,
+  "kurzOk": 2,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Zahl nicht in der Quelle": 9,
-   "zu lang": 12,
-   "Gegenprüfung: nicht belegt": 80,
-   "nichts eindeutig belegt – nur Titel": 1,
-   "Einordnung verworfen": 4
+   "Gegenprüfung: nicht belegt": 8,
+   "Einordnung verworfen": 1
   },
-  "beispiele": [
-   {
-    "pmid": "42475480",
-    "nichtBelegt": [
-     "Die Autoren untersuchten, ob eine Totalendoprothese (THA) im Vergleich zur Hemiarthroplastik bei dislozierten Schenkelhalsfrakturen von Patienten ab 65 Jahren Vorteile bei Revisionsrisiko, Sterblichkeit, hüftbezogenen Komplikationen, funktionellen Ergebnissen (Harris Hip Score) und Operationszeit bzw.",
-     "Blutverlust bietet.",
-     "THA war jedoch mit einem höheren Luxationsrisiko verbunden (RR 0,57; 95%-KI 0,37 bis 0,89)."
-    ]
-   }
-  ],
-  "aenderungOk": 12,
-  "zweiterVersuch": 15,
-  "nurFazit": 10
+  "beispiele": [],
+  "zweiterVersuch": 2,
+  "nurFazit": 2,
+  "aenderungOk": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43127134",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arthroscopy",
+   "datum": "2026-12",
+   "bereich": [
+    "trauma",
+    "schulter"
+   ],
+   "titel": "Arthroskopische Unterstützung bei der operativen Behandlung distaler Radiusfrakturen führt nicht zu überlegenen radiologischen und funktionellen Ergebnissen: Systematische Übersichtsarbeit und Metaanalyse randomisiert kontrollierter Studien",
+   "quelle": "Seok et al., Arthroscopy 2027 · PMID 43127134",
+   "kurz": "Fazit der Autoren: Die arthroskopisch unterstützte Operation distaler Radiusfrakturen führt laut den Autoren nicht zu signifikant verbesserten radiologischen Ergebnissen, Funktionsscores, Griffkraft und Komplikationen, obwohl die Bewegungsausmaße (radiale und ulnare Abduktion) bei den arthroskopisch unterstützten Fällen besser waren. Angesichts der verlängerten Operationszeit ist der Nutzen der assistierten Arthroskopie bei der operativen Behandlung distaler Radiusfrakturen mit Gelenkbeteiligung nach Ansicht der Autoren nicht gerechtfertigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127134/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Arthroscopic Assistance in the Surgical Management of Distal Radius Fractures Does Not Result in Superior Radiological and Functional Outcomes: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43252786",
    "typ": "studie",
@@ -836,6 +844,26 @@
    "originaltitel": "Anti-inflammatory agents after hip and shoulder arthroplasty: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43104686",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arthroscopy",
+   "datum": "2026-11",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Aktuelle Techniken der Meniskuszentralisierung reduzieren die mediale Meniskusextrusion nach Reparatur der hinteren Wurzel des medialen Meniskus nicht zuverlässig: Systematische Übersichtsarbeit und Metaanalyse vergleichender Studien",
+   "quelle": "Moews et al., Arthroscopy 2027 · PMID 43104686",
+   "kurz": "Fazit der Autoren: Die verfügbaren vergleichenden Studien zeigen keine konsistente Reduktion der postoperativen Meniskusextrusion durch Zusatz einer Zentralisierung zur Reparatur des hinteren Wurzelrisses des medialen Meniskus. Die aktuelle Evidenz ist jedoch begrenzt und heterogen, mit Unterschieden bei Operationstechniken, Indikationen, Zeitpunkt der postoperativen MRT-Untersuchung und Ergebnisdefinitionen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104686/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Current Meniscal Centralization Techniques Do Not Reliably Reduce Meniscal Extrusion After Medial Meniscus Posterior Root Repair: A Systematic Review and Meta-analysis of Comparative Studies.",
+   "pruefung": 2,
+   "aenderung": "Nach dieser Arbeit ist die Zentralisierung zusätzlich zur Wurzelreparatur zur Reduktion der Meniskusextrusion nicht belegt; die Datenlage ist jedoch begrenzt und heterogen.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43059479",
