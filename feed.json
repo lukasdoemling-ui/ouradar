@@ -1,27 +1,127 @@
 {
  "version": 1,
- "generated": "2026-12-31T11:04:05.383Z",
+ "generated": "2027-01-01T11:13:32.619Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-31T11:03:48.822Z",
+  "lauf": "2027-01-01T11:12:23.879Z",
   "ki": "Claude",
-  "versucht": 2,
-  "kurzOk": 2,
-  "irrelevant": 0,
+  "versucht": 7,
+  "kurzOk": 6,
+  "irrelevant": 1,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 8,
-   "Einordnung verworfen": 1
+   "Gegenprüfung: nicht belegt": 22,
+   "Einordnung verworfen": 1,
+   "zu lang": 2
   },
   "beispiele": [],
-  "zweiterVersuch": 2,
-  "nurFazit": 2,
-  "aenderungOk": 1
+  "zweiterVersuch": 6,
+  "aenderungOk": 3,
+  "nurFazit": 2
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43263186",
+   "typ": "studie",
+   "status": "RCT · Bone Joint J",
+   "datum": "2027-01",
+   "bereich": [
+    "knie",
+    "endo"
+   ],
+   "titel": "Ist die roboterarmgestützte Knieendoprothetik kosteneffektiv? Evidenz aus der RACER-Knee-Studie",
+   "quelle": "Frempong et al., Bone Joint J 2027 · PMID 43263186",
+   "kurz": "Untersucht wird die Kosteneffektivität der roboterarmgestützten totalen Knieendoprothetik (TKA) im Vergleich zur konventionellen TKA bei Patienten mit Kniearthrose im britischen NHS. Die Auswertung erfolgte innerhalb der RACER-Knee-Studie, einer multizentrischen randomisierten kontrollierten Studie, über 12 Monate. Die roboterarmgestützte TKA war mit mittleren Mehrkosten von £958 (95%-KI 542 bis 1.357) verbunden. Der Unterschied bei den QALYs betrug -0,004 (95%-KI -0,037 bis 0,030), es gab also keinen Vorteil. Die Wahrscheinlichkeit der Kosteneffektivität lag bei einer Schwelle von £30.000 pro QALY bei 0,042; die Sensitivitätsanalysen stützten diese Befunde.",
+   "praxis": "Die Autoren sehen robuste Belege dafür, dass die roboterarmgestützte TKA in den ersten 12 Monaten postoperativ die Kosten erhöht, ohne die QALYs zu verbessern. Sie halten es bei den aktuellen NHS-Preisen für unwahrscheinlich, dass sie kosteneffektiv ist. Mögliche Veränderungen langfristiger Risiken, etwa der Revisionsrate oder des Implantatüberlebens, werden durch diese Befunde nicht erfasst.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263186/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Is robotic arm-assisted knee arthroplasty cost-effective? : evidence from the RACER-Knee trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit spricht bei den aktuellen NHS-Preisen gegen eine Kosteneffektivität der roboterarmgestützten TKA über 12 Monate, langfristige Risiken bleiben jedoch unberücksichtigt."
+  },
+  {
+   "id": "pm43263953",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Sports Phys Ther",
+   "datum": "2027-01",
+   "bereich": [
+    "knie",
+    "trauma"
+   ],
+   "titel": "Veränderungen der Adipositas nach vorderer Kreuzbandruptur: Eine systematische Übersichtsarbeit mit longitudinaler Metaanalyse",
+   "quelle": "Cooper et al., J Orthop Sports Phys Ther 2027 · PMID 43263953",
+   "kurz": "Untersucht wurden Veränderungen der Adipositas nach einer vorderen Kreuzbandruptur (ACL-Ruptur) in einer systematischen Übersichtsarbeit mit Metaanalyse von Längsschnittstudien mit mindestens 6 Monaten Nachbeobachtung. Eingeschlossen wurden 52 Studien mit 6567 Teilnehmenden aus 42 Kohorten. Bei Erwachsenen zeigte sich nach einer ACL-Ruptur ein linearer Anstieg von BMI bzw. Körpermasse um 6,5 % (95%-Konfidenzintervall 3,0 bis 10,1) über 10 Jahre. Eine Veränderung der Rate in einem der untersuchten Zeitfenster nach der Verletzung war nicht erkennbar. In drei Studien zur Körperfettmasse bzw. zum Körperfettanteil zeigte sich von 0 bis 6 Monaten keine Veränderung. Bei Kindern und Jugendlichen wurden die Daten narrativ zusammengefasst und zeigten im Wesentlichen Zuwächse, die dem typischen Wachstum entsprechen.",
+   "praxis": "Der BMI bzw. die Körpermasse nimmt nach einer ACL-Ruptur linear über die Zeit zu. Die Zunahmen ähnelten altersbezogenen bevölkerungsbasierten Daten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263953/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Adiposity Changes Following Anterior Cruciate Ligament Rupture: A Systematic Review With Longitudinal Meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43263951",
+   "typ": "studie",
+   "status": "RCT · J Orthop Sports Phys Ther",
+   "datum": "2027-01",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "Wirksamkeit von hochintensiver neuromuskulärer Elektrostimulation und exzentrischem Training auf die Quadrizepskraft nach vorderer Kreuzbandrekonstruktion: Ergebnisse der MiACLR-Studie",
+   "quelle": "Tayfur et al., J Orthop Sports Phys Ther 2027 · PMID 43263951",
+   "kurz": "Verglichen wurden hochintensive und niedrigintensive Anwendungen einer kombinierten neuromuskulären Elektrostimulation (NMES) und eines exzentrischen Trainings nach vorderer Kreuzbandrekonstruktion (ACLR) hinsichtlich der isokinetischen Quadrizepskraft-Symmetrie. Es handelte sich um eine randomisierte, doppelblinde klinische Studie mit 113 Patienten im Alter von 14 bis 45 Jahren nach primärer ACLR. In der modifizierten Intention-to-treat-Analyse zeigten sich zwischen den Gruppen keine Unterschiede in der Symmetrie der isokinetischen Spitzenkraft des Quadrizeps, weder nach 4 noch nach 9 Monaten. Die Befunde waren in den Analysen der abgeschlossenen Behandlung und der dosistreuen Teilnehmer konsistent. Auch bei den sekundären Zielgrößen gab es zu keinem der beiden Zeitpunkte signifikante Unterschiede.",
+   "praxis": "Hochintensive NMES mit anschließendem exzentrischem Training brachte keinen zusätzlichen Nutzen gegenüber niedrigintensiver NMES mit exzentrischem Training für die Erholung der Quadrizepskraft oder damit zusammenhängender neuromuskulärer Ergebnisse nach ACLR.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263951/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effectiveness of High-Intensity Neuromuscular Electrical Stimulation and Eccentric Exercise on Quadriceps Strength Following Anterior Cruciate Ligament Reconstruction: Results From the MiACLR Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43263928",
+   "typ": "studie",
+   "status": "RCT · Am J Sports Med",
+   "datum": "2027-01",
+   "bereich": [
+    "knie",
+    "trauma"
+   ],
+   "titel": "Blutflussrestriktionstherapie verbessert die Quadrizepskraft nach vorderer Kreuzbandplastik mit Quadrizepssehnen-Autograft nicht: Eine randomisierte kontrollierte Studie",
+   "quelle": "Cognetti et al., Am J Sports Med 2027 · PMID 43263928",
+   "kurz": "Untersucht wird, ob eine Blutflussrestriktionstherapie (BFR) im Rehabilitationsprogramm nach vorderer Kreuzbandplastik mit Quadrizepssehnen-Autograft die Quadrizepskraft, das Quadrizepsmuskelvolumen und patientenberichtete Ergebnisse bis 16 bzw. 56 Wochen postoperativ verbessert. Es handelt sich um eine prospektive, randomisierte kontrollierte Studie (Evidenzlevel 1) an einem Zentrum; 60 von 303 gescreenten Patienten wurden randomisiert. Bei der Hauptanalyse zur Quadrizepskraft (45 Patienten ausgewertet) zeigten sich keine signifikanten Gruppe-Zeit-Interaktionen, ebenso wenig beim Quadrizepsmuskelvolumen und bei den patientenberichteten Ergebnissen bis 56 Wochen. Nach 56 Wochen bestanden in beiden Gruppen weiterhin Quadrizepsdefizite unterhalb gängiger Schwellenwerte für die Rückkehr zum Sport. Es wurden keine schwerwiegenden unerwünschten Ereignisse im Zusammenhang mit BFR beobachtet.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263928/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Blood Flow Restriction Therapy Does Not Improve Quadriceps Strength After Anterior Cruciate Ligament Reconstruction With a Quadriceps Tendon Autograft: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Studie spricht dagegen, BFR routinemäßig als Zusatz zur Rehabilitation nach ACLR mit Quadrizepssehnen-Autograft einzusetzen."
+  },
+  {
+   "id": "pm43263193",
+   "typ": "studie",
+   "status": "RCT · Bone Joint J",
+   "datum": "2027-01",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Interlaminare vollendoskopische im Vergleich zur konventionellen Dekompression bei lumbaler Spinalkanalstenose: eine multizentrische, assessor-verblindete, randomisiert-kontrollierte Studie",
+   "quelle": "Roh et al., Bone Joint J 2027 · PMID 43263193",
+   "kurz": "Fazit der Autoren: Die interlaminare vollendoskopische Dekompression erzielte nach 12 Monaten funktionelle Ergebnisse, die denen der konventionellen Dekompression gleichwertig sind, mit kleineren Schnitten, geringerer Drainagemenge und kürzerem Krankenhausaufenthalt, aber einer deutlich längeren Operationszeit.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263193/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Interlaminar full-endoscopic compared with conventional decompression for lumbar spinal stenosis: a multicentre, assessor-blind, randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43127134",
    "typ": "studie",
@@ -4770,6 +4870,26 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Higher anticholinergic burden is associated with increased medium- and long-term mortality following hip fracture: A systematic review and meta-analysis.",
    "pruefung": 2
+  },
+  {
+   "id": "pm42456946",
+   "typ": "studie",
+   "status": "Meta-Analyse · Spine J",
+   "datum": "2026-07",
+   "bereich": [
+    "ws"
+   ],
+   "titel": "Vergleich von patientenberichteten Ergebnissen mit objektiven chirurgischen Ergebnismaßen unter Verwendung tragbarer Technologie in der Lendenwirbelsäulenchirurgie: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Slosar et al., Spine J 2027 · PMID 42456946",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass WD-Mobilitätsmetriken signifikant mit PROM-Veränderungen nach Lendenwirbelsäulen-Operationen korrelieren, besonders bei Behinderung. Die Befunde unterstützen die Integration von Wearables als ergänzende Werkzeuge zur postoperativen Ergebnisbeurteilung; zugleich betonen sie die Notwendigkeit einer Standardisierung von Metriken, Zeitpunkten und Berichterstattung, um die klinische Anwendung zu erleichtern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42456946/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparing patient-reported outcomes with objective surgical outcome measures using wearable technology in lumbar spine surgery: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit könnten tragbare Sensoren als ergänzende Instrumente zur postoperativen Ergebnisbeurteilung nach Lendenwirbelsäulen-Operationen an Bedeutung gewinnen, wobei die Autoren auf die noch fehlende Standardisierung verweisen.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42532332",
